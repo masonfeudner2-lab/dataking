@@ -2,15 +2,18 @@
 
 import { useRouter } from "next/navigation";
 import { useTransition } from "react";
-import { parseWatchCookie, sameWatch, WATCH_COOKIE } from "@/lib/props/watchCookie";
+import { parseWatchCookies, sameWatch, watchCookieStrings, WATCH_MAX } from "@/lib/props/watchCookie";
 import type { WatchInput } from "@/lib/props/watchlist";
 
-function readCookie(): WatchInput[] {
-  const m = document.cookie.split("; ").find((c) => c.startsWith(WATCH_COOKIE + "="));
-  return parseWatchCookie(m ? m.slice(WATCH_COOKIE.length + 1) : undefined);
+function readList(): WatchInput[] {
+  const jar = new Map(document.cookie.split("; ").map((c) => [c.slice(0, c.indexOf("=")), c.slice(c.indexOf("=") + 1)] as const));
+  return parseWatchCookies((name) => jar.get(name));
 }
-function writeCookie(list: WatchInput[]) {
-  document.cookie = `${WATCH_COOKIE}=${encodeURIComponent(JSON.stringify(list))}; path=/; max-age=31536000; samesite=lax`;
+
+/** Saves the list, then reads it back so a failed save is reported instead of silently lost. */
+function saveList(list: WatchInput[]): boolean {
+  for (const s of watchCookieStrings(list)) document.cookie = s;
+  return readList().length === list.length;
 }
 
 /** Adds or removes one watchlist entry (player, or player + stat + line). */
@@ -20,9 +23,16 @@ export function WatchButton({ entry, on, label, offLabel, className = "btn ghost
   const router = useRouter();
   const [pending, start] = useTransition();
   const toggle = () => {
-    const cur = readCookie();
+    const cur = readList();
     const next = on ? cur.filter((w) => !sameWatch(w, entry)) : [...cur.filter((w) => !sameWatch(w, entry)), entry];
-    writeCookie(next);
+    if (next.length > WATCH_MAX) {
+      window.alert(`Your list is full (${WATCH_MAX} props). Remove a few to add more.`);
+      return;
+    }
+    if (!saveList(next)) {
+      window.alert("Couldn't save that change on this device. Check that cookies are allowed for this site.");
+      return;
+    }
     start(() => router.refresh());
   };
   return (

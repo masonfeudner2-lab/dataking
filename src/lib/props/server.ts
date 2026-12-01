@@ -2,12 +2,12 @@
 import "server-only";
 import { cookies } from "next/headers";
 import { getDataset } from "./store";
-import { parseWatchCookie, WATCH_COOKIE } from "./watchCookie";
+import { parseWatchCookies } from "./watchCookie";
 import { toWatchEntries, type WatchInput } from "./watchlist";
 
 export async function loadProps() {
   const jar = await cookies();
-  const watchInput: WatchInput[] = parseWatchCookie(jar.get(WATCH_COOKIE)?.value);
+  const watchInput: WatchInput[] = parseWatchCookies((name) => jar.get(name)?.value);
   const watch = toWatchEntries(watchInput);
   return { ds: getDataset(watch), watch, watchInput };
 }
