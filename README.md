@@ -52,6 +52,22 @@ Never paste the key into the code, a chat, or a screenshot.
 
 To try it on your phone on the same Wi-Fi network, open `http://<your-computer's-local-IP>:3000`.
 
+## Turn on watchlist sync (same "My props" on phone and computer)
+
+Your watchlist is always saved on each device. To keep **one list across devices**, connect free storage once:
+
+1. In Vercel, open your project → **Storage** tab → **Create Database** (or **Browse Marketplace**).
+2. Choose **Upstash for Redis** (shown as "Serverless Redis"), pick the **Free** plan, and click through.
+   If it asks for an environment-variable prefix, keep the default (**KV**).
+3. When asked which project to connect, choose **dataking** and tick **Production** and **Preview**.
+   Vercel adds the connection settings for you (names starting with `KV_REST_API_`). There is nothing to copy or paste.
+4. Redeploy (**Deployments** → newest → **⋯** → **Redeploy**).
+5. On your computer: **Hit rates** → **My props** → **Turn on sync**. You get a code like `maple-river-tiger-42`.
+6. On your phone: **Hit rates** → **I have a code** → type it. Both lists merge, and every change shows up on both.
+
+Keep the code private: anyone who has it can see and change your list. **Stop syncing on this device** keeps
+that device's copy and leaves the online list alone.
+
 ## Put it online for free (Vercel)
 
 This gives you a link you can text to friends. It takes about 5 minutes and you only do it once.
@@ -171,5 +187,6 @@ Copy `.env.example` to `.env.local`. Never commit `.env.local`: it is git-ignore
 | `DATA_PROVIDER` | A | `mock` (default). Real feeds are added in Phase D. |
 | `ANTHROPIC_API_KEY` | B | Reads slip screenshots. |
 | `SLIP_READER_PASSCODE` | B (optional) | If set, reading a slip asks for this passcode once per phone. |
+| `KV_REST_API_URL`, `KV_REST_API_TOKEN` | E (optional) | Watchlist sync storage (Upstash Redis). Added automatically when you connect the database in Vercel's Storage tab. `UPSTASH_REDIS_REST_URL`/`_TOKEN` also work. Without them, local development uses a temporary in-memory store. |
 | `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY` | C | Accounts + database. |
 | `CFBD_API_KEY` | D | CollegeFootballData.com. |

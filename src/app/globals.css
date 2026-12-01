@@ -955,3 +955,12 @@ th { font-weight: 600; font-size: 0.75rem; color: var(--muted); text-transform: 
 .filters select { width: 100%; min-width: 0; text-overflow: ellipsis; }
 .filters label.wide { grid-column: span 2; }
 .nowrap { white-space: nowrap; }
+
+/* Watchlist sync */
+.sync { margin: 10px 0 6px; padding: 12px 14px; border: 1px dashed var(--line); border-radius: 14px; background: var(--panel); display: grid; gap: 8px; }
+.sync.on { border-style: solid; border-color: var(--won); }
+.sync-actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.sync-join { display: flex; gap: 8px; flex-wrap: wrap; align-items: end; }
+.sync-join label { display: grid; gap: 3px; flex: 1 1 220px; }
+.sync-join input { font: inherit; color: var(--text); background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 9px 10px; min-height: 44px; }
+.sync-code code { font-size: 1.15rem; font-weight: 700; color: var(--amber); user-select: all; }

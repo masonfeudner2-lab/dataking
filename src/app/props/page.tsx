@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { PlayerSearch, type SearchPlayer } from "@/components/props/PlayerSearch";
+import { SyncCard } from "@/components/props/SyncCard";
 import { WatchButton } from "@/components/props/WatchButton";
 import type { HitRow } from "@/lib/props/schema";
 import type { WatchEntry } from "@/lib/props/watchlist";
@@ -7,7 +8,7 @@ import { loadProps } from "@/lib/props/server";
 import { heat, playerHref, splitFrac, STAT_SHORT } from "@/lib/props/view";
 
 export default async function PropsHome() {
-  const { ds, watchInput } = await loadProps();
+  const { ds, watchInput, sync } = await loadProps();
   const players: SearchPlayer[] = [];
   for (const sport of ["NBA", "NFL"] as const) {
     const P = sport === "NBA" ? ds.nba.P : ds.nfl.P;
@@ -41,6 +42,7 @@ export default async function PropsHome() {
       <PlayerSearch players={players} />
       <section className="block">
         <h2>My props</h2>
+        <SyncCard sync={sync} list={watchInput} />
         {!cards.length && (
           <p className="muted">Nothing pinned yet. Open a player and tap <b>☆ Watch player</b>, or tap a line on his ladder and <b>Watch this line</b>.</p>
         )}
