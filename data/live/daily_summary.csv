@@ -1,4 +1,16 @@
 run_time_pt,sport,section,item,detail
+2026-12-02 11:57,NFL,RUN,NFL update,"29 games checked, 0 new or changed; nflverse stats loaded, snaps loaded; 3s"
+2026-12-02 11:57,NFL,LEAGUE TREND,Juwan Johnson (NO) REC 3+,▼ L5 0/5 – 0% vs season 5/10 – 50%
+2026-12-02 11:57,NFL,LEAGUE TREND,Elic Ayomanor (TEN) REC 2+,▲ L5 5/5 – 100% vs season 6/11 – 55%
+2026-12-02 11:57,NFL,LEAGUE TREND,Foster Moreau (HOU) REC 2+,▼ L5 0/5 – 0% vs season 5/11 – 45%
+2026-12-02 11:57,NFL,LEAGUE TREND,Rome Odunze (CHI) REC 4+,▲ L5 5/5 – 100% vs season 6/11 – 55%
+2026-12-02 11:57,NFL,LEAGUE TREND,Cam Ward (TEN) PASS_YDS 225+,▲ L5 4/5 – 80% vs season 4/11 – 36%
+2026-12-02 11:57,NFL,LEAGUE TREND,DK Metcalf (PIT) REC 3+,▼ L5 1/5 – 20% vs season 7/11 – 64%
+2026-12-02 11:57,NFL,LEAGUE TREND,Emmett Johnson (KC) REC 3+,▲ L5 4/5 – 80% vs season 4/11 – 36%
+2026-12-02 11:57,NFL,LEAGUE TREND,Emmett Johnson (KC) RUSH_YDS 30+,▲ L5 4/5 – 80% vs season 4/11 – 36%
+2026-12-02 11:57,NFL,LEAGUE TREND,Makai Lemon (PHI) REC_YDS 50+,▲ L5 4/5 – 80% vs season 4/11 – 36%
+2026-12-02 11:57,NFL,LEAGUE TREND,Malachi Fields (NYG) REC 3+,▲ L5 4/5 – 80% vs season 4/11 – 36%
+2026-12-02 11:57,NFL,UNVERIFIED,PENDING – single source (player not matched in nflverse) — 1 rows,Chris Manhertz 2026-11-08
 2026-12-02 05:15,NBA,RUN,NBA update,"89 games checked, 11 new or changed (278 player rows), 4s"
 2026-12-02 05:15,NBA,LEAGUE TREND,Carter Bryant (SA) REB 2+,▲ L5 5/5 – 100% vs season 8/21 – 38%
 2026-12-02 05:15,NBA,LEAGUE TREND,Svi Mykhailiuk (UTAH) 3PM 3+,▲ L5 4/5 – 80% vs season 4/20 – 20%

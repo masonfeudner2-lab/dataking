@@ -28,31 +28,13 @@
   "NFL": {
     "backfillDone": true,
     "lastRun": {
-      "at": "2026-12-01T20:00:20.084Z",
+      "at": "2026-12-02T19:57:30.566Z",
       "ok": true,
-      "gamesProcessed": 17,
-      "freshIds": [
-        "401873069",
-        "401873079",
-        "401873081",
-        "401873080",
-        "401873082",
-        "401873083",
-        "401873087",
-        "401873088",
-        "401873089",
-        "401873084",
-        "401873090",
-        "401873085",
-        "401873093",
-        "401873092",
-        "401873091",
-        "401873086",
-        "401873094"
-      ],
-      "message": "179 games checked, 17 new or changed; nflverse stats loaded, snaps loaded; 7s"
+      "gamesProcessed": 0,
+      "freshIds": [],
+      "message": "29 games checked, 0 new or changed; nflverse stats loaded, snaps loaded; 3s"
     },
-    "lastSuccess": "2026-12-01T20:00:20.084Z",
+    "lastSuccess": "2026-12-02T19:57:30.566Z",
     "lastFullRefresh": "2026-12-01T20:00:20.084Z"
   }
 }
