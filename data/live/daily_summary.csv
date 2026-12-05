@@ -1,4 +1,20 @@
 run_time_pt,sport,section,item,detail
+2026-12-05 03:57,NBA,RUN,NBA update,"92 games checked, 5 new or changed (128 player rows), 3s"
+2026-12-05 03:57,NBA,BACKFILL,3 older games loaded,Per-game notes below cover only the last 3 days.
+2026-12-05 03:57,NBA,LEAGUE TREND,Svi Mykhailiuk (UTAH) 3PM 3+,▲ L5 4/5 – 80% vs season 4/20 – 20%
+2026-12-05 03:57,NBA,LEAGUE TREND,Keyonte George (UTAH) AST 6+,▼ L5 0/5 – 0% vs season 13/22 – 59%
+2026-12-05 03:57,NBA,LEAGUE TREND,LeBron James (PHI) 3PM 3+,▲ L5 4/5 – 80% vs season 4/18 – 22%
+2026-12-05 03:57,NBA,LEAGUE TREND,Svi Mykhailiuk (UTAH) PTS 10+,▲ L5 4/5 – 80% vs season 5/20 – 25%
+2026-12-05 03:57,NBA,LEAGUE TREND,Isaiah Joe (DET) 3PM 4+,▲ L5 5/5 – 100% vs season 5/11 – 45%
+2026-12-05 03:57,NBA,LEAGUE TREND,Kris Murray (MEM) AST 2+,▲ L5 4/5 – 80% vs season 5/19 – 26%
+2026-12-05 03:57,NBA,LEAGUE TREND,Kris Murray (MEM) REB 4+,▲ L5 4/5 – 80% vs season 5/19 – 26%
+2026-12-05 03:57,NBA,LEAGUE TREND,Mikal Bridges (NY) PTS 15+,▲ L5 4/5 – 80% vs season 6/22 – 27%
+2026-12-05 03:57,NBA,LEAGUE TREND,Immanuel Quickley (TOR) AST 8+,▲ L5 4/5 – 80% vs season 5/18 – 28%
+2026-12-05 03:57,NBA,LEAGUE TREND,Allen Graves (TOR) 3PM 2+,▲ L5 4/5 – 80% vs season 6/21 – 29%
+2026-12-05 03:57,NBA,DNP / INACTIVE,7 newly out,"Caleb Love (PHI), Justin Edwards (PHI), Labaron Philon Jr. (PHI), Rayan Rupert (PHI), Tacko Fall (PHI), Harrison Barnes (SA), Jordan McLaughlin (SA) — not counted in hit rates"
+2026-12-05 03:57,NBA,LIMITED MINUTES,4 tracked players,"Jock Landale 4 min, Luguentz Dort 4 min, Naji Marshall 5 min, Walter Clayton Jr. 5 min — counted, but flagged"
+2026-12-05 03:57,NBA,VERIFY,401909450 2026-12-04 https://www.basketball-reference.com/boxscores/202612040ATL.html,MIN/PTS/REB/AST/3PM — Aaron Wiggins 31/18/7/3/2; Corey Kispert 19/7/6/1/1; Dyson Daniels 38/17/10/3/1; Jalen Johnson 34/23/9/6/0; Kingston Flemings 31/4/6/9/0; Nickeil Alexander-Walker 31/21/3/2/3; Onyeka Okongwu 28/10/4/2/0; Zuby Ejiofor 20/2/4/3/0; Adem Bona 13/0/2/0/0; Anfernee Simons 20/0/0/2/0; Dominick Barlow 25/8/5/0/0; Jabari Walker 12/4/4/0/0; Joel Embiid 35/24/7/9/2; Kentavious Caldwell-Pope 24/4/0/0/1; LeBron James 36/28/4/4/5; Tyrese Maxey 40/15/4/4/0; VJ Edgecombe 36/15/6/6/2
+2026-12-05 03:57,NBA,VERIFY,401909451 2026-12-04 https://www.basketball-reference.com/boxscores/202612040DAL.html,MIN/PTS/REB/AST/3PM — Cooper Flagg 41/38/7/8/2; Daniel Gafford 33/32/11/5/3; Kyrie Irving 30/16/4/8/2; Max Christie 17/3/2/0/1; Morez Johnson Jr. 14/4/2/1/0; P.J. Washington 39/18/8/2/4; Santi Aldama 32/5/11/3/1; Zaccharie Risacher 23/6/4/2/0; Carter Bryant 14/0/0/0/0; De'Aaron Fox 34/19/10/13/1; Devin Vassell 32/7/2/2/1; Dylan Harper 36/31/3/4/2; Julian Champagnie 21/6/2/2/2; Keldon Johnson 21/8/5/1/0; Luke Kornet 12/4/2/0/0; Stephon Castle 34/14/9/4/3; Victor Wembanyama 36/40/6/2/3
 2026-12-04 04:12,NBA,RUN,NBA update,"90 games checked, 4 new or changed (103 player rows), 3s"
 2026-12-04 04:12,NBA,LEAGUE TREND,Svi Mykhailiuk (UTAH) 3PM 3+,▲ L5 4/5 – 80% vs season 4/20 – 20%
 2026-12-04 04:12,NBA,LEAGUE TREND,Carter Bryant (SA) REB 2+,▲ L5 5/5 – 100% vs season 9/22 – 41%
