@@ -1,4 +1,19 @@
 run_time_pt,sport,section,item,detail
+2026-12-06 03:54,NBA,RUN,NBA update,"88 games checked, 2 new or changed (52 player rows), 3s"
+2026-12-06 03:54,NBA,LEAGUE TREND,Kris Murray (MEM) REB 6+,▲ L5 4/5 – 80% vs season 4/20 – 20%
+2026-12-06 03:54,NBA,LEAGUE TREND,Svi Mykhailiuk (UTAH) 3PM 3+,▲ L5 4/5 – 80% vs season 4/20 – 20%
+2026-12-06 03:54,NBA,LEAGUE TREND,Keyonte George (UTAH) AST 6+,▼ L5 0/5 – 0% vs season 13/22 – 59%
+2026-12-06 03:54,NBA,LEAGUE TREND,LeBron James (PHI) 3PM 3+,▲ L5 4/5 – 80% vs season 4/18 – 22%
+2026-12-06 03:54,NBA,LEAGUE TREND,Svi Mykhailiuk (UTAH) PTS 10+,▲ L5 4/5 – 80% vs season 5/20 – 25%
+2026-12-06 03:54,NBA,LEAGUE TREND,Mikal Bridges (NY) PTS 15+,▲ L5 4/5 – 80% vs season 6/22 – 27%
+2026-12-06 03:54,NBA,LEAGUE TREND,Immanuel Quickley (TOR) AST 8+,▲ L5 4/5 – 80% vs season 5/18 – 28%
+2026-12-06 03:54,NBA,LEAGUE TREND,Allen Graves (TOR) 3PM 2+,▲ L5 4/5 – 80% vs season 6/21 – 29%
+2026-12-06 03:54,NBA,LEAGUE TREND,Josh Hart (NY) AST 6+,▲ L5 4/5 – 80% vs season 5/17 – 29%
+2026-12-06 03:54,NBA,LEAGUE TREND,Anthony Black (ORL) PTS 15+,▼ L5 0/5 – 0% vs season 8/16 – 50%
+2026-12-06 03:54,NBA,DNP / INACTIVE,3 newly out,"Mike Conley (BOS), Walter Clayton Jr. (MEM), Jrue Holiday (POR) — not counted in hit rates"
+2026-12-06 03:54,NBA,LIMITED MINUTES,12 tracked players,"Hugo Gonzalez 7 min, Luka Garza 4 min, Ron Harper Jr. 1 min, Chaz Lanier 2 min, Javonte Green 3 min, Paul Reed 12 min, Javon Small 8 min, Lawson Lovering 2 min, Olivier-Maxence Prosper 6 min, Quinten Post 2 min, Branden Carlson 2 min, Jayson Kent 7 min — counted, but flagged"
+2026-12-06 03:54,NBA,VERIFY,401909452 2026-12-05 https://www.basketball-reference.com/boxscores/202612050DET.html,MIN/PTS/REB/AST/3PM — Baylor Scheierman 16/4/5/3/0; Derrick White 34/12/6/8/2; Jayson Tatum 37/27/6/6/4; Jordan Walsh 19/17/5/0/3; Mitchell Robinson 22/4/5/0/0; Neemias Queta 19/10/6/2/1; Paul George 34/16/10/3/0; Payton Pritchard 33/23/1/5/1; Sam Hauser 15/2/2/0/0; Ausar Thompson 35/18/13/10/0; Daniss Jenkins 37/22/2/3/4; Duncan Robinson 30/10/1/3/1; Elijah Harkless 13/0/1/2/0; Isaiah Joe 32/21/1/0/5; John Collins 28/14/3/0/2; Kevin Huerter 31/9/4/3/1; Paul Reed 12/2/1/2/0; Ronald Holland II 14/6/3/1/0
+2026-12-06 03:54,NBA,VERIFY,401909453 2026-12-05 https://www.basketball-reference.com/boxscores/202612050POR.html,MIN/PTS/REB/AST/3PM — Cam Spencer 32/24/5/7/5; Cedric Coward 28/9/8/2/1; Isaiah Stewart 21/13/7/2/0; Jahmai Mashack 23/0/4/0/0; Jaylen Wells 26/9/6/1/2; Kris Murray 27/9/7/4/1; Taylor Hendricks 18/8/5/0/1; Ty Jerome 27/15/3/3/1; Zach Edey 22/9/7/1/0; Deni Avdija 39/23/9/5/4; Donovan Clingan 28/12/6/2/2; Ja Morant 33/26/3/1/4; Micah Potter 10/0/2/1/0; Robert Williams III 17/0/10/1/0; Scoot Henderson 34/15/3/3/3; Sidy Cissoko 21/2/4/3/0; Toumani Camara 37/5/6/3/1
 2026-12-05 03:57,NBA,RUN,NBA update,"92 games checked, 5 new or changed (128 player rows), 3s"
 2026-12-05 03:57,NBA,BACKFILL,3 older games loaded,Per-game notes below cover only the last 3 days.
 2026-12-05 03:57,NBA,LEAGUE TREND,Svi Mykhailiuk (UTAH) 3PM 3+,▲ L5 4/5 – 80% vs season 4/20 – 20%
