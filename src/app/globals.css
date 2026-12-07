@@ -990,3 +990,4 @@ th { font-weight: 600; font-size: 0.75rem; color: var(--muted); text-transform: 
 .pick { padding: 8px 10px; gap: 6px; }
 .opt { padding: 4px 9px; min-height: 40px; }
 .opt b { font-size: 1.1rem; }
+.sport-switch { margin: 0 0 8px; }

@@ -23,3 +23,25 @@ describe("tonight's schedule from the ESPN scoreboard", () => {
     expect(parseNbaSchedule({ events: [{ id: "x" }] }, "2026-12-07", new Date()).games).toEqual([]);
   });
 });
+
+describe("NFL week schedule", () => {
+  it("keeps the week number and every game of the week", async () => {
+    const { parseSchedule } = await import("./schedule");
+    const s = parseSchedule({ week: { number: 14 }, events: [ev("9", "2026-12-11T01:15Z", "DAL", "DET"), ev("8", "2026-12-13T18:00Z", "KC", "BUF")] }, "2026-12-08", new Date());
+    expect(s.week).toBe(14);
+    expect(s.games.map((g) => `${g.away}@${g.home}`)).toEqual(["DAL@DET", "KC@BUF"]);
+  });
+  it("saves through the update job with a fake network", async () => {
+    const { updateNflSchedule } = await import("./update");
+    const { LiveStore } = await import("./files");
+    const { mkdtempSync } = await import("node:fs");
+    const { join } = await import("node:path");
+    const { tmpdir } = await import("node:os");
+    const store = new LiveStore(mkdtempSync(join(tmpdir(), "dk-")));
+    const ok = await updateNflSchedule(store, new Date("2026-12-08T15:00:00Z"), {
+      fetchAll: async (urls: string[]) => urls.map((url) => ({ url, ok: true, code: 200, body: { week: { number: 14 }, events: [ev("8", "2026-12-13T18:00Z", "KC", "BUF")] } as never })),
+    } as never);
+    expect(ok).toBe(true);
+    expect(store.readNflSchedule()?.games[0]).toMatchObject({ away: "KC", home: "BUF" });
+  });
+});

@@ -1,0 +1,651 @@
+game_id,game_date,season,season_type,week,player_id,player,position,team,opponent,home_away,team_result,status,dnp_reason,pass_cmp,pass_att,pass_yds,pass_td,pass_int,carries,rush_yds,rush_td,receptions,targets,rec_yds,rec_td,off_snaps,off_snap_pct,limited_snaps,check_status,check_note,source,updated_utc
+401873081,2026-11-26,2026,Regular,12,4374302,Amon-Ra St. Brown,WR,DET,CHI,H,L,PLAYED,,0,0,0,0,0,0,0,0,7,10,146,0,61,86,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873081,2026-11-26,2026,Regular,12,4242392,Brock Wright,TE,DET,CHI,H,L,PLAYED,,0,0,0,0,0,0,0,0,0,1,0,0,35,49,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873081,2026-11-26,2026,Regular,12,2580216,DeAndre Carter,WR,DET,CHI,H,L,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873081,2026-11-26,2026,Regular,12,5123663,Isaac TeSlaa,WR,DET,CHI,H,L,PLAYED,,0,0,0,0,0,0,0,0,0,1,0,0,42,59,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873081,2026-11-26,2026,Regular,12,3916370,Jack Fox,P,DET,CHI,H,L,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873081,2026-11-26,2026,Regular,12,4602788,Jackson Meeks,TE,DET,CHI,H,L,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873081,2026-11-26,2026,Regular,12,4383429,Jacob Saylors,RB,DET,CHI,H,L,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873081,2026-11-26,2026,Regular,12,4429795,Jahmyr Gibbs,RB,DET,CHI,H,L,PLAYED,,0,0,0,0,0,21,205,3,5,5,47,0,53,75,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873081,2026-11-26,2026,Regular,12,4426388,Jameson Williams,WR,DET,CHI,H,L,PLAYED,,0,0,0,0,0,1,12,0,6,9,68,0,66,93,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873081,2026-11-26,2026,Regular,12,3046779,Jared Goff,QB,DET,CHI,H,L,PLAYED,,25,36,313,1,1,3,10,0,0,0,3,0,71,100,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873081,2026-11-26,2026,Regular,12,3044720,Joshua Dobbs,QB,DET,CHI,H,L,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873081,2026-11-26,2026,Regular,12,4241217,Larry Borom,G,DET,CHI,H,L,PLAYED,,0,0,0,0,0,0,0,0,0,1,0,0,3,4,Y,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873081,2026-11-26,2026,Regular,12,4430027,Sam LaPorta,TE,DET,CHI,H,L,PLAYED,,0,0,0,0,0,0,0,0,4,5,44,1,67,94,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873081,2026-11-26,2026,Regular,12,4912274,Sione Vaki,RB,DET,CHI,H,L,PLAYED,,0,0,0,0,0,6,19,0,2,3,-4,0,18,25,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873081,2026-11-26,2026,Regular,12,4245144,Tay Martin,WR,DET,CHI,H,L,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,1,1,Y,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873081,2026-11-26,2026,Regular,12,3915486,Tyler Conklin,TE,DET,CHI,H,L,PLAYED,,0,0,0,0,0,0,0,0,1,1,9,0,9,13,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873082,2026-11-26,2026,Regular,12,4385690,Dalton Kincaid,TE,BUF,KC,H,W,PLAYED,,0,0,0,0,0,0,0,0,2,2,13,0,26,38,Y,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873082,2026-11-26,2026,Regular,12,3930086,Dawson Knox,TE,BUF,KC,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,1,0,0,49,71,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873082,2026-11-26,2026,Regular,12,3915416,DJ Moore,WR,BUF,KC,H,W,PLAYED,,0,0,0,0,0,0,0,0,2,6,15,0,48,70,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873082,2026-11-26,2026,Regular,12,4429805,Frank Gore Jr.,RB,BUF,KC,H,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873082,2026-11-26,2026,Regular,12,4037235,Greg Dortch,WR,BUF,KC,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,8,12,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873082,2026-11-26,2026,Regular,12,4573699,Jackson Hawes,TE,BUF,KC,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,30,43,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873082,2026-11-26,2026,Regular,12,4379399,James Cook III,RB,BUF,KC,H,W,PLAYED,,0,0,0,0,0,32,117,1,1,1,8,0,43,62,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873082,2026-11-26,2026,Regular,12,3918298,Josh Allen,QB,BUF,KC,H,W,PLAYED,,10,21,81,0,2,7,43,0,0,0,0,0,69,100,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873082,2026-11-26,2026,Regular,12,4242433,Joshua Palmer,WR,BUF,KC,H,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873082,2026-11-26,2026,Regular,12,4688552,Keleki Latu,TE,BUF,KC,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,7,10,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873082,2026-11-26,2026,Regular,12,4635008,Keon Coleman,WR,BUF,KC,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,1,0,0,34,49,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873082,2026-11-26,2026,Regular,12,4373678,Khalil Shakir,WR,BUF,KC,H,W,PLAYED,,0,0,0,0,0,0,0,0,3,6,33,0,44,64,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873082,2026-11-26,2026,Regular,12,3115293,Kyle Allen,QB,BUF,KC,H,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873082,2026-11-26,2026,Regular,12,4429501,Ray Davis,RB,BUF,KC,H,W,PLAYED,,0,0,0,0,0,4,6,0,0,1,0,0,7,10,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873082,2026-11-26,2026,Regular,12,4683153,Skyler Bell,WR,BUF,KC,H,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873082,2026-11-26,2026,Regular,12,4682758,Tommy Doman Jr.,P,BUF,KC,H,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873082,2026-11-26,2026,Regular,12,3915411,Ty Johnson,RB,BUF,KC,H,W,PLAYED,,0,0,0,0,0,0,0,0,2,2,12,0,19,28,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873082,2026-11-26,2026,Regular,12,4241476,Tyrell Shavers,WR,BUF,KC,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,27,39,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873082,2026-11-26,2026,Regular,12,5093923,Andrew Armstrong,WR,KC,BUF,A,L,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,5,9,Y,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873082,2026-11-26,2026,Regular,12,4596602,Brashard Smith,RB,KC,BUF,A,L,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873082,2026-11-26,2026,Regular,12,4912218,Cyrus Allen,WR,KC,BUF,A,L,PLAYED,,0,0,0,0,0,0,0,0,1,1,19,0,23,43,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873082,2026-11-26,2026,Regular,12,4832955,Emmett Johnson,RB,KC,BUF,A,L,PLAYED,,0,0,0,0,0,17,72,1,4,4,24,0,51,96,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873082,2026-11-26,2026,Regular,12,4431196,Jake Briningstool,TE,KC,BUF,A,L,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,7,13,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873082,2026-11-26,2026,Regular,12,5082630,Jalen Royals,WR,KC,BUF,A,L,PLAYED,,0,0,0,0,0,0,0,0,1,1,5,0,5,9,Y,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873082,2026-11-26,2026,Regular,12,4685489,Jaydn Ott,RB,KC,BUF,A,L,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,2,4,Y,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873082,2026-11-26,2026,Regular,12,4688813,Josh Downs,WR,KC,BUF,A,L,PLAYED,,0,0,0,0,0,0,0,0,1,4,13,0,16,30,Y,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873082,2026-11-26,2026,Regular,12,4362887,Justin Fields,QB,KC,BUF,A,L,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873082,2026-11-26,2026,Regular,12,3118892,Justin Watson,WR,KC,BUF,A,L,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873082,2026-11-26,2026,Regular,12,4567048,Kenneth Walker III,RB,KC,BUF,A,L,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873082,2026-11-26,2026,Regular,12,4256074,Khyiris Tonga,DT,KC,BUF,A,L,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873082,2026-11-26,2026,Regular,12,4361496,Matt Araiza,P,KC,BUF,A,L,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873082,2026-11-26,2026,Regular,12,4605841,Nate Carter,RB,KC,BUF,A,L,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873082,2026-11-26,2026,Regular,12,4240472,Noah Gray,TE,KC,BUF,A,L,PLAYED,,0,0,0,0,0,0,0,0,3,3,23,0,31,58,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873082,2026-11-26,2026,Regular,12,3139477,Patrick Mahomes,QB,KC,BUF,A,L,PLAYED,,16,29,174,0,0,3,2,0,0,0,0,0,53,100,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873082,2026-11-26,2026,Regular,12,4428331,Rashee Rice,WR,KC,BUF,A,L,PLAYED,,0,0,0,0,0,0,0,0,2,5,19,0,38,72,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873082,2026-11-26,2026,Regular,12,15847,Travis Kelce,TE,KC,BUF,A,L,PLAYED,,0,0,0,0,0,0,0,0,4,7,71,0,42,79,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873082,2026-11-26,2026,Regular,12,4362921,Tyquan Thornton,WR,KC,BUF,A,L,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873082,2026-11-26,2026,Regular,12,4683062,Xavier Worthy,WR,KC,BUF,A,L,PLAYED,,0,0,0,0,0,0,0,0,0,3,0,0,42,79,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873079,2026-11-25,2026,Regular,12,4259305,Bo Melton,WR,GB,LAR,A,L,PLAYED,,0,0,0,0,0,1,3,0,2,3,20,0,17,37,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873079,2026-11-25,2026,Regular,12,3149687,Chris Brooks,RB,GB,LAR,A,L,PLAYED,,0,0,0,0,0,1,4,0,4,5,22,0,19,41,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873079,2026-11-25,2026,Regular,12,4248528,Christian Watson,WR,GB,LAR,A,L,PLAYED,,0,0,0,0,0,0,0,0,4,4,65,1,26,57,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873079,2026-11-25,2026,Regular,12,4635009,J. Michael Sturdivant,WR,GB,LAR,A,L,PLAYED,,0,0,0,0,0,0,0,0,0,1,0,0,8,17,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873079,2026-11-25,2026,Regular,12,4362249,Jayden Reed,WR,GB,LAR,A,L,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873079,2026-11-25,2026,Regular,12,3054212,Jonnu Smith,TE,GB,LAR,A,L,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,6,13,Y,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873079,2026-11-25,2026,Regular,12,4036378,Jordan Love,QB,GB,LAR,A,L,PLAYED,,17,29,198,1,2,1,7,0,0,0,0,0,46,100,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873079,2026-11-25,2026,Regular,12,4047365,Josh Jacobs,RB,GB,LAR,A,L,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873079,2026-11-25,2026,Regular,12,4819231,Kaleb Johnson,RB,GB,LAR,A,L,PLAYED,,0,0,0,0,0,8,13,0,1,2,19,0,24,52,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873079,2026-11-25,2026,Regular,12,4431346,Mark Redman,TE,GB,LAR,A,L,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,8,17,Y,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873079,2026-11-25,2026,Regular,12,4429023,MarShawn Lloyd,RB,GB,LAR,A,L,PLAYED,,0,0,0,0,0,1,10,0,1,1,6,0,3,7,Y,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873079,2026-11-25,2026,Regular,12,4701936,Matthew Golden,WR,GB,LAR,A,L,PLAYED,,0,0,0,0,0,0,0,0,1,5,39,0,38,83,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873079,2026-11-25,2026,Regular,12,4249836,Pierre Strong Jr.,RB,GB,LAR,A,L,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873079,2026-11-25,2026,Regular,12,4431487,Savion Williams,WR,GB,LAR,A,L,PLAYED,,0,0,0,0,0,2,18,0,1,3,3,0,35,76,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873079,2026-11-25,2026,Regular,12,4430191,Skyy Moore,WR,GB,LAR,A,L,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,1,2,Y,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873079,2026-11-25,2026,Regular,12,4572680,Tucker Kraft,TE,GB,LAR,A,L,PLAYED,,0,0,0,0,0,0,0,0,3,5,24,0,45,98,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873079,2026-11-25,2026,Regular,12,14163,Tyrod Taylor,QB,GB,LAR,A,L,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873067,2026-11-22,2026,Regular,11,5093923,Andrew Armstrong,WR,KC,ARI,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,1,0,0,20,28,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873067,2026-11-22,2026,Regular,11,4596602,Brashard Smith,RB,KC,ARI,H,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873067,2026-11-22,2026,Regular,11,4912218,Cyrus Allen,WR,KC,ARI,H,W,PLAYED,,0,0,0,0,0,0,0,0,2,4,41,0,16,22,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873067,2026-11-22,2026,Regular,11,4832955,Emmett Johnson,RB,KC,ARI,H,W,PLAYED,,0,0,0,0,0,23,105,1,4,4,38,0,59,82,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873067,2026-11-22,2026,Regular,11,4431196,Jake Briningstool,TE,KC,ARI,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,27,38,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873067,2026-11-22,2026,Regular,11,5082630,Jalen Royals,WR,KC,ARI,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,1,0,0,24,33,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873067,2026-11-22,2026,Regular,11,4685489,Jaydn Ott,RB,KC,ARI,H,W,PLAYED,,0,0,0,0,0,5,12,0,0,0,0,0,12,17,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873067,2026-11-22,2026,Regular,11,4688813,Josh Downs,WR,KC,ARI,H,W,PLAYED,,0,0,0,0,0,0,0,0,4,5,59,0,17,24,Y,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873067,2026-11-22,2026,Regular,11,4362887,Justin Fields,QB,KC,ARI,H,W,PLAYED,,0,1,0,0,0,2,-2,0,0,0,0,0,11,15,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873067,2026-11-22,2026,Regular,11,3118892,Justin Watson,WR,KC,ARI,H,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873067,2026-11-22,2026,Regular,11,4567048,Kenneth Walker III,RB,KC,ARI,H,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873067,2026-11-22,2026,Regular,11,4256074,Khyiris Tonga,DT,KC,ARI,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,1,1,Y,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873067,2026-11-22,2026,Regular,11,4361496,Matt Araiza,P,KC,ARI,H,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873067,2026-11-22,2026,Regular,11,4605841,Nate Carter,RB,KC,ARI,H,W,PLAYED,,0,0,0,0,0,1,3,0,0,0,0,0,3,4,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873067,2026-11-22,2026,Regular,11,4240472,Noah Gray,TE,KC,ARI,H,W,PLAYED,,0,0,0,0,0,0,0,0,3,5,21,0,47,65,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873067,2026-11-22,2026,Regular,11,3139477,Patrick Mahomes,QB,KC,ARI,H,W,PLAYED,,27,39,324,3,0,0,0,0,0,0,0,0,61,85,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873067,2026-11-22,2026,Regular,11,4428331,Rashee Rice,WR,KC,ARI,H,W,PLAYED,,0,0,0,0,0,0,0,0,6,6,53,0,32,44,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873067,2026-11-22,2026,Regular,11,15847,Travis Kelce,TE,KC,ARI,H,W,PLAYED,,0,0,0,0,0,0,0,0,6,7,74,2,52,72,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873067,2026-11-22,2026,Regular,11,4362921,Tyquan Thornton,WR,KC,ARI,H,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873067,2026-11-22,2026,Regular,11,4683062,Xavier Worthy,WR,KC,ARI,H,W,PLAYED,,0,0,0,0,0,0,0,0,2,4,38,1,47,65,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873070,2026-11-22,2026,Regular,11,4385690,Dalton Kincaid,TE,BUF,MIA,H,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873070,2026-11-22,2026,Regular,11,3930086,Dawson Knox,TE,BUF,MIA,H,W,PLAYED,,0,0,0,0,0,0,0,0,2,3,31,0,47,60,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873070,2026-11-22,2026,Regular,11,3915416,DJ Moore,WR,BUF,MIA,H,W,PLAYED,,0,0,0,0,0,0,0,0,8,10,91,1,58,74,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873070,2026-11-22,2026,Regular,11,4429805,Frank Gore Jr.,RB,BUF,MIA,H,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873070,2026-11-22,2026,Regular,11,4037235,Greg Dortch,WR,BUF,MIA,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,4,5,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873070,2026-11-22,2026,Regular,11,4573699,Jackson Hawes,TE,BUF,MIA,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,16,21,Y,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873070,2026-11-22,2026,Regular,11,4379399,James Cook III,RB,BUF,MIA,H,W,PLAYED,,0,0,0,0,0,22,89,1,2,2,3,0,41,53,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873070,2026-11-22,2026,Regular,11,3918298,Josh Allen,QB,BUF,MIA,H,W,PLAYED,,27,45,304,1,2,0,0,0,0,0,0,0,77,99,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873070,2026-11-22,2026,Regular,11,4242433,Joshua Palmer,WR,BUF,MIA,H,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873070,2026-11-22,2026,Regular,11,4688552,Keleki Latu,TE,BUF,MIA,H,W,PLAYED,,0,0,0,0,0,0,0,0,1,4,30,0,28,36,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873070,2026-11-22,2026,Regular,11,4635008,Keon Coleman,WR,BUF,MIA,H,W,PLAYED,,0,0,0,0,0,0,0,0,2,4,17,0,63,81,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873070,2026-11-22,2026,Regular,11,4373678,Khalil Shakir,WR,BUF,MIA,H,W,PLAYED,,0,0,0,0,0,2,2,0,5,9,101,0,63,81,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873070,2026-11-22,2026,Regular,11,3115293,Kyle Allen,QB,BUF,MIA,H,W,PLAYED,,0,0,0,0,0,1,-1,0,0,0,0,0,1,1,Y,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873070,2026-11-22,2026,Regular,11,4429501,Ray Davis,RB,BUF,MIA,H,W,PLAYED,,0,0,0,0,0,1,3,0,1,2,6,0,9,12,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873070,2026-11-22,2026,Regular,11,4683153,Skyler Bell,WR,BUF,MIA,H,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873070,2026-11-22,2026,Regular,11,4682758,Tommy Doman Jr.,P,BUF,MIA,H,W,PLAYED,,1,1,30,0,0,0,0,0,0,0,0,0,0,0,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873070,2026-11-22,2026,Regular,11,3915411,Ty Johnson,RB,BUF,MIA,H,W,PLAYED,,0,0,0,0,0,1,2,0,7,8,55,0,28,36,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873070,2026-11-22,2026,Regular,11,4241476,Tyrell Shavers,WR,BUF,MIA,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,2,0,0,29,37,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873072,2026-11-22,2026,Regular,11,4374302,Amon-Ra St. Brown,WR,DET,TB,H,W,PLAYED,,0,0,0,0,0,0,0,0,5,6,37,1,46,79,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873072,2026-11-22,2026,Regular,11,4242392,Brock Wright,TE,DET,TB,H,W,PLAYED,,0,0,0,0,0,0,0,0,2,2,42,0,43,74,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873072,2026-11-22,2026,Regular,11,2580216,DeAndre Carter,WR,DET,TB,H,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873072,2026-11-22,2026,Regular,11,5123663,Isaac TeSlaa,WR,DET,TB,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,3,0,0,23,40,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873072,2026-11-22,2026,Regular,11,3916370,Jack Fox,P,DET,TB,H,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873072,2026-11-22,2026,Regular,11,4602788,Jackson Meeks,TE,DET,TB,H,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873072,2026-11-22,2026,Regular,11,4383429,Jacob Saylors,RB,DET,TB,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,2,3,Y,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873072,2026-11-22,2026,Regular,11,4429795,Jahmyr Gibbs,RB,DET,TB,H,W,PLAYED,,0,0,0,0,0,23,98,2,4,5,20,0,43,74,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873072,2026-11-22,2026,Regular,11,4426388,Jameson Williams,WR,DET,TB,H,W,PLAYED,,0,0,0,0,0,0,0,0,4,4,93,1,45,78,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873072,2026-11-22,2026,Regular,11,3046779,Jared Goff,QB,DET,TB,H,W,PLAYED,,20,28,279,2,0,5,12,0,0,0,0,0,58,100,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873072,2026-11-22,2026,Regular,11,3044720,Joshua Dobbs,QB,DET,TB,H,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873072,2026-11-22,2026,Regular,11,4241217,Larry Borom,G,DET,TB,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,1,2,Y,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873072,2026-11-22,2026,Regular,11,4430027,Sam LaPorta,TE,DET,TB,H,W,PLAYED,,0,0,0,0,0,0,0,0,3,6,62,0,53,91,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873072,2026-11-22,2026,Regular,11,4912274,Sione Vaki,RB,DET,TB,H,W,PLAYED,,0,0,0,0,0,1,-1,0,1,1,7,0,13,22,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873072,2026-11-22,2026,Regular,11,4245144,Tay Martin,WR,DET,TB,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,2,3,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873072,2026-11-22,2026,Regular,11,3915486,Tyler Conklin,TE,DET,TB,H,W,PLAYED,,0,0,0,0,0,0,0,0,1,1,18,0,17,29,,OK – ESPN & nflverse match,,ESPN,2026-12-02T19:57:30Z
+401873053,2026-11-15,2026,Regular,10,4374302,Amon-Ra St. Brown,WR,DET,NE,H,W,PLAYED,,0,0,0,0,0,0,0,0,4,5,98,2,47,66,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873053,2026-11-15,2026,Regular,10,4242392,Brock Wright,TE,DET,NE,H,W,PLAYED,,0,0,0,0,0,0,0,0,2,2,11,0,39,55,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873053,2026-11-15,2026,Regular,10,2580216,DeAndre Carter,WR,DET,NE,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,5,7,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873053,2026-11-15,2026,Regular,10,5123663,Isaac TeSlaa,WR,DET,NE,H,W,PLAYED,,0,0,0,0,0,0,0,0,2,5,19,1,46,65,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873053,2026-11-15,2026,Regular,10,3916370,Jack Fox,P,DET,NE,H,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873053,2026-11-15,2026,Regular,10,4602788,Jackson Meeks,TE,DET,NE,H,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873053,2026-11-15,2026,Regular,10,4383429,Jacob Saylors,RB,DET,NE,H,W,PLAYED,,0,0,0,0,0,2,9,0,0,0,0,0,6,8,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873053,2026-11-15,2026,Regular,10,4429795,Jahmyr Gibbs,RB,DET,NE,H,W,PLAYED,,0,0,0,0,0,22,153,2,7,8,99,0,49,69,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873053,2026-11-15,2026,Regular,10,4426388,Jameson Williams,WR,DET,NE,H,W,PLAYED,,0,0,0,0,0,0,0,0,4,7,50,0,56,79,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873053,2026-11-15,2026,Regular,10,3046779,Jared Goff,QB,DET,NE,H,W,PLAYED,,20,31,303,3,2,1,3,0,0,0,0,0,61,86,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873053,2026-11-15,2026,Regular,10,3044720,Joshua Dobbs,QB,DET,NE,H,W,PLAYED,,1,1,7,0,0,3,-2,0,0,0,0,0,10,14,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873053,2026-11-15,2026,Regular,10,4241217,Larry Borom,G,DET,NE,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,10,14,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873053,2026-11-15,2026,Regular,10,4430027,Sam LaPorta,TE,DET,NE,H,W,PLAYED,,0,0,0,0,0,0,0,0,1,4,16,0,56,79,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873053,2026-11-15,2026,Regular,10,4912274,Sione Vaki,RB,DET,NE,H,W,PLAYED,,0,0,0,0,0,6,28,0,1,1,17,0,18,25,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873053,2026-11-15,2026,Regular,10,4245144,Tay Martin,WR,DET,NE,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,11,15,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873053,2026-11-15,2026,Regular,10,3915486,Tyler Conklin,TE,DET,NE,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,22,31,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873054,2026-11-15,2026,Regular,10,4385690,Dalton Kincaid,TE,BUF,NYJ,A,W,PLAYED,,0,0,0,0,0,0,0,0,2,3,58,0,26,46,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873054,2026-11-15,2026,Regular,10,3930086,Dawson Knox,TE,BUF,NYJ,A,W,PLAYED,,0,0,0,0,0,0,0,0,1,3,7,0,41,72,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873054,2026-11-15,2026,Regular,10,3915416,DJ Moore,WR,BUF,NYJ,A,W,PLAYED,,0,0,0,0,0,1,4,0,4,6,90,1,33,58,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873054,2026-11-15,2026,Regular,10,4429805,Frank Gore Jr.,RB,BUF,NYJ,A,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873054,2026-11-15,2026,Regular,10,4037235,Greg Dortch,WR,BUF,NYJ,A,W,PLAYED,,0,0,0,0,0,0,0,0,0,1,0,0,2,4,Y,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873054,2026-11-15,2026,Regular,10,4573699,Jackson Hawes,TE,BUF,NYJ,A,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,26,46,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873054,2026-11-15,2026,Regular,10,4379399,James Cook III,RB,BUF,NYJ,A,W,PLAYED,,0,0,0,0,0,18,157,1,0,1,0,0,35,61,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873054,2026-11-15,2026,Regular,10,3918298,Josh Allen,QB,BUF,NYJ,A,W,PLAYED,,11,21,196,1,1,5,5,2,0,0,0,0,54,95,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873054,2026-11-15,2026,Regular,10,4242433,Joshua Palmer,WR,BUF,NYJ,A,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873054,2026-11-15,2026,Regular,10,4688552,Keleki Latu,TE,BUF,NYJ,A,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,13,23,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873054,2026-11-15,2026,Regular,10,4635008,Keon Coleman,WR,BUF,NYJ,A,W,PLAYED,,0,0,0,0,0,0,0,0,1,3,11,0,30,53,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873054,2026-11-15,2026,Regular,10,4373678,Khalil Shakir,WR,BUF,NYJ,A,W,PLAYED,,0,0,0,0,0,3,29,0,2,3,26,0,36,63,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873054,2026-11-15,2026,Regular,10,3115293,Kyle Allen,QB,BUF,NYJ,A,W,PLAYED,,0,0,0,0,0,2,-2,0,0,0,0,0,3,5,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873054,2026-11-15,2026,Regular,10,4429501,Ray Davis,RB,BUF,NYJ,A,W,PLAYED,,0,0,0,0,0,3,8,0,0,0,0,0,12,21,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873054,2026-11-15,2026,Regular,10,4683153,Skyler Bell,WR,BUF,NYJ,A,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,20,35,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873054,2026-11-15,2026,Regular,10,3915411,Ty Johnson,RB,BUF,NYJ,A,W,PLAYED,,0,0,0,0,0,0,0,0,1,1,4,0,10,18,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873058,2026-11-15,2026,Regular,10,5093923,Andrew Armstrong,WR,KC,ATL,A,W,PLAYED,,0,0,0,0,0,0,0,0,1,1,43,1,17,26,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873058,2026-11-15,2026,Regular,10,4596602,Brashard Smith,RB,KC,ATL,A,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873058,2026-11-15,2026,Regular,10,4912218,Cyrus Allen,WR,KC,ATL,A,W,PLAYED,,0,0,0,0,0,0,0,0,2,4,44,1,23,35,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873058,2026-11-15,2026,Regular,10,4832955,Emmett Johnson,RB,KC,ATL,A,W,PLAYED,,0,0,0,0,0,22,101,0,6,7,70,2,57,88,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873058,2026-11-15,2026,Regular,10,4431196,Jake Briningstool,TE,KC,ATL,A,W,PLAYED,,0,0,0,0,0,0,0,0,1,2,20,0,17,26,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873058,2026-11-15,2026,Regular,10,5082630,Jalen Royals,WR,KC,ATL,A,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,19,29,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873058,2026-11-15,2026,Regular,10,4685489,Jaydn Ott,RB,KC,ATL,A,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873058,2026-11-15,2026,Regular,10,4688813,Josh Downs,WR,KC,ATL,A,W,PLAYED,,0,0,0,0,0,0,0,0,4,5,53,1,11,17,Y,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873058,2026-11-15,2026,Regular,10,4362887,Justin Fields,QB,KC,ATL,A,W,PLAYED,,0,0,0,0,0,1,0,0,0,0,0,0,4,6,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873058,2026-11-15,2026,Regular,10,3118892,Justin Watson,WR,KC,ATL,A,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873058,2026-11-15,2026,Regular,10,4567048,Kenneth Walker III,RB,KC,ATL,A,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873058,2026-11-15,2026,Regular,10,4256074,Khyiris Tonga,DT,KC,ATL,A,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873058,2026-11-15,2026,Regular,10,4361496,Matt Araiza,P,KC,ATL,A,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873058,2026-11-15,2026,Regular,10,4605841,Nate Carter,RB,KC,ATL,A,W,PLAYED,,0,0,0,0,0,2,6,0,0,0,0,0,8,12,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873058,2026-11-15,2026,Regular,10,4240472,Noah Gray,TE,KC,ATL,A,W,PLAYED,,0,0,0,0,0,0,0,0,1,3,6,0,55,85,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873058,2026-11-15,2026,Regular,10,3139477,Patrick Mahomes,QB,KC,ATL,A,W,PLAYED,,22,35,348,5,0,2,15,0,0,0,0,0,62,95,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873058,2026-11-15,2026,Regular,10,4428331,Rashee Rice,WR,KC,ATL,A,W,PLAYED,,0,0,0,0,0,0,0,0,5,6,82,0,30,46,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873058,2026-11-15,2026,Regular,10,15847,Travis Kelce,TE,KC,ATL,A,W,PLAYED,,0,0,0,0,0,0,0,0,2,2,30,0,20,31,Y,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873058,2026-11-15,2026,Regular,10,4362921,Tyquan Thornton,WR,KC,ATL,A,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873058,2026-11-15,2026,Regular,10,4683062,Xavier Worthy,WR,KC,ATL,A,W,PLAYED,,0,0,0,0,0,0,0,0,0,3,0,0,57,88,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873060,2026-11-15,2026,Regular,10,4259305,Bo Melton,WR,GB,MIN,H,L,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873060,2026-11-15,2026,Regular,10,3149687,Chris Brooks,RB,GB,MIN,H,L,PLAYED,,0,0,0,0,0,2,1,0,1,1,2,0,26,47,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873060,2026-11-15,2026,Regular,10,4248528,Christian Watson,WR,GB,MIN,H,L,PLAYED,,0,0,0,0,0,0,0,0,3,5,37,0,47,85,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873060,2026-11-15,2026,Regular,10,4635009,J. Michael Sturdivant,WR,GB,MIN,H,L,PLAYED,,0,0,0,0,0,0,0,0,2,4,37,1,9,16,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873060,2026-11-15,2026,Regular,10,4362249,Jayden Reed,WR,GB,MIN,H,L,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873060,2026-11-15,2026,Regular,10,3054212,Jonnu Smith,TE,GB,MIN,H,L,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,20,36,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873060,2026-11-15,2026,Regular,10,4036378,Jordan Love,QB,GB,MIN,H,L,PLAYED,,17,27,220,1,1,1,0,0,0,0,0,0,52,95,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873060,2026-11-15,2026,Regular,10,4047365,Josh Jacobs,RB,GB,MIN,H,L,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873060,2026-11-15,2026,Regular,10,4819231,Kaleb Johnson,RB,GB,MIN,H,L,PLAYED,,0,0,0,0,0,10,42,0,0,0,0,0,14,25,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873060,2026-11-15,2026,Regular,10,4431346,Mark Redman,TE,GB,MIN,H,L,PLAYED,,0,0,0,0,0,0,0,0,1,1,5,0,21,38,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873060,2026-11-15,2026,Regular,10,4429023,MarShawn Lloyd,RB,GB,MIN,H,L,PLAYED,,0,0,0,0,0,4,13,0,3,3,26,0,14,25,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873060,2026-11-15,2026,Regular,10,4701936,Matthew Golden,WR,GB,MIN,H,L,PLAYED,,0,0,0,0,0,0,0,0,5,9,70,0,46,84,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873060,2026-11-15,2026,Regular,10,4249836,Pierre Strong Jr.,RB,GB,MIN,H,L,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873060,2026-11-15,2026,Regular,10,4431487,Savion Williams,WR,GB,MIN,H,L,PLAYED,,0,0,0,0,0,0,0,0,2,2,27,0,20,36,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873060,2026-11-15,2026,Regular,10,4430191,Skyy Moore,WR,GB,MIN,H,L,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873060,2026-11-15,2026,Regular,10,4572680,Tucker Kraft,TE,GB,MIN,H,L,PLAYED,,0,0,0,0,0,0,0,0,1,4,19,0,52,95,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873060,2026-11-15,2026,Regular,10,14163,Tyrod Taylor,QB,GB,MIN,H,L,PLAYED,,1,2,3,0,0,0,0,0,0,0,0,0,3,5,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873051,2026-11-09,2026,Regular,9,4385690,Dalton Kincaid,TE,BUF,MIN,A,W,PLAYED,,0,0,0,0,0,0,0,0,3,3,28,0,40,50,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873051,2026-11-09,2026,Regular,9,3930086,Dawson Knox,TE,BUF,MIN,A,W,PLAYED,,0,0,0,0,0,0,0,0,4,5,37,0,58,72,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873051,2026-11-09,2026,Regular,9,3915416,DJ Moore,WR,BUF,MIN,A,W,PLAYED,,0,0,0,0,0,1,11,0,3,5,25,0,47,59,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873051,2026-11-09,2026,Regular,9,4429805,Frank Gore Jr.,RB,BUF,MIN,A,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873051,2026-11-09,2026,Regular,9,4037235,Greg Dortch,WR,BUF,MIN,A,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,8,10,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873051,2026-11-09,2026,Regular,9,4573699,Jackson Hawes,TE,BUF,MIN,A,W,PLAYED,,0,0,0,0,0,0,0,0,1,1,8,0,46,57,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873051,2026-11-09,2026,Regular,9,4379399,James Cook III,RB,BUF,MIN,A,W,PLAYED,,0,0,0,0,0,31,107,1,0,1,0,0,51,64,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873051,2026-11-09,2026,Regular,9,3918298,Josh Allen,QB,BUF,MIN,A,W,PLAYED,,21,31,234,1,1,6,15,0,0,0,0,0,77,96,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873051,2026-11-09,2026,Regular,9,4242433,Joshua Palmer,WR,BUF,MIN,A,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873051,2026-11-09,2026,Regular,9,4688552,Keleki Latu,TE,BUF,MIN,A,W,PLAYED,,0,0,0,0,0,0,0,0,1,1,25,1,21,26,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873051,2026-11-09,2026,Regular,9,4635008,Keon Coleman,WR,BUF,MIN,A,W,PLAYED,,0,0,0,0,0,0,0,0,3,6,17,0,49,61,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873051,2026-11-09,2026,Regular,9,4373678,Khalil Shakir,WR,BUF,MIN,A,W,PLAYED,,0,0,0,0,0,0,0,0,4,4,58,0,42,52,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873051,2026-11-09,2026,Regular,9,3115293,Kyle Allen,QB,BUF,MIN,A,W,PLAYED,,0,0,0,0,0,3,-2,0,0,0,0,0,3,4,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873051,2026-11-09,2026,Regular,9,4429501,Ray Davis,RB,BUF,MIN,A,W,PLAYED,,0,0,0,0,0,2,2,0,0,1,0,0,11,14,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873051,2026-11-09,2026,Regular,9,4683153,Skyler Bell,WR,BUF,MIN,A,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873051,2026-11-09,2026,Regular,9,3915411,Ty Johnson,RB,BUF,MIN,A,W,PLAYED,,0,0,0,0,0,1,1,0,2,2,36,0,17,21,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873042,2026-11-08,2026,Regular,9,4374302,Amon-Ra St. Brown,WR,DET,MIA,A,W,PLAYED,,0,0,0,0,0,0,0,0,8,10,86,0,44,75,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873042,2026-11-08,2026,Regular,9,4242392,Brock Wright,TE,DET,MIA,A,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,37,63,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873042,2026-11-08,2026,Regular,9,2580216,DeAndre Carter,WR,DET,MIA,A,W,PLAYED,,0,0,0,0,0,0,0,0,1,1,5,0,2,3,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873042,2026-11-08,2026,Regular,9,5123663,Isaac TeSlaa,WR,DET,MIA,A,W,PLAYED,,0,0,0,0,0,0,0,0,1,2,9,0,31,53,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873042,2026-11-08,2026,Regular,9,3916370,Jack Fox,P,DET,MIA,A,W,PLAYED,,1,1,11,0,0,0,0,0,0,0,0,0,0,0,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873042,2026-11-08,2026,Regular,9,4602788,Jackson Meeks,TE,DET,MIA,A,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873042,2026-11-08,2026,Regular,9,4429795,Jahmyr Gibbs,RB,DET,MIA,A,W,PLAYED,,0,0,0,0,0,20,74,1,0,1,0,0,40,68,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873042,2026-11-08,2026,Regular,9,4426388,Jameson Williams,WR,DET,MIA,A,W,PLAYED,,0,0,0,0,0,1,9,0,1,2,31,0,49,83,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873042,2026-11-08,2026,Regular,9,3046779,Jared Goff,QB,DET,MIA,A,W,PLAYED,,17,25,170,0,1,4,5,0,0,0,0,0,59,100,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873042,2026-11-08,2026,Regular,9,4241217,Larry Borom,G,DET,MIA,A,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,1,2,Y,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873042,2026-11-08,2026,Regular,9,4430027,Sam LaPorta,TE,DET,MIA,A,W,PLAYED,,0,0,0,0,0,0,0,0,4,5,32,0,53,90,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873042,2026-11-08,2026,Regular,9,4912274,Sione Vaki,RB,DET,MIA,A,W,PLAYED,,0,0,0,0,0,3,14,0,2,2,7,0,19,32,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873042,2026-11-08,2026,Regular,9,4245144,Tay Martin,WR,DET,MIA,A,W,PLAYED,,0,0,0,0,0,0,0,0,1,1,11,0,2,3,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873042,2026-11-08,2026,Regular,9,3915486,Tyler Conklin,TE,DET,MIA,A,W,PLAYED,,0,0,0,0,0,0,0,0,0,1,0,0,14,24,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873045,2026-11-08,2026,Regular,9,5093923,Andrew Armstrong,WR,KC,NYJ,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,22,33,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873045,2026-11-08,2026,Regular,9,4596602,Brashard Smith,RB,KC,NYJ,H,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873045,2026-11-08,2026,Regular,9,4912218,Cyrus Allen,WR,KC,NYJ,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,1,0,0,19,29,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873045,2026-11-08,2026,Regular,9,4832955,Emmett Johnson,RB,KC,NYJ,H,W,PLAYED,,0,0,0,0,0,6,34,1,0,0,0,0,20,30,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873045,2026-11-08,2026,Regular,9,4431196,Jake Briningstool,TE,KC,NYJ,H,W,PLAYED,,0,0,0,0,0,0,0,0,1,2,3,0,15,23,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873045,2026-11-08,2026,Regular,9,5082630,Jalen Royals,WR,KC,NYJ,H,W,PLAYED,,0,0,0,0,0,0,0,0,2,2,18,0,21,32,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873045,2026-11-08,2026,Regular,9,4685489,Jaydn Ott,RB,KC,NYJ,H,W,PLAYED,,0,0,0,0,0,3,19,0,0,0,0,0,4,6,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873045,2026-11-08,2026,Regular,9,4362887,Justin Fields,QB,KC,NYJ,H,W,PLAYED,,0,0,0,0,0,2,-1,0,0,0,0,0,5,8,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873045,2026-11-08,2026,Regular,9,3118892,Justin Watson,WR,KC,NYJ,H,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873045,2026-11-08,2026,Regular,9,4567048,Kenneth Walker III,RB,KC,NYJ,H,W,PLAYED,,0,0,0,0,0,18,102,1,4,4,41,2,43,65,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873045,2026-11-08,2026,Regular,9,4256074,Khyiris Tonga,DT,KC,NYJ,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,1,2,Y,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873045,2026-11-08,2026,Regular,9,4361496,Matt Araiza,P,KC,NYJ,H,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873045,2026-11-08,2026,Regular,9,4240472,Noah Gray,TE,KC,NYJ,H,W,PLAYED,,0,0,0,0,0,0,0,0,1,1,11,0,41,62,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873045,2026-11-08,2026,Regular,9,3139477,Patrick Mahomes,QB,KC,NYJ,H,W,PLAYED,,23,31,242,2,0,2,8,0,0,0,0,0,62,94,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873045,2026-11-08,2026,Regular,9,4428331,Rashee Rice,WR,KC,NYJ,H,W,PLAYED,,0,0,0,0,0,0,0,0,5,7,49,0,38,58,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873045,2026-11-08,2026,Regular,9,15847,Travis Kelce,TE,KC,NYJ,H,W,PLAYED,,0,0,0,0,0,1,1,1,4,6,72,0,46,70,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873045,2026-11-08,2026,Regular,9,4362921,Tyquan Thornton,WR,KC,NYJ,H,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873045,2026-11-08,2026,Regular,9,4683062,Xavier Worthy,WR,KC,NYJ,H,W,PLAYED,,0,0,0,0,0,0,0,0,6,6,48,0,49,74,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873049,2026-11-08,2026,Regular,9,4259305,Bo Melton,WR,GB,NE,A,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,15,23,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873049,2026-11-08,2026,Regular,9,3149687,Chris Brooks,RB,GB,NE,A,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873049,2026-11-08,2026,Regular,9,4248528,Christian Watson,WR,GB,NE,A,W,PLAYED,,0,0,0,0,0,0,0,0,7,8,171,1,51,77,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873049,2026-11-08,2026,Regular,9,4635009,J. Michael Sturdivant,WR,GB,NE,A,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,15,23,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873049,2026-11-08,2026,Regular,9,4362249,Jayden Reed,WR,GB,NE,A,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873049,2026-11-08,2026,Regular,9,3054212,Jonnu Smith,TE,GB,NE,A,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,16,24,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873049,2026-11-08,2026,Regular,9,4036378,Jordan Love,QB,GB,NE,A,W,PLAYED,,23,29,372,3,0,1,13,1,0,0,0,0,58,88,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873049,2026-11-08,2026,Regular,9,4047365,Josh Jacobs,RB,GB,NE,A,W,PLAYED,,0,0,0,0,0,4,5,0,0,0,0,0,10,15,Y,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873049,2026-11-08,2026,Regular,9,4819231,Kaleb Johnson,RB,GB,NE,A,W,PLAYED,,0,0,0,0,0,14,68,1,0,0,0,0,26,39,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873049,2026-11-08,2026,Regular,9,4431346,Mark Redman,TE,GB,NE,A,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,24,36,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873049,2026-11-08,2026,Regular,9,4429023,MarShawn Lloyd,RB,GB,NE,A,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873049,2026-11-08,2026,Regular,9,4701936,Matthew Golden,WR,GB,NE,A,W,PLAYED,,0,0,0,0,0,0,0,0,10,10,164,1,49,74,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873049,2026-11-08,2026,Regular,9,4249836,Pierre Strong Jr.,RB,GB,NE,A,W,PLAYED,,0,0,0,0,0,8,22,0,2,2,11,0,30,45,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873049,2026-11-08,2026,Regular,9,4431487,Savion Williams,WR,GB,NE,A,W,PLAYED,,0,0,0,0,0,3,13,0,3,4,25,1,32,48,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873049,2026-11-08,2026,Regular,9,4430191,Skyy Moore,WR,GB,NE,A,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873049,2026-11-08,2026,Regular,9,4572680,Tucker Kraft,TE,GB,NE,A,W,PLAYED,,0,0,0,0,0,2,8,0,1,3,1,0,54,82,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873049,2026-11-08,2026,Regular,9,14163,Tyrod Taylor,QB,GB,NE,A,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,8,12,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873026,2026-11-01,2026,Regular,8,4385690,Dalton Kincaid,TE,BUF,BAL,H,W,PLAYED,,0,0,0,0,0,0,0,0,4,6,86,1,47,57,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873026,2026-11-01,2026,Regular,8,3930086,Dawson Knox,TE,BUF,BAL,H,W,PLAYED,,0,0,0,0,0,0,0,0,1,2,6,0,57,70,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873026,2026-11-01,2026,Regular,8,3915416,DJ Moore,WR,BUF,BAL,H,W,PLAYED,,0,0,0,0,0,1,4,0,4,7,82,1,54,66,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873026,2026-11-01,2026,Regular,8,4429805,Frank Gore Jr.,RB,BUF,BAL,H,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873026,2026-11-01,2026,Regular,8,4037235,Greg Dortch,WR,BUF,BAL,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,4,5,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873026,2026-11-01,2026,Regular,8,4573699,Jackson Hawes,TE,BUF,BAL,H,W,PLAYED,,0,0,0,0,0,0,0,0,1,2,7,0,32,39,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873026,2026-11-01,2026,Regular,8,4379399,James Cook III,RB,BUF,BAL,H,W,PLAYED,,0,0,0,0,0,21,80,1,2,3,21,0,44,54,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873026,2026-11-01,2026,Regular,8,3918298,Josh Allen,QB,BUF,BAL,H,W,PLAYED,,21,34,289,2,1,7,30,1,0,0,0,0,78,95,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873026,2026-11-01,2026,Regular,8,4242433,Joshua Palmer,WR,BUF,BAL,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,1,0,0,7,9,Y,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873026,2026-11-01,2026,Regular,8,4688552,Keleki Latu,TE,BUF,BAL,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,8,10,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873026,2026-11-01,2026,Regular,8,4635008,Keon Coleman,WR,BUF,BAL,H,W,PLAYED,,0,0,0,0,0,0,0,0,1,3,4,0,63,77,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873026,2026-11-01,2026,Regular,8,4373678,Khalil Shakir,WR,BUF,BAL,H,W,PLAYED,,0,0,0,0,0,0,0,0,5,6,64,0,55,67,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873026,2026-11-01,2026,Regular,8,3115293,Kyle Allen,QB,BUF,BAL,H,W,PLAYED,,0,0,0,0,0,2,-2,0,0,0,0,0,4,5,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873026,2026-11-01,2026,Regular,8,4429501,Ray Davis,RB,BUF,BAL,H,W,PLAYED,,0,0,0,0,0,6,30,0,0,0,0,0,17,21,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873026,2026-11-01,2026,Regular,8,4683153,Skyler Bell,WR,BUF,BAL,H,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873026,2026-11-01,2026,Regular,8,3915411,Ty Johnson,RB,BUF,BAL,H,W,PLAYED,,0,0,0,0,0,4,4,0,3,3,19,0,20,24,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873030,2026-11-01,2026,Regular,8,4374302,Amon-Ra St. Brown,WR,DET,MIN,H,W,PLAYED,,0,0,0,0,0,1,10,0,7,8,46,0,52,72,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873030,2026-11-01,2026,Regular,8,4242392,Brock Wright,TE,DET,MIN,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,55,76,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873030,2026-11-01,2026,Regular,8,5123663,Isaac TeSlaa,WR,DET,MIN,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,26,36,Y,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873030,2026-11-01,2026,Regular,8,4602788,Jackson Meeks,TE,DET,MIN,H,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873030,2026-11-01,2026,Regular,8,4429795,Jahmyr Gibbs,RB,DET,MIN,H,W,PLAYED,,0,0,0,0,0,23,153,1,2,4,15,0,55,76,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873030,2026-11-01,2026,Regular,8,4426388,Jameson Williams,WR,DET,MIN,H,W,PLAYED,,0,0,0,0,0,0,0,0,4,6,70,1,60,83,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873030,2026-11-01,2026,Regular,8,3046779,Jared Goff,QB,DET,MIN,H,W,PLAYED,,18,25,176,1,1,3,0,0,0,0,0,0,72,100,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873030,2026-11-01,2026,Regular,8,4241217,Larry Borom,G,DET,MIN,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,1,1,Y,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873030,2026-11-01,2026,Regular,8,4430027,Sam LaPorta,TE,DET,MIN,H,W,PLAYED,,0,0,0,0,0,1,2,0,3,5,33,0,67,93,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873030,2026-11-01,2026,Regular,8,4912274,Sione Vaki,RB,DET,MIN,H,W,PLAYED,,0,0,0,0,0,11,65,0,1,1,5,0,20,28,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873030,2026-11-01,2026,Regular,8,4245144,Tay Martin,WR,DET,MIN,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,2,3,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873030,2026-11-01,2026,Regular,8,3915486,Tyler Conklin,TE,DET,MIN,H,W,PLAYED,,0,0,0,0,0,0,0,0,1,1,7,0,22,31,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873033,2026-11-01,2026,Regular,8,5093923,Andrew Armstrong,WR,KC,DEN,A,L,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,22,32,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873033,2026-11-01,2026,Regular,8,4596602,Brashard Smith,RB,KC,DEN,A,L,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873033,2026-11-01,2026,Regular,8,4912218,Cyrus Allen,WR,KC,DEN,A,L,PLAYED,,0,0,0,0,0,0,0,0,2,3,20,0,31,45,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873033,2026-11-01,2026,Regular,8,4832955,Emmett Johnson,RB,KC,DEN,A,L,PLAYED,,0,0,0,0,0,1,15,0,5,5,128,1,13,19,Y,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873033,2026-11-01,2026,Regular,8,4431196,Jake Briningstool,TE,KC,DEN,A,L,PLAYED,,0,0,0,0,0,0,0,0,1,1,6,0,5,7,Y,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873033,2026-11-01,2026,Regular,8,5082630,Jalen Royals,WR,KC,DEN,A,L,PLAYED,,0,0,0,0,0,0,0,0,1,1,4,0,22,32,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873033,2026-11-01,2026,Regular,8,3118892,Justin Watson,WR,KC,DEN,A,L,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873033,2026-11-01,2026,Regular,8,4567048,Kenneth Walker III,RB,KC,DEN,A,L,PLAYED,,0,0,0,0,0,21,69,0,4,5,15,0,56,81,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873033,2026-11-01,2026,Regular,8,4256074,Khyiris Tonga,DT,KC,DEN,A,L,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873033,2026-11-01,2026,Regular,8,4361496,Matt Araiza,P,KC,DEN,A,L,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873033,2026-11-01,2026,Regular,8,4240472,Noah Gray,TE,KC,DEN,A,L,PLAYED,,0,0,0,0,0,0,0,0,2,2,15,1,37,54,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873033,2026-11-01,2026,Regular,8,3139477,Patrick Mahomes,QB,KC,DEN,A,L,PLAYED,,30,41,321,3,0,2,6,0,0,0,0,0,69,100,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873033,2026-11-01,2026,Regular,8,4428331,Rashee Rice,WR,KC,DEN,A,L,PLAYED,,0,0,0,0,0,0,0,0,7,8,53,1,39,57,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873033,2026-11-01,2026,Regular,8,15847,Travis Kelce,TE,KC,DEN,A,L,PLAYED,,0,0,0,0,0,0,0,0,5,7,67,0,54,78,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873033,2026-11-01,2026,Regular,8,4362921,Tyquan Thornton,WR,KC,DEN,A,L,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873033,2026-11-01,2026,Regular,8,4683062,Xavier Worthy,WR,KC,DEN,A,L,PLAYED,,0,0,0,0,0,0,0,0,3,6,13,0,65,94,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873023,2026-10-29,2026,Regular,8,4259305,Bo Melton,WR,GB,CAR,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,25,36,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873023,2026-10-29,2026,Regular,8,3149687,Chris Brooks,RB,GB,CAR,H,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873023,2026-10-29,2026,Regular,8,4248528,Christian Watson,WR,GB,CAR,H,W,PLAYED,,0,0,0,0,0,0,0,0,8,10,113,0,34,49,Y,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873023,2026-10-29,2026,Regular,8,4635009,J. Michael Sturdivant,WR,GB,CAR,H,W,PLAYED,,0,0,0,0,0,0,0,0,1,1,16,0,29,42,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873023,2026-10-29,2026,Regular,8,4362249,Jayden Reed,WR,GB,CAR,H,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873023,2026-10-29,2026,Regular,8,3054212,Jonnu Smith,TE,GB,CAR,H,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873023,2026-10-29,2026,Regular,8,4036378,Jordan Love,QB,GB,CAR,H,W,PLAYED,,30,41,288,3,1,0,0,0,0,0,0,0,69,100,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873023,2026-10-29,2026,Regular,8,4047365,Josh Jacobs,RB,GB,CAR,H,W,PLAYED,,0,0,0,0,0,21,39,1,6,6,13,1,49,71,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873023,2026-10-29,2026,Regular,8,4819231,Kaleb Johnson,RB,GB,CAR,H,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873023,2026-10-29,2026,Regular,8,4431346,Mark Redman,TE,GB,CAR,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,27,39,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873023,2026-10-29,2026,Regular,8,4429023,MarShawn Lloyd,RB,GB,CAR,H,W,PLAYED,,0,0,0,0,0,3,7,0,1,1,9,0,11,16,Y,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873023,2026-10-29,2026,Regular,8,4701936,Matthew Golden,WR,GB,CAR,H,W,PLAYED,,0,0,0,0,0,0,0,0,7,13,79,1,59,86,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873023,2026-10-29,2026,Regular,8,4249836,Pierre Strong Jr.,RB,GB,CAR,H,W,PLAYED,,0,0,0,0,0,1,2,0,0,0,0,0,9,13,Y,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873023,2026-10-29,2026,Regular,8,4431487,Savion Williams,WR,GB,CAR,H,W,PLAYED,,0,0,0,0,0,1,18,0,1,2,5,0,38,55,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873023,2026-10-29,2026,Regular,8,4430191,Skyy Moore,WR,GB,CAR,H,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873023,2026-10-29,2026,Regular,8,4572680,Tucker Kraft,TE,GB,CAR,H,W,PLAYED,,0,0,0,0,0,0,0,0,6,6,53,1,61,88,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873023,2026-10-29,2026,Regular,8,14163,Tyrod Taylor,QB,GB,CAR,H,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873020,2026-10-25,2026,Regular,7,4374302,Amon-Ra St. Brown,WR,DET,GB,H,W,PLAYED,,0,0,0,0,0,1,-1,0,9,11,153,0,53,78,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873020,2026-10-25,2026,Regular,7,4242392,Brock Wright,TE,DET,GB,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,38,56,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873020,2026-10-25,2026,Regular,7,5123663,Isaac TeSlaa,WR,DET,GB,H,W,PLAYED,,0,0,0,0,0,0,0,0,1,2,10,0,33,49,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873020,2026-10-25,2026,Regular,7,4602788,Jackson Meeks,TE,DET,GB,H,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873020,2026-10-25,2026,Regular,7,4429795,Jahmyr Gibbs,RB,DET,GB,H,W,PLAYED,,0,0,0,0,0,29,116,0,5,6,27,0,61,90,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873020,2026-10-25,2026,Regular,7,4426388,Jameson Williams,WR,DET,GB,H,W,PLAYED,,0,0,0,0,0,0,0,0,5,9,91,2,57,84,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873020,2026-10-25,2026,Regular,7,3046779,Jared Goff,QB,DET,GB,H,W,PLAYED,,22,32,303,2,0,2,-1,0,0,0,0,0,68,100,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873020,2026-10-25,2026,Regular,7,4241217,Larry Borom,G,DET,GB,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,12,18,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873020,2026-10-25,2026,Regular,7,4430027,Sam LaPorta,TE,DET,GB,H,W,PLAYED,,0,0,0,0,0,0,0,0,1,2,18,0,66,97,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873020,2026-10-25,2026,Regular,7,4912274,Sione Vaki,RB,DET,GB,H,W,PLAYED,,0,0,0,0,0,1,5,0,0,0,0,0,9,13,Y,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873020,2026-10-25,2026,Regular,7,4245144,Tay Martin,WR,DET,GB,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,1,1,Y,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873020,2026-10-25,2026,Regular,7,3915486,Tyler Conklin,TE,DET,GB,H,W,PLAYED,,0,0,0,0,0,0,0,0,1,1,4,0,8,12,Y,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873020,2026-10-25,2026,Regular,7,4259305,Bo Melton,WR,GB,DET,A,L,PLAYED,,0,0,0,0,0,0,0,0,1,2,4,0,13,19,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873020,2026-10-25,2026,Regular,7,3149687,Chris Brooks,RB,GB,DET,A,L,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873020,2026-10-25,2026,Regular,7,4248528,Christian Watson,WR,GB,DET,A,L,PLAYED,,0,0,0,0,0,0,0,0,5,8,57,0,54,81,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873020,2026-10-25,2026,Regular,7,4635009,J. Michael Sturdivant,WR,GB,DET,A,L,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,4,6,Y,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873020,2026-10-25,2026,Regular,7,4362249,Jayden Reed,WR,GB,DET,A,L,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873020,2026-10-25,2026,Regular,7,3054212,Jonnu Smith,TE,GB,DET,A,L,PLAYED,,0,0,0,0,0,0,0,0,1,1,9,0,17,25,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873020,2026-10-25,2026,Regular,7,4036378,Jordan Love,QB,GB,DET,A,L,PLAYED,,27,45,274,2,1,0,0,0,0,0,0,0,67,100,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873020,2026-10-25,2026,Regular,7,4047365,Josh Jacobs,RB,GB,DET,A,L,PLAYED,,0,0,0,0,0,11,36,0,5,7,55,1,35,52,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873020,2026-10-25,2026,Regular,7,4819231,Kaleb Johnson,RB,GB,DET,A,L,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873020,2026-10-25,2026,Regular,7,4431346,Mark Redman,TE,GB,DET,A,L,PLAYED,,0,0,0,0,0,0,0,0,0,1,0,0,17,25,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873020,2026-10-25,2026,Regular,7,4429023,MarShawn Lloyd,RB,GB,DET,A,L,PLAYED,,0,0,0,0,0,6,20,0,2,2,15,0,24,36,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873020,2026-10-25,2026,Regular,7,4701936,Matthew Golden,WR,GB,DET,A,L,PLAYED,,0,0,0,0,0,0,0,0,6,12,39,0,57,85,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873020,2026-10-25,2026,Regular,7,4249836,Pierre Strong Jr.,RB,GB,DET,A,L,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,8,12,Y,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873020,2026-10-25,2026,Regular,7,4431487,Savion Williams,WR,GB,DET,A,L,PLAYED,,0,0,0,0,0,2,4,0,3,3,47,0,40,60,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873020,2026-10-25,2026,Regular,7,4430191,Skyy Moore,WR,GB,DET,A,L,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873020,2026-10-25,2026,Regular,7,4572680,Tucker Kraft,TE,GB,DET,A,L,PLAYED,,0,0,0,0,0,0,0,0,4,6,48,1,59,88,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873020,2026-10-25,2026,Regular,7,14163,Tyrod Taylor,QB,GB,DET,A,L,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873022,2026-10-25,2026,Regular,7,5093923,Andrew Armstrong,WR,KC,SEA,A,L,PLAYED,,0,0,0,0,0,0,0,0,1,2,3,0,31,58,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873022,2026-10-25,2026,Regular,7,4596602,Brashard Smith,RB,KC,SEA,A,L,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873022,2026-10-25,2026,Regular,7,4912218,Cyrus Allen,WR,KC,SEA,A,L,PLAYED,,0,0,0,0,0,0,0,0,1,2,18,0,16,30,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873022,2026-10-25,2026,Regular,7,4832955,Emmett Johnson,RB,KC,SEA,A,L,PLAYED,,0,0,0,0,0,0,0,0,2,3,17,0,14,26,Y,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873022,2026-10-25,2026,Regular,7,4431196,Jake Briningstool,TE,KC,SEA,A,L,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,5,9,Y,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873022,2026-10-25,2026,Regular,7,5082630,Jalen Royals,WR,KC,SEA,A,L,PLAYED,,0,0,0,0,0,0,0,0,0,2,0,0,36,68,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873022,2026-10-25,2026,Regular,7,3118892,Justin Watson,WR,KC,SEA,A,L,PLAYED,,0,0,0,0,0,0,0,0,1,1,7,0,5,9,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873022,2026-10-25,2026,Regular,7,4567048,Kenneth Walker III,RB,KC,SEA,A,L,PLAYED,,0,0,0,0,0,14,36,0,4,5,21,0,39,74,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873022,2026-10-25,2026,Regular,7,4256074,Khyiris Tonga,DT,KC,SEA,A,L,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873022,2026-10-25,2026,Regular,7,4361496,Matt Araiza,P,KC,SEA,A,L,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873022,2026-10-25,2026,Regular,7,4240472,Noah Gray,TE,KC,SEA,A,L,PLAYED,,0,0,0,0,0,0,0,0,3,3,44,0,28,53,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873022,2026-10-25,2026,Regular,7,3139477,Patrick Mahomes,QB,KC,SEA,A,L,PLAYED,,19,33,165,0,1,2,14,0,0,0,0,0,53,100,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873022,2026-10-25,2026,Regular,7,4428331,Rashee Rice,WR,KC,SEA,A,L,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873022,2026-10-25,2026,Regular,7,15847,Travis Kelce,TE,KC,SEA,A,L,PLAYED,,0,0,0,0,0,0,0,0,4,8,44,0,44,83,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873022,2026-10-25,2026,Regular,7,4362921,Tyquan Thornton,WR,KC,SEA,A,L,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873022,2026-10-25,2026,Regular,7,4683062,Xavier Worthy,WR,KC,SEA,A,L,PLAYED,,0,0,0,0,0,0,0,0,3,6,11,0,46,87,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873005,2026-10-18,2026,Regular,6,4385690,Dalton Kincaid,TE,BUF,LV,A,W,PLAYED,,0,0,0,0,0,0,0,0,7,8,38,0,49,72,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873005,2026-10-18,2026,Regular,6,3930086,Dawson Knox,TE,BUF,LV,A,W,PLAYED,,0,0,0,0,0,0,0,0,1,1,0,0,47,69,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873005,2026-10-18,2026,Regular,6,3915416,DJ Moore,WR,BUF,LV,A,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873005,2026-10-18,2026,Regular,6,4429805,Frank Gore Jr.,RB,BUF,LV,A,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873005,2026-10-18,2026,Regular,6,4573699,Jackson Hawes,TE,BUF,LV,A,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,25,37,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873005,2026-10-18,2026,Regular,6,4379399,James Cook III,RB,BUF,LV,A,W,PLAYED,,0,0,0,0,0,22,95,1,3,3,58,0,45,66,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873005,2026-10-18,2026,Regular,6,3918298,Josh Allen,QB,BUF,LV,A,W,PLAYED,,23,33,255,2,0,5,1,0,0,0,0,0,68,100,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873005,2026-10-18,2026,Regular,6,4242433,Joshua Palmer,WR,BUF,LV,A,W,PLAYED,,0,0,0,0,0,0,0,0,1,2,37,0,17,25,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873005,2026-10-18,2026,Regular,6,4688552,Keleki Latu,TE,BUF,LV,A,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,5,7,Y,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873005,2026-10-18,2026,Regular,6,4635008,Keon Coleman,WR,BUF,LV,A,W,PLAYED,,0,0,0,0,0,0,0,0,4,6,59,1,58,85,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873005,2026-10-18,2026,Regular,6,4373678,Khalil Shakir,WR,BUF,LV,A,W,PLAYED,,0,0,0,0,0,0,0,0,4,6,34,1,41,60,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873005,2026-10-18,2026,Regular,6,4429501,Ray Davis,RB,BUF,LV,A,W,PLAYED,,0,0,0,0,0,1,4,0,1,1,5,0,9,13,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873005,2026-10-18,2026,Regular,6,4683153,Skyler Bell,WR,BUF,LV,A,W,PLAYED,,0,0,0,0,0,0,0,0,0,1,0,0,30,44,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873005,2026-10-18,2026,Regular,6,3915411,Ty Johnson,RB,BUF,LV,A,W,PLAYED,,0,0,0,0,0,1,3,0,2,2,24,0,12,18,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873006,2026-10-18,2026,Regular,6,5093923,Andrew Armstrong,WR,KC,LAC,H,W,PLAYED,,0,0,0,0,0,0,0,0,1,2,13,0,42,69,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873006,2026-10-18,2026,Regular,6,4596602,Brashard Smith,RB,KC,LAC,H,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873006,2026-10-18,2026,Regular,6,4912218,Cyrus Allen,WR,KC,LAC,H,W,PLAYED,,0,0,0,0,0,0,0,0,2,2,27,0,9,15,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873006,2026-10-18,2026,Regular,6,4832955,Emmett Johnson,RB,KC,LAC,H,W,PLAYED,,0,0,0,0,0,3,6,0,2,3,18,0,18,30,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873006,2026-10-18,2026,Regular,6,4431196,Jake Briningstool,TE,KC,LAC,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,10,16,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873006,2026-10-18,2026,Regular,6,5082630,Jalen Royals,WR,KC,LAC,H,W,PLAYED,,0,0,0,0,0,0,0,0,2,4,24,0,45,74,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873006,2026-10-18,2026,Regular,6,3118892,Justin Watson,WR,KC,LAC,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,1,2,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873006,2026-10-18,2026,Regular,6,4567048,Kenneth Walker III,RB,KC,LAC,H,W,PLAYED,,0,0,0,0,0,19,128,2,2,3,11,0,45,74,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873006,2026-10-18,2026,Regular,6,4256074,Khyiris Tonga,DT,KC,LAC,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,1,2,Y,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873006,2026-10-18,2026,Regular,6,4361496,Matt Araiza,P,KC,LAC,H,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873006,2026-10-18,2026,Regular,6,4240472,Noah Gray,TE,KC,LAC,H,W,PLAYED,,0,0,0,0,0,0,0,0,3,3,53,0,39,64,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873006,2026-10-18,2026,Regular,6,3139477,Patrick Mahomes,QB,KC,LAC,H,W,PLAYED,,23,30,272,0,1,5,16,0,0,0,0,0,61,100,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873006,2026-10-18,2026,Regular,6,4428331,Rashee Rice,WR,KC,LAC,H,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873006,2026-10-18,2026,Regular,6,15847,Travis Kelce,TE,KC,LAC,H,W,PLAYED,,0,0,0,0,0,0,0,0,4,5,53,0,40,66,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873006,2026-10-18,2026,Regular,6,4362921,Tyquan Thornton,WR,KC,LAC,H,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873006,2026-10-18,2026,Regular,6,4683062,Xavier Worthy,WR,KC,LAC,H,W,PLAYED,,0,0,0,0,0,0,0,0,7,7,73,0,51,84,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873007,2026-10-18,2026,Regular,6,4259305,Bo Melton,WR,GB,DAL,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,18,24,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873007,2026-10-18,2026,Regular,6,3149687,Chris Brooks,RB,GB,DAL,H,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873007,2026-10-18,2026,Regular,6,4248528,Christian Watson,WR,GB,DAL,H,W,PLAYED,,0,0,0,0,0,0,0,0,3,8,64,0,66,88,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873007,2026-10-18,2026,Regular,6,4635009,J. Michael Sturdivant,WR,GB,DAL,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,4,5,Y,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873007,2026-10-18,2026,Regular,6,4362249,Jayden Reed,WR,GB,DAL,H,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873007,2026-10-18,2026,Regular,6,3054212,Jonnu Smith,TE,GB,DAL,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,9,12,Y,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873007,2026-10-18,2026,Regular,6,4036378,Jordan Love,QB,GB,DAL,H,W,PLAYED,,23,41,276,1,1,4,12,1,0,0,0,0,75,100,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873007,2026-10-18,2026,Regular,6,4819231,Kaleb Johnson,RB,GB,DAL,H,W,PLAYED,,0,0,0,0,0,1,-2,0,0,0,0,0,4,5,Y,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873007,2026-10-18,2026,Regular,6,4431346,Mark Redman,TE,GB,DAL,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,25,33,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401873007,2026-10-18,2026,Regular,6,4429023,MarShawn Lloyd,RB,GB,DAL,H,W,PLAYED,,0,0,0,0,0,8,10,0,0,1,0,0,30,40,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873007,2026-10-18,2026,Regular,6,4701936,Matthew Golden,WR,GB,DAL,H,W,PLAYED,,0,0,0,0,0,0,0,0,6,13,104,1,63,84,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873007,2026-10-18,2026,Regular,6,4249836,Pierre Strong Jr.,RB,GB,DAL,H,W,PLAYED,,0,0,0,0,0,11,28,0,5,6,39,0,41,55,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873007,2026-10-18,2026,Regular,6,4431487,Savion Williams,WR,GB,DAL,H,W,PLAYED,,0,0,0,0,0,2,9,0,4,4,32,0,40,53,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873007,2026-10-18,2026,Regular,6,4430191,Skyy Moore,WR,GB,DAL,H,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401873007,2026-10-18,2026,Regular,6,4572680,Tucker Kraft,TE,GB,DAL,H,W,PLAYED,,0,0,0,0,0,0,0,0,5,8,37,0,58,77,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401873007,2026-10-18,2026,Regular,6,14163,Tyrod Taylor,QB,GB,DAL,H,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401872994,2026-10-12,2026,Regular,5,4385690,Dalton Kincaid,TE,BUF,LAR,A,W,PLAYED,,0,0,0,0,0,0,0,0,1,2,7,0,45,70,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872994,2026-10-12,2026,Regular,5,3930086,Dawson Knox,TE,BUF,LAR,A,W,PLAYED,,0,0,0,0,0,0,0,0,1,3,6,0,45,70,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872994,2026-10-12,2026,Regular,5,3915416,DJ Moore,WR,BUF,LAR,A,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401872994,2026-10-12,2026,Regular,5,4429805,Frank Gore Jr.,RB,BUF,LAR,A,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401872994,2026-10-12,2026,Regular,5,4573699,Jackson Hawes,TE,BUF,LAR,A,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,28,44,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401872994,2026-10-12,2026,Regular,5,4379399,James Cook III,RB,BUF,LAR,A,W,PLAYED,,0,0,0,0,0,25,111,2,1,1,7,0,40,62,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872994,2026-10-12,2026,Regular,5,3918298,Josh Allen,QB,BUF,LAR,A,W,PLAYED,,12,19,210,1,1,10,121,1,0,0,0,0,64,100,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872994,2026-10-12,2026,Regular,5,4242433,Joshua Palmer,WR,BUF,LAR,A,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401872994,2026-10-12,2026,Regular,5,4688552,Keleki Latu,TE,BUF,LAR,A,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,3,5,Y,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401872994,2026-10-12,2026,Regular,5,4635008,Keon Coleman,WR,BUF,LAR,A,W,PLAYED,,0,0,0,0,0,0,0,0,1,2,7,1,45,70,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872994,2026-10-12,2026,Regular,5,4373678,Khalil Shakir,WR,BUF,LAR,A,W,PLAYED,,0,0,0,0,0,0,0,0,3,3,80,0,44,69,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872994,2026-10-12,2026,Regular,5,4429501,Ray Davis,RB,BUF,LAR,A,W,PLAYED,,0,0,0,0,0,2,2,0,1,1,31,0,10,16,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872994,2026-10-12,2026,Regular,5,4683153,Skyler Bell,WR,BUF,LAR,A,W,PLAYED,,0,0,0,0,0,0,0,0,0,2,0,0,39,61,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872994,2026-10-12,2026,Regular,5,3915411,Ty Johnson,RB,BUF,LAR,A,W,PLAYED,,0,0,0,0,0,0,0,0,4,4,72,0,14,22,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872990,2026-10-11,2026,Regular,5,4259305,Bo Melton,WR,GB,CHI,H,W,PLAYED,,0,0,0,0,0,0,0,0,3,4,20,0,30,49,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872990,2026-10-11,2026,Regular,5,3149687,Chris Brooks,RB,GB,CHI,H,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401872990,2026-10-11,2026,Regular,5,4248528,Christian Watson,WR,GB,CHI,H,W,PLAYED,,0,0,0,0,0,0,0,0,6,8,143,2,49,80,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872990,2026-10-11,2026,Regular,5,4635009,J. Michael Sturdivant,WR,GB,CHI,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,8,13,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401872990,2026-10-11,2026,Regular,5,4362249,Jayden Reed,WR,GB,CHI,H,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401872990,2026-10-11,2026,Regular,5,3054212,Jonnu Smith,TE,GB,CHI,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,21,34,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401872990,2026-10-11,2026,Regular,5,4036378,Jordan Love,QB,GB,CHI,H,W,PLAYED,,25,31,367,2,0,1,6,0,0,0,0,0,59,97,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872990,2026-10-11,2026,Regular,5,4819231,Kaleb Johnson,RB,GB,CHI,H,W,PLAYED,,0,0,0,0,0,7,26,0,0,0,0,0,9,15,Y,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872990,2026-10-11,2026,Regular,5,4431346,Mark Redman,TE,GB,CHI,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,21,34,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401872990,2026-10-11,2026,Regular,5,4429023,MarShawn Lloyd,RB,GB,CHI,H,W,PLAYED,,0,0,0,0,0,10,31,2,1,2,6,0,27,44,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872990,2026-10-11,2026,Regular,5,4701936,Matthew Golden,WR,GB,CHI,H,W,PLAYED,,0,0,0,0,0,0,0,0,6,7,123,0,47,77,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872990,2026-10-11,2026,Regular,5,4249836,Pierre Strong Jr.,RB,GB,CHI,H,W,PLAYED,,0,0,0,0,0,5,7,0,3,4,11,0,25,41,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872990,2026-10-11,2026,Regular,5,4430191,Skyy Moore,WR,GB,CHI,H,W,PLAYED,,0,0,0,0,0,0,0,0,1,1,0,0,11,18,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872990,2026-10-11,2026,Regular,5,4572680,Tucker Kraft,TE,GB,CHI,H,W,PLAYED,,0,0,0,0,0,1,2,0,5,5,64,0,47,77,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872990,2026-10-11,2026,Regular,5,14163,Tyrod Taylor,QB,GB,CHI,H,W,PLAYED,,0,0,0,0,0,2,-2,0,0,0,0,0,2,3,Y,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872991,2026-10-11,2026,Regular,5,4374302,Amon-Ra St. Brown,WR,DET,ARI,A,W,PLAYED,,0,0,0,0,0,0,0,0,6,11,69,0,57,86,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872991,2026-10-11,2026,Regular,5,4242392,Brock Wright,TE,DET,ARI,A,W,PLAYED,,0,0,0,0,0,0,0,0,1,1,11,0,44,67,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872991,2026-10-11,2026,Regular,5,5123663,Isaac TeSlaa,WR,DET,ARI,A,W,PLAYED,,0,0,0,0,0,0,0,0,0,2,0,0,26,39,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872991,2026-10-11,2026,Regular,5,4602788,Jackson Meeks,TE,DET,ARI,A,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401872991,2026-10-11,2026,Regular,5,4429795,Jahmyr Gibbs,RB,DET,ARI,A,W,PLAYED,,0,0,0,0,0,25,151,2,5,6,56,0,46,70,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872991,2026-10-11,2026,Regular,5,4426388,Jameson Williams,WR,DET,ARI,A,W,PLAYED,,0,0,0,0,0,0,0,0,2,4,47,2,59,89,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872991,2026-10-11,2026,Regular,5,3046779,Jared Goff,QB,DET,ARI,A,W,PLAYED,,19,30,271,3,0,1,1,1,0,0,0,0,63,95,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872991,2026-10-11,2026,Regular,5,3044720,Joshua Dobbs,QB,DET,ARI,A,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,3,5,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401872991,2026-10-11,2026,Regular,5,4241217,Larry Borom,G,DET,ARI,A,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,8,12,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401872991,2026-10-11,2026,Regular,5,4430027,Sam LaPorta,TE,DET,ARI,A,W,PLAYED,,0,0,0,0,0,0,0,0,5,5,88,1,59,89,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872991,2026-10-11,2026,Regular,5,4912274,Sione Vaki,RB,DET,ARI,A,W,PLAYED,,0,0,0,0,0,6,11,0,0,0,0,0,23,35,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872991,2026-10-11,2026,Regular,5,4245144,Tay Martin,WR,DET,ARI,A,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,3,5,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401872991,2026-10-11,2026,Regular,5,3915486,Tyler Conklin,TE,DET,ARI,A,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,8,12,Y,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401872968,2026-10-04,2026,Regular,4,4259305,Bo Melton,WR,GB,TB,A,W,PLAYED,,0,0,0,0,0,0,0,0,0,1,0,0,11,18,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872968,2026-10-04,2026,Regular,4,3149687,Chris Brooks,RB,GB,TB,A,W,PLAYED,,0,0,0,0,0,4,30,0,1,1,5,0,10,17,Y,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872968,2026-10-04,2026,Regular,4,4248528,Christian Watson,WR,GB,TB,A,W,PLAYED,,0,0,0,0,0,0,0,0,3,3,47,0,41,68,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872968,2026-10-04,2026,Regular,4,4635009,J. Michael Sturdivant,WR,GB,TB,A,W,PLAYED,,0,0,0,0,0,0,0,0,0,1,0,0,2,3,Y,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872968,2026-10-04,2026,Regular,4,4362249,Jayden Reed,WR,GB,TB,A,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401872968,2026-10-04,2026,Regular,4,3054212,Jonnu Smith,TE,GB,TB,A,W,PLAYED,,0,0,0,0,0,0,0,0,1,1,19,0,13,22,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872968,2026-10-04,2026,Regular,4,4036378,Jordan Love,QB,GB,TB,A,W,PLAYED,,22,30,197,2,1,4,-8,0,0,0,0,0,60,100,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872968,2026-10-04,2026,Regular,4,4819231,Kaleb Johnson,RB,GB,TB,A,W,PLAYED,,0,0,0,0,0,8,42,0,0,0,0,0,17,28,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872968,2026-10-04,2026,Regular,4,4431346,Mark Redman,TE,GB,TB,A,W,PLAYED,,0,0,0,0,0,0,0,0,2,2,29,0,28,47,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872968,2026-10-04,2026,Regular,4,4429023,MarShawn Lloyd,RB,GB,TB,A,W,PLAYED,,0,0,0,0,0,7,13,0,5,5,36,0,33,55,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872968,2026-10-04,2026,Regular,4,4701936,Matthew Golden,WR,GB,TB,A,W,PLAYED,,0,0,0,0,0,1,6,0,3,7,21,1,53,88,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872968,2026-10-04,2026,Regular,4,4430191,Skyy Moore,WR,GB,TB,A,W,PLAYED,,0,0,0,0,0,0,0,0,1,2,-2,0,23,38,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872968,2026-10-04,2026,Regular,4,4572680,Tucker Kraft,TE,GB,TB,A,W,PLAYED,,0,0,0,0,0,1,3,0,6,7,42,1,55,92,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872971,2026-10-04,2026,Regular,4,4385690,Dalton Kincaid,TE,BUF,NE,H,L,PLAYED,,0,0,0,0,0,0,0,0,1,2,7,0,35,59,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872971,2026-10-04,2026,Regular,4,3930086,Dawson Knox,TE,BUF,NE,H,L,PLAYED,,0,0,0,0,0,0,0,0,2,2,13,0,36,61,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872971,2026-10-04,2026,Regular,4,3915416,DJ Moore,WR,BUF,NE,H,L,PLAYED,,0,0,0,0,0,1,6,0,1,2,11,0,23,39,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872971,2026-10-04,2026,Regular,4,4429805,Frank Gore Jr.,RB,BUF,NE,H,L,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401872971,2026-10-04,2026,Regular,4,4037235,Greg Dortch,WR,BUF,NE,H,L,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,2,3,Y,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401872971,2026-10-04,2026,Regular,4,4573699,Jackson Hawes,TE,BUF,NE,H,L,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,14,24,Y,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401872971,2026-10-04,2026,Regular,4,4379399,James Cook III,RB,BUF,NE,H,L,PLAYED,,0,0,0,0,0,12,75,1,2,2,8,0,35,59,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872971,2026-10-04,2026,Regular,4,3918298,Josh Allen,QB,BUF,NE,H,L,PLAYED,,23,33,253,1,1,5,4,1,0,0,0,0,59,100,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872971,2026-10-04,2026,Regular,4,4242433,Joshua Palmer,WR,BUF,NE,H,L,PLAYED,,0,0,0,0,0,0,0,0,1,4,3,0,35,59,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872971,2026-10-04,2026,Regular,4,4688552,Keleki Latu,TE,BUF,NE,H,L,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,1,2,Y,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401872971,2026-10-04,2026,Regular,4,4635008,Keon Coleman,WR,BUF,NE,H,L,PLAYED,,0,0,0,0,0,0,0,0,6,7,116,1,46,78,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872971,2026-10-04,2026,Regular,4,4373678,Khalil Shakir,WR,BUF,NE,H,L,PLAYED,,0,0,0,0,0,0,0,0,7,8,82,0,45,76,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872971,2026-10-04,2026,Regular,4,4429501,Ray Davis,RB,BUF,NE,H,L,PLAYED,,0,0,0,0,0,1,3,0,1,1,4,0,4,7,Y,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872971,2026-10-04,2026,Regular,4,3915411,Ty Johnson,RB,BUF,NE,H,L,PLAYED,,0,0,0,0,0,1,3,0,2,2,9,0,19,32,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872976,2026-10-04,2026,Regular,4,4596602,Brashard Smith,RB,KC,LV,A,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,2,3,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401872976,2026-10-04,2026,Regular,4,4912218,Cyrus Allen,WR,KC,LV,A,W,PLAYED,,0,0,0,0,0,0,0,0,0,1,0,0,5,8,Y,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872976,2026-10-04,2026,Regular,4,4832955,Emmett Johnson,RB,KC,LV,A,W,PLAYED,,0,0,0,0,0,0,0,0,1,1,10,0,16,27,Y,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872976,2026-10-04,2026,Regular,4,4431196,Jake Briningstool,TE,KC,LV,A,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,8,13,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401872976,2026-10-04,2026,Regular,4,5082630,Jalen Royals,WR,KC,LV,A,W,PLAYED,,0,0,0,0,0,0,0,0,0,2,0,0,38,63,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872976,2026-10-04,2026,Regular,4,4567048,Kenneth Walker III,RB,KC,LV,A,W,PLAYED,,0,0,0,0,0,22,177,2,1,1,2,0,45,75,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872976,2026-10-04,2026,Regular,4,4256074,Khyiris Tonga,DT,KC,LV,A,W,PLAYED,,0,0,0,0,0,1,0,0,0,0,0,0,3,5,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872976,2026-10-04,2026,Regular,4,4361496,Matt Araiza,P,KC,LV,A,W,PLAYED,,0,0,0,0,0,1,12,0,0,0,0,0,0,0,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872976,2026-10-04,2026,Regular,4,4240472,Noah Gray,TE,KC,LV,A,W,PLAYED,,0,0,0,0,0,0,0,0,2,3,17,0,41,68,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872976,2026-10-04,2026,Regular,4,3139477,Patrick Mahomes,QB,KC,LV,A,W,PLAYED,,15,30,225,2,0,2,0,0,0,0,0,0,60,100,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872976,2026-10-04,2026,Regular,4,4428331,Rashee Rice,WR,KC,LV,A,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,6,10,Y,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401872976,2026-10-04,2026,Regular,4,15847,Travis Kelce,TE,KC,LV,A,W,PLAYED,,0,0,0,0,0,0,0,0,2,4,15,0,50,83,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872976,2026-10-04,2026,Regular,4,4362921,Tyquan Thornton,WR,KC,LV,A,W,PLAYED,,0,0,0,0,0,0,0,0,5,8,111,2,38,63,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872976,2026-10-04,2026,Regular,4,4683062,Xavier Worthy,WR,KC,LV,A,W,PLAYED,,0,0,0,0,0,0,0,0,4,7,70,0,45,75,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872978,2026-10-04,2026,Regular,4,4374302,Amon-Ra St. Brown,WR,DET,CAR,A,L,PLAYED,,0,0,0,0,0,0,0,0,8,11,75,0,68,96,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872978,2026-10-04,2026,Regular,4,4242392,Brock Wright,TE,DET,CAR,A,L,PLAYED,,0,0,0,0,0,0,0,0,1,2,8,0,25,35,Y,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872978,2026-10-04,2026,Regular,4,5123663,Isaac TeSlaa,WR,DET,CAR,A,L,PLAYED,,0,0,0,0,0,0,0,0,4,8,95,0,58,82,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872978,2026-10-04,2026,Regular,4,4602788,Jackson Meeks,TE,DET,CAR,A,L,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401872978,2026-10-04,2026,Regular,4,4429795,Jahmyr Gibbs,RB,DET,CAR,A,L,PLAYED,,0,0,0,0,0,15,46,1,4,7,31,0,62,87,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872978,2026-10-04,2026,Regular,4,4426388,Jameson Williams,WR,DET,CAR,A,L,PLAYED,,0,0,0,0,0,0,0,0,6,8,102,0,70,99,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872978,2026-10-04,2026,Regular,4,3046779,Jared Goff,QB,DET,CAR,A,L,PLAYED,,32,52,412,1,0,0,0,0,0,0,0,0,71,100,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872978,2026-10-04,2026,Regular,4,4241217,Larry Borom,G,DET,CAR,A,L,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,2,3,Y,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401872978,2026-10-04,2026,Regular,4,4430027,Sam LaPorta,TE,DET,CAR,A,L,PLAYED,,0,0,0,0,0,0,0,0,8,13,84,1,56,79,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872978,2026-10-04,2026,Regular,4,4912274,Sione Vaki,RB,DET,CAR,A,L,PLAYED,,0,0,0,0,0,0,0,0,1,2,17,0,12,17,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872952,2026-09-27,2026,Regular,3,4596602,Brashard Smith,RB,KC,MIA,A,W,PLAYED,,0,0,0,0,0,0,0,0,1,1,4,0,4,8,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872952,2026-09-27,2026,Regular,3,4912218,Cyrus Allen,WR,KC,MIA,A,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,1,2,Y,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401872952,2026-09-27,2026,Regular,3,4832955,Emmett Johnson,RB,KC,MIA,A,W,PLAYED,,0,0,0,0,0,6,17,0,0,0,0,0,14,27,Y,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872952,2026-09-27,2026,Regular,3,4431196,Jake Briningstool,TE,KC,MIA,A,W,PLAYED,,0,0,0,0,0,0,0,0,0,1,0,0,6,12,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872952,2026-09-27,2026,Regular,3,5082630,Jalen Royals,WR,KC,MIA,A,W,PLAYED,,0,0,0,0,0,0,0,0,1,1,11,0,10,19,Y,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872952,2026-09-27,2026,Regular,3,4567048,Kenneth Walker III,RB,KC,MIA,A,W,PLAYED,,0,0,0,0,0,18,70,1,2,2,3,1,38,73,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872952,2026-09-27,2026,Regular,3,4256074,Khyiris Tonga,DT,KC,MIA,A,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401872952,2026-09-27,2026,Regular,3,4240472,Noah Gray,TE,KC,MIA,A,W,PLAYED,,0,0,0,0,0,0,0,0,3,3,39,0,33,63,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872952,2026-09-27,2026,Regular,3,3139477,Patrick Mahomes,QB,KC,MIA,A,W,PLAYED,,20,24,246,2,1,1,1,0,0,0,0,0,52,100,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872952,2026-09-27,2026,Regular,3,4428331,Rashee Rice,WR,KC,MIA,A,W,PLAYED,,0,0,0,0,0,0,0,0,7,9,88,0,40,77,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872952,2026-09-27,2026,Regular,3,15847,Travis Kelce,TE,KC,MIA,A,W,PLAYED,,0,0,0,0,0,0,0,0,2,2,59,1,41,79,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872952,2026-09-27,2026,Regular,3,4362921,Tyquan Thornton,WR,KC,MIA,A,W,PLAYED,,0,0,0,0,0,0,0,0,2,2,22,0,24,46,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872952,2026-09-27,2026,Regular,3,4683062,Xavier Worthy,WR,KC,MIA,A,W,PLAYED,,0,0,0,0,0,0,0,0,2,2,20,0,43,83,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872953,2026-09-27,2026,Regular,3,4385690,Dalton Kincaid,TE,BUF,LAC,H,W,PLAYED,,0,0,0,0,0,0,0,0,2,3,38,0,44,67,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872953,2026-09-27,2026,Regular,3,3930086,Dawson Knox,TE,BUF,LAC,H,W,PLAYED,,0,0,0,0,0,1,0,0,1,1,5,0,46,70,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872953,2026-09-27,2026,Regular,3,3915416,DJ Moore,WR,BUF,LAC,H,W,PLAYED,,0,0,0,0,0,0,0,0,6,10,67,0,42,64,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872953,2026-09-27,2026,Regular,3,4429805,Frank Gore Jr.,RB,BUF,LAC,H,W,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401872953,2026-09-27,2026,Regular,3,4037235,Greg Dortch,WR,BUF,LAC,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,5,8,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401872953,2026-09-27,2026,Regular,3,4573699,Jackson Hawes,TE,BUF,LAC,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,1,0,0,25,38,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872953,2026-09-27,2026,Regular,3,4379399,James Cook III,RB,BUF,LAC,H,W,PLAYED,,0,0,0,0,0,24,154,1,0,1,0,0,44,67,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872953,2026-09-27,2026,Regular,3,3918298,Josh Allen,QB,BUF,LAC,H,W,PLAYED,,16,26,204,0,2,8,22,2,1,1,1,0,66,100,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872953,2026-09-27,2026,Regular,3,4242433,Joshua Palmer,WR,BUF,LAC,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,21,32,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401872953,2026-09-27,2026,Regular,3,4688552,Keleki Latu,TE,BUF,LAC,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,3,5,Y,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401872953,2026-09-27,2026,Regular,3,4635008,Keon Coleman,WR,BUF,LAC,H,W,PLAYED,,0,0,0,0,0,0,0,0,1,2,37,0,32,48,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872953,2026-09-27,2026,Regular,3,4373678,Khalil Shakir,WR,BUF,LAC,H,W,PLAYED,,0,0,0,0,0,0,0,0,1,3,6,0,48,73,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872953,2026-09-27,2026,Regular,3,4429501,Ray Davis,RB,BUF,LAC,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,5,8,Y,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401872953,2026-09-27,2026,Regular,3,3915411,Ty Johnson,RB,BUF,LAC,H,W,PLAYED,,0,0,0,0,0,0,0,0,4,4,50,0,15,23,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872954,2026-09-27,2026,Regular,3,4374302,Amon-Ra St. Brown,WR,DET,NYJ,H,W,PLAYED,,0,0,0,0,0,0,0,0,4,8,19,1,48,74,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872954,2026-09-27,2026,Regular,3,4242392,Brock Wright,TE,DET,NYJ,H,W,PLAYED,,0,0,0,0,0,0,0,0,2,2,7,0,38,58,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872954,2026-09-27,2026,Regular,3,5123663,Isaac TeSlaa,WR,DET,NYJ,H,W,PLAYED,,0,0,0,0,0,0,0,0,3,3,66,0,31,48,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872954,2026-09-27,2026,Regular,3,4602788,Jackson Meeks,TE,DET,NYJ,H,W,PLAYED,,0,0,0,0,0,0,0,0,1,1,8,0,10,15,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872954,2026-09-27,2026,Regular,3,4383429,Jacob Saylors,RB,DET,NYJ,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,2,3,Y,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401872954,2026-09-27,2026,Regular,3,4429795,Jahmyr Gibbs,RB,DET,NYJ,H,W,PLAYED,,0,0,0,0,0,20,99,2,7,8,65,1,45,69,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872954,2026-09-27,2026,Regular,3,4426388,Jameson Williams,WR,DET,NYJ,H,W,PLAYED,,0,0,0,0,0,0,0,0,4,4,49,0,53,82,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872954,2026-09-27,2026,Regular,3,3046779,Jared Goff,QB,DET,NYJ,H,W,PLAYED,,25,32,269,2,0,4,6,0,0,0,0,0,65,100,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872954,2026-09-27,2026,Regular,3,4241217,Larry Borom,G,DET,NYJ,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,15,23,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401872954,2026-09-27,2026,Regular,3,4430027,Sam LaPorta,TE,DET,NYJ,H,W,PLAYED,,0,0,0,0,0,0,0,0,3,4,44,0,60,92,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872954,2026-09-27,2026,Regular,3,4912274,Sione Vaki,RB,DET,NYJ,H,W,PLAYED,,0,0,0,0,0,6,26,0,1,1,11,0,20,31,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872954,2026-09-27,2026,Regular,3,4245144,Tay Martin,WR,DET,NYJ,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,2,3,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401872948,2026-09-24,2026,Regular,3,4259305,Bo Melton,WR,GB,ATL,H,L,PLAYED,,0,0,0,0,0,0,0,0,0,1,0,0,21,32,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872948,2026-09-24,2026,Regular,3,3149687,Chris Brooks,RB,GB,ATL,H,L,PLAYED,,0,0,0,0,0,0,0,0,1,1,4,0,27,41,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872948,2026-09-24,2026,Regular,3,4248528,Christian Watson,WR,GB,ATL,H,L,PLAYED,,0,0,0,0,0,0,0,0,7,10,96,1,53,80,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872948,2026-09-24,2026,Regular,3,4635009,J. Michael Sturdivant,WR,GB,ATL,H,L,PLAYED,,0,0,0,0,0,0,0,0,3,3,22,0,21,32,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872948,2026-09-24,2026,Regular,3,4362249,Jayden Reed,WR,GB,ATL,H,L,DNP,No offensive snaps (inactive / injured / DNP),,,,,,,,,,,,,,,,OK (not counted),,inferred,2026-12-02T19:57:30Z
+401872948,2026-09-24,2026,Regular,3,3054212,Jonnu Smith,TE,GB,ATL,H,L,PLAYED,,0,0,0,0,0,0,0,0,2,3,16,0,22,33,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872948,2026-09-24,2026,Regular,3,4036378,Jordan Love,QB,GB,ATL,H,L,PLAYED,,28,53,312,2,1,1,0,0,0,0,0,0,66,100,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872948,2026-09-24,2026,Regular,3,4819231,Kaleb Johnson,RB,GB,ATL,H,L,PLAYED,,0,0,0,0,0,4,6,0,1,3,10,0,24,36,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872948,2026-09-24,2026,Regular,3,4431346,Mark Redman,TE,GB,ATL,H,L,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,8,12,Y,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401872948,2026-09-24,2026,Regular,3,4429023,MarShawn Lloyd,RB,GB,ATL,H,L,PLAYED,,0,0,0,0,0,4,11,0,2,3,7,0,15,23,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872948,2026-09-24,2026,Regular,3,4701936,Matthew Golden,WR,GB,ATL,H,L,PLAYED,,0,0,0,0,0,0,0,0,5,12,100,1,54,82,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872948,2026-09-24,2026,Regular,3,4430191,Skyy Moore,WR,GB,ATL,H,L,PLAYED,,0,0,0,0,0,0,0,0,3,7,31,0,34,52,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872948,2026-09-24,2026,Regular,3,4572680,Tucker Kraft,TE,GB,ATL,H,L,PLAYED,,0,0,0,0,0,0,0,0,4,8,26,0,50,76,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872936,2026-09-20,2026,Regular,2,4259305,Bo Melton,WR,GB,NYJ,A,W,PLAYED,,0,0,0,0,0,0,0,0,0,1,0,0,9,15,Y,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872936,2026-09-20,2026,Regular,2,3149687,Chris Brooks,RB,GB,NYJ,A,W,PLAYED,,0,0,0,0,0,4,11,0,1,2,15,0,27,46,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872936,2026-09-20,2026,Regular,2,4248528,Christian Watson,WR,GB,NYJ,A,W,PLAYED,,0,0,0,0,0,0,0,0,4,11,41,1,53,90,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872936,2026-09-20,2026,Regular,2,4635009,J. Michael Sturdivant,WR,GB,NYJ,A,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,9,15,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401872936,2026-09-20,2026,Regular,2,4362249,Jayden Reed,WR,GB,NYJ,A,W,PLAYED,,0,0,0,0,0,0,0,0,1,1,4,0,2,3,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872936,2026-09-20,2026,Regular,2,3054212,Jonnu Smith,TE,GB,NYJ,A,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,13,22,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401872936,2026-09-20,2026,Regular,2,4036378,Jordan Love,QB,GB,NYJ,A,W,PLAYED,,16,29,145,2,0,0,0,0,0,0,0,0,59,100,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872936,2026-09-20,2026,Regular,2,4819231,Kaleb Johnson,RB,GB,NYJ,A,W,PLAYED,,0,0,0,0,0,8,32,0,0,0,0,0,16,27,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872936,2026-09-20,2026,Regular,2,4431346,Mark Redman,TE,GB,NYJ,A,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,20,34,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401872936,2026-09-20,2026,Regular,2,4429023,MarShawn Lloyd,RB,GB,NYJ,A,W,PLAYED,,0,0,0,0,0,6,20,0,2,2,6,1,16,27,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872936,2026-09-20,2026,Regular,2,4701936,Matthew Golden,WR,GB,NYJ,A,W,PLAYED,,0,0,0,0,0,0,0,0,4,6,58,0,51,86,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872936,2026-09-20,2026,Regular,2,4430191,Skyy Moore,WR,GB,NYJ,A,W,PLAYED,,0,0,0,0,0,0,0,0,2,3,6,0,21,36,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872936,2026-09-20,2026,Regular,2,4572680,Tucker Kraft,TE,GB,NYJ,A,W,PLAYED,,0,0,0,0,0,0,0,0,2,3,15,0,58,98,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872945,2026-09-20,2026,Regular,2,4912218,Cyrus Allen,WR,KC,IND,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,3,4,Y,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401872945,2026-09-20,2026,Regular,2,4832955,Emmett Johnson,RB,KC,IND,H,W,PLAYED,,0,0,0,0,0,2,15,0,2,2,20,0,14,18,Y,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872945,2026-09-20,2026,Regular,2,4431196,Jake Briningstool,TE,KC,IND,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,10,12,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401872945,2026-09-20,2026,Regular,2,5082630,Jalen Royals,WR,KC,IND,H,W,PLAYED,,0,0,0,0,0,0,0,0,2,2,6,1,12,15,Y,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872945,2026-09-20,2026,Regular,2,4567048,Kenneth Walker III,RB,KC,IND,H,W,PLAYED,,0,0,0,0,0,24,117,0,6,10,61,0,66,82,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872945,2026-09-20,2026,Regular,2,4256074,Khyiris Tonga,DT,KC,IND,H,W,PLAYED,,0,0,0,0,0,1,3,0,0,0,0,0,4,5,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872945,2026-09-20,2026,Regular,2,4240472,Noah Gray,TE,KC,IND,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,1,0,0,40,50,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872945,2026-09-20,2026,Regular,2,3139477,Patrick Mahomes,QB,KC,IND,H,W,PLAYED,,32,47,382,3,0,2,17,0,0,0,0,0,80,100,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872945,2026-09-20,2026,Regular,2,4428331,Rashee Rice,WR,KC,IND,H,W,PLAYED,,0,0,0,0,0,0,0,0,4,6,83,0,63,79,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872945,2026-09-20,2026,Regular,2,15847,Travis Kelce,TE,KC,IND,H,W,PLAYED,,0,0,0,0,0,0,0,0,9,11,101,1,68,85,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872945,2026-09-20,2026,Regular,2,4362921,Tyquan Thornton,WR,KC,IND,H,W,PLAYED,,0,0,0,0,0,0,0,0,4,4,86,0,47,59,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872945,2026-09-20,2026,Regular,2,4683062,Xavier Worthy,WR,KC,IND,H,W,PLAYED,,0,0,0,0,0,0,0,0,5,7,25,1,69,86,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872932,2026-09-17,2026,Regular,2,4385690,Dalton Kincaid,TE,BUF,DET,H,W,PLAYED,,0,0,0,0,0,0,0,0,7,8,95,1,49,66,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872932,2026-09-17,2026,Regular,2,3930086,Dawson Knox,TE,BUF,DET,H,W,PLAYED,,0,0,0,0,0,0,0,0,2,2,5,1,56,76,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872932,2026-09-17,2026,Regular,2,3915416,DJ Moore,WR,BUF,DET,H,W,PLAYED,,0,0,0,0,0,1,-1,0,0,0,0,0,23,31,Y,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872932,2026-09-17,2026,Regular,2,4429805,Frank Gore Jr.,RB,BUF,DET,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,9,12,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401872932,2026-09-17,2026,Regular,2,4037235,Greg Dortch,WR,BUF,DET,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,4,5,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401872932,2026-09-17,2026,Regular,2,4573699,Jackson Hawes,TE,BUF,DET,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,37,50,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401872932,2026-09-17,2026,Regular,2,4379399,James Cook III,RB,BUF,DET,H,W,PLAYED,,0,0,0,0,0,21,135,1,1,3,4,0,55,74,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872932,2026-09-17,2026,Regular,2,3918298,Josh Allen,QB,BUF,DET,H,W,PLAYED,,20,31,248,3,0,14,69,2,0,0,0,0,74,100,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872932,2026-09-17,2026,Regular,2,4242433,Joshua Palmer,WR,BUF,DET,H,W,PLAYED,,0,0,0,0,0,0,0,0,1,3,43,1,28,38,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872932,2026-09-17,2026,Regular,2,4688552,Keleki Latu,TE,BUF,DET,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,6,8,Y,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401872932,2026-09-17,2026,Regular,2,4635008,Keon Coleman,WR,BUF,DET,H,W,PLAYED,,0,0,0,0,0,0,0,0,6,6,63,0,55,74,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872932,2026-09-17,2026,Regular,2,4373678,Khalil Shakir,WR,BUF,DET,H,W,PLAYED,,0,0,0,0,0,0,0,0,3,6,38,0,36,49,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872932,2026-09-17,2026,Regular,2,4429501,Ray Davis,RB,BUF,DET,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,10,14,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401872932,2026-09-17,2026,Regular,2,4374302,Amon-Ra St. Brown,WR,DET,BUF,A,L,PLAYED,,0,0,0,0,0,0,0,0,9,13,142,2,62,95,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872932,2026-09-17,2026,Regular,2,4242392,Brock Wright,TE,DET,BUF,A,L,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,17,26,Y,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401872932,2026-09-17,2026,Regular,2,5123663,Isaac TeSlaa,WR,DET,BUF,A,L,PLAYED,,0,0,0,0,0,0,0,0,2,5,26,0,49,75,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872932,2026-09-17,2026,Regular,2,4602788,Jackson Meeks,TE,DET,BUF,A,L,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,1,2,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401872932,2026-09-17,2026,Regular,2,4429795,Jahmyr Gibbs,RB,DET,BUF,A,L,PLAYED,,0,0,0,0,0,16,52,0,6,8,61,1,54,83,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872932,2026-09-17,2026,Regular,2,4426388,Jameson Williams,WR,DET,BUF,A,L,PLAYED,,0,0,0,0,0,0,0,0,2,4,33,0,63,97,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872932,2026-09-17,2026,Regular,2,3046779,Jared Goff,QB,DET,BUF,A,L,PLAYED,,26,38,327,4,0,3,7,0,0,0,0,0,65,100,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872932,2026-09-17,2026,Regular,2,4241217,Larry Borom,G,DET,BUF,A,L,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,65,100,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401872932,2026-09-17,2026,Regular,2,4430027,Sam LaPorta,TE,DET,BUF,A,L,PLAYED,,0,0,0,0,0,0,0,0,6,7,52,1,64,98,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872932,2026-09-17,2026,Regular,2,4912274,Sione Vaki,RB,DET,BUF,A,L,PLAYED,,0,0,0,0,0,1,7,0,1,1,13,0,11,17,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872932,2026-09-17,2026,Regular,2,3915486,Tyler Conklin,TE,DET,BUF,A,L,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,4,6,Y,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401872931,2026-09-14,2026,Regular,1,4912218,Cyrus Allen,WR,KC,DEN,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,1,0,0,1,1,Y,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872931,2026-09-14,2026,Regular,1,4832955,Emmett Johnson,RB,KC,DEN,H,W,PLAYED,,0,0,0,0,0,8,24,0,2,2,44,0,25,36,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872931,2026-09-14,2026,Regular,1,4431196,Jake Briningstool,TE,KC,DEN,H,W,PLAYED,,0,0,0,0,0,0,0,0,1,1,9,0,13,19,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872931,2026-09-14,2026,Regular,1,4362887,Justin Fields,QB,KC,DEN,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,1,1,Y,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401872931,2026-09-14,2026,Regular,1,4567048,Kenneth Walker III,RB,KC,DEN,H,W,PLAYED,,0,0,0,0,0,23,173,1,3,6,18,1,47,68,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872931,2026-09-14,2026,Regular,1,4256074,Khyiris Tonga,DT,KC,DEN,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,4,6,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401872931,2026-09-14,2026,Regular,1,4240472,Noah Gray,TE,KC,DEN,H,W,PLAYED,,0,0,0,0,0,0,0,0,1,1,5,0,38,55,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872931,2026-09-14,2026,Regular,1,3139477,Patrick Mahomes,QB,KC,DEN,H,W,PLAYED,,15,27,184,2,1,7,23,1,0,0,0,0,69,100,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872931,2026-09-14,2026,Regular,1,4428331,Rashee Rice,WR,KC,DEN,H,W,PLAYED,,0,0,0,0,0,0,0,0,2,2,19,1,57,83,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872931,2026-09-14,2026,Regular,1,15847,Travis Kelce,TE,KC,DEN,H,W,PLAYED,,0,0,0,0,0,0,0,0,3,5,71,0,49,71,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872931,2026-09-14,2026,Regular,1,4362921,Tyquan Thornton,WR,KC,DEN,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,1,0,0,47,68,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872931,2026-09-14,2026,Regular,1,4683062,Xavier Worthy,WR,KC,DEN,H,W,PLAYED,,0,0,0,0,0,0,0,0,3,6,18,0,53,77,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872660,2026-09-13,2026,Regular,1,4385690,Dalton Kincaid,TE,BUF,HOU,A,W,PLAYED,,0,0,0,0,0,0,0,0,5,6,130,0,42,72,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872660,2026-09-13,2026,Regular,1,3930086,Dawson Knox,TE,BUF,HOU,A,W,PLAYED,,0,0,0,0,0,0,0,0,1,1,7,0,39,67,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872660,2026-09-13,2026,Regular,1,3915416,DJ Moore,WR,BUF,HOU,A,W,PLAYED,,0,0,0,0,0,0,0,0,5,8,100,1,44,76,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872660,2026-09-13,2026,Regular,1,4429805,Frank Gore Jr.,RB,BUF,HOU,A,W,PLAYED,,0,0,0,0,0,1,3,0,0,0,0,0,11,19,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872660,2026-09-13,2026,Regular,1,4573699,Jackson Hawes,TE,BUF,HOU,A,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,25,43,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401872660,2026-09-13,2026,Regular,1,4379399,James Cook III,RB,BUF,HOU,A,W,PLAYED,,0,0,0,0,0,13,57,0,3,4,12,0,42,72,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872660,2026-09-13,2026,Regular,1,3918298,Josh Allen,QB,BUF,HOU,A,W,PLAYED,,20,29,334,2,0,6,23,2,0,0,0,0,58,100,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872660,2026-09-13,2026,Regular,1,4242433,Joshua Palmer,WR,BUF,HOU,A,W,PLAYED,,0,0,0,0,0,0,0,0,1,2,34,1,18,31,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872660,2026-09-13,2026,Regular,1,4688552,Keleki Latu,TE,BUF,HOU,A,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,4,7,Y,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401872660,2026-09-13,2026,Regular,1,4635008,Keon Coleman,WR,BUF,HOU,A,W,PLAYED,,0,0,0,0,0,0,0,0,1,1,1,0,29,50,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872660,2026-09-13,2026,Regular,1,4373678,Khalil Shakir,WR,BUF,HOU,A,W,PLAYED,,0,0,0,0,0,0,0,0,4,6,50,0,31,53,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872660,2026-09-13,2026,Regular,1,4429501,Ray Davis,RB,BUF,HOU,A,W,PLAYED,,0,0,0,0,0,1,3,0,0,0,0,0,5,9,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872923,2026-09-13,2026,Regular,1,4374302,Amon-Ra St. Brown,WR,DET,NO,H,W,PLAYED,,0,0,0,0,0,0,0,0,10,14,67,2,69,90,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872923,2026-09-13,2026,Regular,1,4242392,Brock Wright,TE,DET,NO,H,W,PLAYED,,0,0,0,0,0,0,0,0,1,1,5,0,39,51,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872923,2026-09-13,2026,Regular,1,5123663,Isaac TeSlaa,WR,DET,NO,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,1,0,0,52,68,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872923,2026-09-13,2026,Regular,1,4429795,Jahmyr Gibbs,RB,DET,NO,H,W,PLAYED,,0,0,0,0,0,29,156,2,5,5,30,0,57,74,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872923,2026-09-13,2026,Regular,1,4426388,Jameson Williams,WR,DET,NO,H,W,PLAYED,,0,0,0,0,0,0,0,0,4,9,45,0,65,84,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872923,2026-09-13,2026,Regular,1,3046779,Jared Goff,QB,DET,NO,H,W,PLAYED,,26,39,206,2,0,2,2,0,0,0,0,0,77,100,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872923,2026-09-13,2026,Regular,1,4241217,Larry Borom,G,DET,NO,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,9,12,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401872923,2026-09-13,2026,Regular,1,4430027,Sam LaPorta,TE,DET,NO,H,W,PLAYED,,0,0,0,0,0,0,0,0,5,8,48,0,62,81,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872923,2026-09-13,2026,Regular,1,4912274,Sione Vaki,RB,DET,NO,H,W,PLAYED,,0,0,0,0,0,2,7,0,1,1,11,0,22,29,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872923,2026-09-13,2026,Regular,1,3915486,Tyler Conklin,TE,DET,NO,H,W,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,10,13,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401872927,2026-09-13,2026,Regular,1,4259305,Bo Melton,WR,GB,MIN,A,L,PLAYED,,0,0,0,0,0,0,0,0,1,1,10,0,8,12,Y,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872927,2026-09-13,2026,Regular,1,3149687,Chris Brooks,RB,GB,MIN,A,L,PLAYED,,0,0,0,0,0,7,29,0,0,1,0,0,38,56,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872927,2026-09-13,2026,Regular,1,4248528,Christian Watson,WR,GB,MIN,A,L,PLAYED,,0,0,0,0,0,0,0,0,6,8,147,2,52,76,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872927,2026-09-13,2026,Regular,1,4362249,Jayden Reed,WR,GB,MIN,A,L,PLAYED,,0,0,0,0,0,0,0,0,3,7,20,0,39,57,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872927,2026-09-13,2026,Regular,1,3054212,Jonnu Smith,TE,GB,MIN,A,L,PLAYED,,0,0,0,0,0,0,0,0,2,3,50,0,32,47,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872927,2026-09-13,2026,Regular,1,4036378,Jordan Love,QB,GB,MIN,A,L,PLAYED,,21,42,387,2,1,1,0,0,0,0,0,0,68,100,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872927,2026-09-13,2026,Regular,1,4431346,Mark Redman,TE,GB,MIN,A,L,PLAYED,,0,0,0,0,0,0,0,0,0,0,0,0,21,31,,"OK – played (snap count), no stats in box score",,inferred,2026-12-02T19:57:30Z
+401872927,2026-09-13,2026,Regular,1,4429023,MarShawn Lloyd,RB,GB,MIN,A,L,PLAYED,,0,0,0,0,0,13,37,0,0,1,0,0,30,44,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872927,2026-09-13,2026,Regular,1,4701936,Matthew Golden,WR,GB,MIN,A,L,PLAYED,,0,0,0,0,0,0,0,0,6,12,95,0,56,82,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872927,2026-09-13,2026,Regular,1,4430191,Skyy Moore,WR,GB,MIN,A,L,PLAYED,,0,0,0,0,0,0,0,0,0,1,0,0,4,6,Y,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z
+401872927,2026-09-13,2026,Regular,1,4572680,Tucker Kraft,TE,GB,MIN,A,L,PLAYED,,0,0,0,0,0,0,0,0,3,6,65,0,45,66,,OK – ESPN & nflverse match,,ESPN,2026-12-01T20:00:20Z

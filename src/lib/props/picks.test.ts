@@ -6,7 +6,7 @@ import { findPicks, type PickRow } from "./picks";
 // Frozen copy of Suns + Rockets game logs before their Dec 6 game, so this test never drifts.
 const rows = loadNbaLogs(readFileSync("src/lib/props/__fixtures__/phx-hou-before-2026-12-06.csv", "utf8"));
 const ladders = loadSettingsCsv(readFileSync("data/settings.csv", "utf8")).ladders.NBA;
-const picks = findPicks(rows, ladders, ["PHX", "HOU"], "2026-12-06");
+const picks = findPicks("NBA", rows, ladders, ["PHX", "HOU"], "2026-12-06");
 
 const STAT: Record<string, string> = { threes: "3PM", points: "PTS", assists: "AST", rebounds: "REB" };
 const has = (side: "Yes" | "No", player: string, line: number, stat: string) =>
@@ -51,11 +51,11 @@ describe("tonight's picks, checked against a real slip", () => {
 
   it("only lists players on the two teams, with real minutes, best first", () => {
     expect(new Set(picks.map((p) => p.team))).toEqual(new Set(["PHX", "HOU"]));
-    expect(picks.every((p) => p.minutesL5 >= 15)).toBe(true);
+    expect(picks.every((p) => parseInt(p.role) >= 15)).toBe(true);
     for (let i = 1; i < picks.length; i++) expect(picks[i - 1].score).toBeGreaterThanOrEqual(picks[i].score);
   });
 
   it("ignores games on or after the 'before' date", () => {
-    expect(findPicks(rows, ladders, ["PHX", "HOU"], "2026-10-01")).toEqual([]);
+    expect(findPicks("NBA", rows, ladders, ["PHX", "HOU"], "2026-10-01")).toEqual([]);
   });
 });

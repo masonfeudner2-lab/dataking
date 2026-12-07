@@ -3,7 +3,8 @@ import Link from "next/link";
 import { AutoForm } from "@/components/props/AutoForm";
 import { SPORT_STATS, type StatCode } from "@/lib/props/config";
 import { LiveStore } from "@/lib/props/ingest/files";
-import { findPicks, PICK_RULES, type Frac, type PickRow } from "@/lib/props/picks";
+import { findPicks, PICK_RULES, ROLE_RULES, type Frac, type PickRow } from "@/lib/props/picks";
+import type { Sport } from "@/lib/props/schema";
 import { loadProps } from "@/lib/props/server";
 import { teamFullName } from "@/lib/props/teams";
 import { ymdInTz } from "@/lib/props/util";
@@ -11,20 +12,36 @@ import { playerHref, STAT_LABEL } from "@/lib/props/view";
 
 const SHOW = 40;
 const pct = (f: Frac) => (f[1] ? Math.round((100 * f[0]) / f[1]) : 0);
-const STAT_WORD: Record<string, string> = { PTS: "points", REB: "rebounds", AST: "assists", "3PM": "threes" };
+const STAT_WORD: Record<string, string> = {
+  PTS: "points", REB: "rebounds", AST: "assists", "3PM": "threes",
+  PASS_YDS: "passing yds", PASS_TD: "passing TDs", REC: "catches", REC_YDS: "receiving yds", RUSH_YDS: "rushing yds",
+};
 
 export default async function PicksPage({ searchParams }: { searchParams: Promise<{ [k: string]: string | string[] | undefined }> }) {
   const q = await searchParams;
   const one = (k: string) => (Array.isArray(q[k]) ? q[k]![0] : q[k]) || "";
   const { ds } = await loadProps();
+  const sport: Sport = one("sport") === "NFL" ? "NFL" : "NBA";
+  const logRows = sport === "NFL" ? ds.nfl.logRows : ds.nba.logRows;
 
-  // Tonight's games, saved by the morning update. Only trusted when it's for today (ET).
-  const schedule = new LiveStore(join(process.cwd(), "data", "live")).readNbaSchedule();
+  // Upcoming games, saved by the morning update. NBA: tonight's (only trusted when it's for today, ET).
+  // NFL: this week's games that haven't finished.
+  const live = new LiveStore(join(process.cwd(), "data", "live"));
   const todayEt = ymdInTz(new Date(), "America/New_York");
-  const tonight = schedule && schedule.date >= todayEt ? schedule.games : [];
+  let tonight: { id: string; time: string; away: string; home: string; status: string }[] = [];
+  let weekLabel = "";
+  if (sport === "NBA") {
+    const sch = live.readNbaSchedule();
+    tonight = sch && sch.date >= todayEt ? sch.games : [];
+  } else {
+    const sch = live.readNflSchedule();
+    const cutoff = Date.now() - 5 * 3600_000; // keep games in progress
+    tonight = (sch?.games ?? []).filter((g) => !/FINAL/.test(g.status) && Date.parse(g.time) >= cutoff);
+    if (sch?.week && tonight.length) weekLabel = `Week ${sch.week}`;
+  }
 
-  const teamCodes = [...new Set(ds.nba.logRows.map((r) => r.team).filter(Boolean))].sort((a, b) =>
-    teamFullName("NBA", a).localeCompare(teamFullName("NBA", b)),
+  const teamCodes = [...new Set(logRows.map((r) => r.team).filter(Boolean))].sort((a, b) =>
+    teamFullName(sport, a).localeCompare(teamFullName(sport, b)),
   );
   let away = teamCodes.includes(one("away")) ? one("away") : "";
   let home = teamCodes.includes(one("home")) ? one("home") : "";
@@ -32,63 +49,72 @@ export default async function PicksPage({ searchParams }: { searchParams: Promis
   const before = /^\d{4}-\d{2}-\d{2}$/.test(one("before")) ? one("before") : undefined;
 
   const side = one("side") === "Yes" || one("side") === "No" ? one("side") : "";
-  const stat = SPORT_STATS.NBA.includes(one("stat") as StatCode) ? one("stat") : "";
+  const stat = SPORT_STATS[sport].includes(one("stat") as StatCode) ? one("stat") : "";
   const min = [80, 90, 100].includes(Number(one("min"))) ? Number(one("min")) : 80;
   const showAll = one("all") === "1";
 
   let rows: PickRow[] = [];
   if (away && home && away !== home) {
-    rows = findPicks(ds.nba.logRows, ds.settings.ladders.NBA, [away, home], before)
+    rows = findPicks(sport, logRows, ds.settings.ladders[sport], [away, home], before)
       .filter((r) => (!side || r.side === side) && (!stat || r.stat === stat))
       .map((r) => ({ ...r, options: r.options.filter((o) => pct(o.l10) >= min) }))
       .filter((r) => r.options.length);
   }
   const shown = showAll ? rows : rows.slice(0, SHOW);
-  const base = { away, home, ...(before ? { before } : {}) };
+  const base = { sport, away, home, ...(before ? { before } : {}) };
+  const gameHref = (a: string, h: string) => "/props/picks?" + new URLSearchParams({ sport, away: a, home: h }).toString();
   const href = (extra: Record<string, string>) => "/props/picks?" + new URLSearchParams({ ...base, ...extra }).toString();
 
   return (
     <>
       <section className="block">
-        <h2>Tonight&apos;s picks</h2>
+        <div className="chips sport-switch" role="group" aria-label="Sport">
+          {(["NBA", "NFL"] as const).map((s) => (
+            <Link key={s} className="fchip" aria-current={s === sport ? "true" : undefined} href={`/props/picks?sport=${s}`}>{s}</Link>
+          ))}
+        </div>
+        <h2>{sport === "NFL" ? "This week's picks" : "Tonight's picks"}{weekLabel && <span className="muted"> · {weekLabel}</span>}</h2>
         <p className="muted small">
           Lines that keep hitting (<b>Yes</b>) or keep missing (<b>No</b>), best first. Each row shows every line that qualifies, so you pick
           how safe to go. 100% and 0% lines stay in when they&apos;re real bets.
         </p>
 
         {tonight.length > 0 ? (
-          <div className="chips" role="group" aria-label="Tonight's games">
+          <div className="chips" role="group" aria-label="Upcoming games">
             {tonight.map((g) => (
               <Link
                 key={g.id}
                 className="fchip"
                 aria-current={g.away === away && g.home === home ? "true" : undefined}
-                href={"/props/picks?" + new URLSearchParams({ away: g.away, home: g.home }).toString()}
+                href={gameHref(g.away, g.home)}
               >
                 {g.away} @ {g.home}
-                <span className="muted small">&nbsp;{fmtTip(g.time)}</span>
+                <span className="muted small">&nbsp;{fmtTip(g.time, sport === "NFL")}</span>
               </Link>
             ))}
           </div>
         ) : (
-          <p className="muted small">Tonight&apos;s schedule isn&apos;t loaded yet (it arrives with the morning update). Pick a matchup below.</p>
+          <p className="muted small">
+            {sport === "NFL" ? "This week's NFL schedule isn't loaded yet" : "Tonight's schedule isn't loaded yet"} (it arrives with the morning update). Pick a matchup below.
+          </p>
         )}
 
-<details className="other-matchup" open={!tonight.length}>
+        <details className="other-matchup" open={!tonight.length}>
           <summary>{tonight.length ? "Another matchup" : "Pick a matchup"}</summary>
           <form method="get" className="filters matchup">
+            <input type="hidden" name="sport" value={sport} />
             <label className="wide">
               Away
               <select name="away" defaultValue={away}>
                 <option value="">Choose…</option>
-                {teamCodes.map((c) => <option key={c} value={c}>{teamFullName("NBA", c)}</option>)}
+                {teamCodes.map((c) => <option key={c} value={c}>{teamFullName(sport, c)}</option>)}
               </select>
             </label>
             <label className="wide">
               Home
               <select name="home" defaultValue={home}>
                 <option value="">Choose…</option>
-                {teamCodes.map((c) => <option key={c} value={c}>{teamFullName("NBA", c)}</option>)}
+                {teamCodes.map((c) => <option key={c} value={c}>{teamFullName(sport, c)}</option>)}
               </select>
             </label>
             {before && <input type="hidden" name="before" value={before} />}
@@ -100,15 +126,16 @@ export default async function PicksPage({ searchParams }: { searchParams: Promis
       {away && home && (
         <section className="block">
           <h3 className="matchup-title">
-            {teamFullName("NBA", away)} <span className="muted">at</span> {teamFullName("NBA", home)}
+            {teamFullName(sport, away)} <span className="muted">at</span> {teamFullName(sport, home)}
           </h3>
           {before && (
             <p className="flag small">
-              Showing stats as they were before {before}. <Link href={"/props/picks?" + new URLSearchParams({ away, home }).toString()}>Use today&apos;s stats</Link>
+              Showing stats as they were before {before}. <Link href={gameHref(away, home)}>Use today&apos;s stats</Link>
             </p>
           )}
 
           <AutoForm className="filters">
+            <input type="hidden" name="sport" value={sport} />
             <input type="hidden" name="away" value={away} />
             <input type="hidden" name="home" value={home} />
             {before && <input type="hidden" name="before" value={before} />}
@@ -124,7 +151,7 @@ export default async function PicksPage({ searchParams }: { searchParams: Promis
               Stat
               <select name="stat" defaultValue={stat}>
                 <option value="">All</option>
-                {SPORT_STATS.NBA.map((s) => <option key={s} value={s}>{STAT_LABEL[s]}</option>)}
+                {SPORT_STATS[sport].map((s) => <option key={s} value={s}>{STAT_LABEL[s]}</option>)}
               </select>
             </label>
             <label>
@@ -147,9 +174,9 @@ export default async function PicksPage({ searchParams }: { searchParams: Promis
               <li key={r.key} className="pick">
                 <div className="pick-head">
                   <span className={`side-badge ${r.side === "Yes" ? "yes" : "no"}`}>{r.side}</span>
-                  <Link className="pname" href={playerHref("NBA", r.playerId, { stat: r.stat, line: r.headline.line })}>{r.player}</Link>
+                  <Link className="pname" href={playerHref(sport, r.playerId, { stat: r.stat, line: r.headline.line })}>{r.player}</Link>
                   <span className="muted small">
-                    {r.team} · {STAT_WORD[r.stat]} · avg {r.avg} · {r.minutesL5} min
+                    {r.team}{r.position ? ` ${r.position}` : ""} · {STAT_WORD[r.stat]} · avg {r.avg}{r.role ? ` · ${r.role}` : ""}
                   </span>
                 </div>
                 <div className="opts">
@@ -158,7 +185,7 @@ export default async function PicksPage({ searchParams }: { searchParams: Promis
                     return (
                       <Link
                         key={o.line}
-                        href={playerHref("NBA", r.playerId, { stat: r.stat, line: o.line })}
+                        href={playerHref(sport, r.playerId, { stat: r.stat, line: o.line })}
                         className={`opt ${perfect ? "perfect" : ""}`}
                         title={`${r.side === "Yes" ? "Hit" : "Missed"} ${o.l10[0]} of last ${o.l10[1]}, ${o.season[0]} of ${o.season[1]} this season`}
                       >
@@ -182,10 +209,19 @@ export default async function PicksPage({ searchParams }: { searchParams: Promis
           <details className="rules small muted">
             <summary>How picks are chosen</summary>
             <ul>
-              <li>Players averaging {PICK_RULES.minMinutesL5}+ minutes over their last 5 games, with {PICK_RULES.minGames}+ games played and a recent game (injured players drop off).</li>
+              {sport === "NBA" ? (
+                <li>Players averaging {ROLE_RULES.NBA.minMinutesL5}+ minutes over their last 5 games, with {ROLE_RULES.NBA.minGames}+ games played and a recent game (injured players drop off).</li>
+              ) : (
+                <li>
+                  Players with {ROLE_RULES.NFL.minGames}+ games who played in their team&apos;s last game (injured players drop off). Passing lines only for starting QBs
+                  ({ROLE_RULES.NFL.qbMinAttemptsL3}+ attempts a game lately); catches and receiving yards only for players getting {ROLE_RULES.NFL.minTargetsL5}+ targets a game;
+                  rushing only for {ROLE_RULES.NFL.minCarriesL5}+ carries a game. Games with a stat that failed a cross-check are left out, not counted as zero.
+                </li>
+              )}
               <li>The side came through in {PICK_RULES.minL10 * 10}+ of the last 10 games, {PICK_RULES.minSeason * 100}%+ of the season, and {PICK_RULES.minL5 * 5}+ of the last 5.</li>
               <li>Yes lines skip anything trivially low (under {PICK_RULES.yesMinShareOfAvg * 100}% of his average).</li>
               <li>No lines only on stats he actually does (e.g. 2+ three-point attempts a game), and only up to the first line he hasn&apos;t reached this season.</li>
+              <li>Each row shows up to {PICK_RULES.maxOptions} lines: the boldest ones that qualify.</li>
               <li>Ranked by the boldest qualifying line: its weaker of last-10 and season rate, then its streak.</li>
               <li>A great record isn&apos;t a great bet if the price is higher: if Kalshi prices a line above its hit rate here, there&apos;s no edge. Results are unofficial.</li>
             </ul>
@@ -196,9 +232,9 @@ export default async function PicksPage({ searchParams }: { searchParams: Promis
   );
 }
 
-function fmtTip(iso: string) {
+function fmtTip(iso: string, withDay = false) {
   const d = new Date(iso);
   return Number.isNaN(d.getTime())
     ? ""
-    : new Intl.DateTimeFormat("en-US", { timeZone: "America/Los_Angeles", hour: "numeric", minute: "2-digit" }).format(d) + " PT";
+    : new Intl.DateTimeFormat("en-US", { timeZone: "America/Los_Angeles", ...(withDay ? { weekday: "short" as const } : {}), hour: "numeric", minute: "2-digit" }).format(d) + " PT";
 }

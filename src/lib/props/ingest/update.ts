@@ -1,6 +1,6 @@
 // The scheduled update (updateNBA_ / updateNFL_ in PropTracker.gs), writing to the LiveStore.
 /* eslint-disable @typescript-eslint/no-explicit-any */
-import { parseNbaSchedule } from "./schedule";
+import { parseNbaSchedule, parseSchedule } from "./schedule";
 import { RETRY_DAYS, SEASONS, type Settings } from "../config";
 import { parseCsv } from "../csv";
 import { parseNbaBox, rebuildNba, type GameRef } from "../nba";
@@ -233,4 +233,13 @@ export async function updateNfl(store: LiveStore, cfg: Settings, watch: WatchEnt
   const out: SummaryItem[] = [["RUN", "NFL update", msg], ...items, ...notes];
   saveSummary(store, "NFL", out, now);
   return { items: out, info };
+}
+
+// ================================================================= NFL schedule
+/** This week's NFL games (ESPN's current week), for Tonight's picks. Run with every update; never fails a run. */
+export async function updateNflSchedule(store: LiveStore, now = new Date(), net: Net = realNet): Promise<boolean> {
+  const [r] = await net.fetchAll<any>(["https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?limit=100"]);
+  if (!r?.ok || !r.body) return false;
+  store.writeNflSchedule(parseSchedule(r.body, ymdInTz(now, ET), now));
+  return true;
 }

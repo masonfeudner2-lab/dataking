@@ -3,7 +3,7 @@
 import { readFileSync } from "node:fs";
 import { loadSettingsCsv } from "../src/lib/props/csv";
 import { LiveStore } from "../src/lib/props/ingest/files";
-import { updateNba, updateNfl } from "../src/lib/props/ingest/update";
+import { updateNba, updateNfl, updateNflSchedule } from "../src/lib/props/ingest/update";
 
 const which = (process.argv[2] || "both").toLowerCase();
 const cfg = loadSettingsCsv(readFileSync("data/settings.csv", "utf8"));
@@ -18,6 +18,9 @@ async function main() {
     for (const [sec, item, detail] of r.items) console.log(`${sec.padEnd(16)} ${item} — ${detail.slice(0, 200)}`);
     if (!r.info.ok) failed = true;
   }
+  // This week's NFL games for Tonight's picks: refreshed on every run (the daily NBA run too).
+  const sched = await updateNflSchedule(store).catch(() => false);
+  console.log(`\n== NFL schedule: ${sched ? "saved" : "not available (kept the previous one)"}`);
   // a partial run still saves what it got; the exit code just makes the problem visible in GitHub
   if (failed) process.exitCode = 1;
 }

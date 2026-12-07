@@ -1,5 +1,5 @@
-// Tonight's NBA games, saved by the update job (from the same ESPN scoreboard it already reads)
-// so "Tonight's picks" knows which matchups to show.
+// Upcoming games, saved by the update job from ESPN's scoreboard, so "Tonight's picks" knows which
+// matchups to show: tonight's NBA games, and this week's NFL games.
 
 export interface ScheduledGame {
   id: string;
@@ -10,15 +10,17 @@ export interface ScheduledGame {
   status: string; // ESPN status name, e.g. STATUS_SCHEDULED, STATUS_IN_PROGRESS, STATUS_FINAL
 }
 
-export interface NbaSchedule {
-  /** The ET date these games are on (YYYY-MM-DD). */
+export interface Schedule {
+  /** NBA: the ET date these games are on. NFL: the ET date it was saved (games span the week). */
   date: string;
+  /** NFL week number, when known. */
+  week?: number;
   updatedUtc: string;
   games: ScheduledGame[];
 }
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
-export function parseNbaSchedule(body: any, date: string, now: Date): NbaSchedule {
+export function parseSchedule(body: any, date: string, now: Date): Schedule {
   const games: ScheduledGame[] = [];
   for (const ev of body?.events ?? []) {
     const stype = ev.season?.type ?? 2;
@@ -32,6 +34,10 @@ export function parseNbaSchedule(body: any, date: string, now: Date): NbaSchedul
     games.push({ id: String(ev.id), time: String(ev.date ?? ""), away: side.away, home: side.home, status });
   }
   games.sort((a, b) => a.time.localeCompare(b.time) || a.away.localeCompare(b.away));
-  return { date, updatedUtc: now.toISOString(), games };
+  const week = Number(body?.week?.number);
+  return { date, ...(Number.isFinite(week) && week > 0 ? { week } : {}), updatedUtc: now.toISOString(), games };
 }
+
+export type NbaSchedule = Schedule;
+export const parseNbaSchedule = parseSchedule;
 /* eslint-enable @typescript-eslint/no-explicit-any */
