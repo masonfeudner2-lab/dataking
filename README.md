@@ -87,7 +87,8 @@ Open `/props` (or tap **Hit rates** on the board). It runs on your Sheet's Nov 1
 3. The **game log** shows every game: DNP / out / pending rows say why and are marked "not counted". ⚠ = limited minutes or snaps (counted, but flagged). A red **?** = a stat that failed a cross-check (blank on purpose).
 4. **Browse**: e.g. NBA · Points · 20+ · L10 · at least 80%. Every player hitting it, best first; your watched players on top.
 5. **Daily summary**: the same sections as the Sheet's Daily Summary.
-6. **My props** (on the Players tab): your pinned players and lines. For now they're saved on this phone only (a cookie); they move to the database in the next step.
+6. **My props** (on the Players tab): your pinned players and lines, saved on each device and synced across devices once sync is on (see "Turn on watchlist sync").
+7. **Tonight's picks**: tonight's NBA games appear as buttons (loaded by the morning update). Tap one to see the lines that keep hitting (**Yes**) or keep missing (**No**), best first, with every qualifying rung so you choose how safe to go. Filter by side, stat and last-10 rate. To check a past game as it looked that morning, add `&before=YYYY-MM-DD` to the address, e.g. `/props/picks?away=PHX&home=HOU&before=2026-12-06`.
 
 The data rules live in `src/lib/props/` and are checked by `npm test`, which proves the port matches your Sheet row for row (`reproduce.test.ts`) and tests each data rule (`rules.test.ts`).
 

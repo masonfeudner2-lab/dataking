@@ -1,5 +1,6 @@
 // The scheduled update (updateNBA_ / updateNFL_ in PropTracker.gs), writing to the LiveStore.
 /* eslint-disable @typescript-eslint/no-explicit-any */
+import { parseNbaSchedule } from "./schedule";
 import { RETRY_DAYS, SEASONS, type Settings } from "../config";
 import { parseCsv } from "../csv";
 import { parseNbaBox, rebuildNba, type GameRef } from "../nba";
@@ -80,6 +81,10 @@ export async function updateNba(store: LiveStore, cfg: Settings, watch: WatchEnt
   const dates: string[] = [];
   for (let d = new Date(from + "T12:00:00Z"); d.toISOString().slice(0, 10) <= today; d.setUTCDate(d.getUTCDate() + 1)) dates.push(d.toISOString().slice(0, 10));
   const sb = await net.fetchAll<any>(dates.map((d) => `https://site.web.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?limit=100&dates=${d.replace(/-/g, "")}`));
+
+  // Today's games (the last scoreboard day is today, ET): saved for Tonight's picks. Never fails the run.
+  const todaySb = sb[dates.length - 1];
+  if (dates[dates.length - 1] === today && todaySb?.ok) store.writeNbaSchedule(parseNbaSchedule(todaySb.body, today, now));
 
   // 2) FINAL regular / play-in / postseason games we still need
   const games: GameRef[] = []; const sbFail: string[] = [];

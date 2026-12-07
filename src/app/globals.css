@@ -964,3 +964,29 @@ th { font-weight: 600; font-size: 0.75rem; color: var(--muted); text-transform: 
 .sync-join label { display: grid; gap: 3px; flex: 1 1 220px; }
 .sync-join input { font: inherit; color: var(--text); background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 9px 10px; min-height: 44px; }
 .sync-code code { font-size: 1.15rem; font-weight: 700; color: var(--amber); user-select: all; }
+
+/* Tonight's picks */
+.filters.matchup { align-items: end; }
+.filters.matchup .btn { min-height: 42px; }
+.matchup-title { font-size: 1.6rem; margin: 0 0 4px; }
+.picks { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 8px; }
+.pick { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 10px 12px; display: grid; gap: 8px; }
+.pick-head { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.pick-head .pname { font-weight: 700; color: var(--text); text-decoration: none; }
+.side-badge { font-size: 0.75rem; font-weight: 800; border-radius: 6px; padding: 2px 7px; letter-spacing: 0.04em; }
+.side-badge.yes { background: var(--won); color: #fff; }
+.side-badge.no { background: var(--lost); color: #fff; }
+.opts { display: flex; gap: 6px; flex-wrap: wrap; }
+.opt { display: grid; grid-template-columns: auto auto; column-gap: 6px; align-items: baseline; text-decoration: none; color: var(--text); border: 1px solid var(--line); border-radius: 10px; padding: 6px 10px; background: var(--panel); min-height: 44px; }
+.opt b { font-family: var(--font-display); font-size: 1.2rem; }
+.opt small { grid-column: 1 / -1; color: var(--muted); font-size: 0.75rem; }
+.opt.perfect { border-color: var(--amber); }
+.opt.perfect span { color: var(--amber); font-weight: 700; }
+.rules { margin-top: 16px; }
+.rules ul { padding-left: 18px; }
+.other-matchup { margin-top: 6px; }
+.other-matchup summary { cursor: pointer; color: var(--muted); font-weight: 600; padding: 6px 0; }
+.fchip[aria-current="true"] .muted { color: inherit; opacity: 0.75; }
+.pick { padding: 8px 10px; gap: 6px; }
+.opt { padding: 4px 9px; min-height: 40px; }
+.opt b { font-size: 1.1rem; }

@@ -4,6 +4,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { loadNbaLogs, loadNflLogs, toCsv } from "../csv";
 import { NBA_LOG_COLS, NFL_LOG_COLS, type NbaLogRow, type NflLogRow, type Sport } from "../schema";
+import type { NbaSchedule } from "./schedule";
 
 export const LIVE_DIR = "data/live";
 
@@ -13,6 +14,7 @@ export const FILES = {
   nflLogs: "nfl_game_logs.csv",      // verified NFL log + every inferred row (real 0 / DNP / PENDING), all players
   summary: "daily_summary.csv",      // run log + summary items, newest first
   state: "state.json",
+  nbaSchedule: "nba_schedule.json",   // today's NBA games (for Tonight's picks)
 } as const;
 
 export const NFL_RAW_COLS = [...NFL_LOG_COLS, "espn_team_check"] as const;
@@ -55,4 +57,10 @@ export class LiveStore {
     this.write(FILES.summary, [SUMMARY_COLS.join(","), ...fresh, ...old].slice(0, keep + 1).join("\n") + "\n");
   }
   readSummaryText() { return this.readText(FILES.summary); }
+
+  readNbaSchedule(): NbaSchedule | null {
+    const t = this.readText(FILES.nbaSchedule);
+    try { return t ? (JSON.parse(t) as NbaSchedule) : null; } catch { return null; }
+  }
+  writeNbaSchedule(s: NbaSchedule) { this.write(FILES.nbaSchedule, JSON.stringify(s, null, 2) + "\n"); }
 }

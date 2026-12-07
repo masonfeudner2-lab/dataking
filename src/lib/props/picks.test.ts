@@ -1,0 +1,61 @@
+import { readFileSync } from "node:fs";
+import { describe, expect, it } from "vitest";
+import { loadNbaLogs, loadSettingsCsv } from "./csv";
+import { findPicks, type PickRow } from "./picks";
+
+// Frozen copy of Suns + Rockets game logs before their Dec 6 game, so this test never drifts.
+const rows = loadNbaLogs(readFileSync("src/lib/props/__fixtures__/phx-hou-before-2026-12-06.csv", "utf8"));
+const ladders = loadSettingsCsv(readFileSync("data/settings.csv", "utf8")).ladders.NBA;
+const picks = findPicks(rows, ladders, ["PHX", "HOU"], "2026-12-06");
+
+const STAT: Record<string, string> = { threes: "3PM", points: "PTS", assists: "AST", rebounds: "REB" };
+const has = (side: "Yes" | "No", player: string, line: number, stat: string) =>
+  picks.some((p) => p.side === side && p.player === player && p.stat === STAT[stat] && p.options.some((o) => o.line === line));
+const row = (side: string, player: string, stat: string) => picks.find((p) => p.side === side && p.player === player && p.stat === STAT[stat]) as PickRow;
+
+// The real 17-leg Kalshi combo placed on this game.
+const SLIP: [("Yes" | "No"), string, number, string][] = [
+  ["No", "Marcus Smart", 3, "threes"], ["No", "Dillon Brooks", 5, "threes"], ["Yes", "Fred VanVleet", 1, "threes"],
+  ["Yes", "Jabari Smith Jr.", 1, "threes"], ["Yes", "Kevin Durant", 1, "threes"], ["Yes", "Collin Gillespie", 1, "threes"],
+  ["Yes", "Devin Booker", 1, "threes"], ["Yes", "Miles Bridges", 1, "threes"], ["No", "Amen Thompson", 6, "assists"],
+  ["No", "Jabari Smith Jr.", 4, "assists"], ["No", "Miles Bridges", 6, "assists"], ["Yes", "Alperen Sengun", 4, "assists"],
+  ["No", "Khaman Maluach", 15, "points"], ["Yes", "Alperen Sengun", 15, "points"], ["Yes", "Kevin Durant", 15, "points"],
+  ["Yes", "Collin Gillespie", 10, "points"], ["No", "Fred VanVleet", 6, "rebounds"],
+];
+
+describe("tonight's picks, checked against a real slip", () => {
+  it("finds at least 16 of the 17 legs", () => {
+    const found = SLIP.filter(([s, p, l, st]) => has(s, p, l, st));
+    const missed = SLIP.filter((x) => !found.includes(x)).map((x) => x.join(" "));
+    expect(found.length, `missed: ${missed.join("; ")}`).toBeGreaterThanOrEqual(16);
+  });
+
+  it("keeps 100% and 0% lines when they're relevant", () => {
+    expect(row("Yes", "Kevin Durant", "points").options.find((o) => o.line === 15)?.l10).toEqual([10, 10]);
+    expect(row("No", "Fred VanVleet", "rebounds").options.find((o) => o.line === 6)?.l10).toEqual([10, 10]); // 0/10 reached 6+
+    expect(row("No", "Marcus Smart", "threes").options.find((o) => o.line === 3)?.l10).toEqual([10, 10]);
+  });
+
+  it("drops irrelevant lines", () => {
+    // trivial Yes: 5+ points for Booker (a 20+ point scorer)
+    expect(has("Yes", "Devin Booker", 5, "points")).toBe(false);
+    // absurd No: far past anything he has reached
+    expect(has("No", "Jordan Goodwin", 40, "points")).toBe(false);
+    expect(has("No", "Devin Booker", 14, "rebounds")).toBe(false);
+    // No threes for anyone who barely shoots them
+    for (const p of picks.filter((x) => x.side === "No" && x.stat === "3PM")) {
+      const shooter = rows.filter((r) => r.player_id === p.playerId && r.status === "PLAYED");
+      expect(shooter.reduce((a, r) => a + Number(r.fg3a ?? 0), 0) / shooter.length, p.player).toBeGreaterThanOrEqual(2);
+    }
+  });
+
+  it("only lists players on the two teams, with real minutes, best first", () => {
+    expect(new Set(picks.map((p) => p.team))).toEqual(new Set(["PHX", "HOU"]));
+    expect(picks.every((p) => p.minutesL5 >= 15)).toBe(true);
+    for (let i = 1; i < picks.length; i++) expect(picks[i - 1].score).toBeGreaterThanOrEqual(picks[i].score);
+  });
+
+  it("ignores games on or after the 'before' date", () => {
+    expect(findPicks(rows, ladders, ["PHX", "HOU"], "2026-10-01")).toEqual([]);
+  });
+});
