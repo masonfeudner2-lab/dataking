@@ -1,4 +1,18 @@
 run_time_pt,sport,section,item,detail
+2026-12-08 11:03,NFL,RUN,NFL update,"193 games checked, 14 new or changed; nflverse stats loaded, snaps loaded; 8s"
+2026-12-08 11:03,NFL,LEAGUE TREND,Cam Ward (TEN) PASS_YDS 225+,▲ L5 5/5 – 100% vs season 5/12 – 42%
+2026-12-08 11:03,NFL,LEAGUE TREND,Cam Ward (TEN) PASS_TD 2+,▲ L5 4/5 – 80% vs season 4/12 – 33%
+2026-12-08 11:03,NFL,LEAGUE TREND,Emmett Johnson (KC) RUSH_YDS 30+,▲ L5 4/5 – 80% vs season 4/12 – 33%
+2026-12-08 11:03,NFL,LEAGUE TREND,Juwan Johnson (NO) REC 3+,▼ L5 0/5 – 0% vs season 5/11 – 45%
+2026-12-08 11:03,NFL,LEAGUE TREND,Elic Ayomanor (TEN) REC 2+,▲ L5 5/5 – 100% vs season 7/12 – 58%
+2026-12-08 11:03,NFL,LEAGUE TREND,Foster Moreau (HOU) REC 2+,▼ L5 0/5 – 0% vs season 5/12 – 42%
+2026-12-08 11:03,NFL,LEAGUE TREND,Hunter Henry (NE) REC_YDS 40+,▼ L5 0/5 – 0% vs season 5/12 – 42%
+2026-12-08 11:03,NFL,LEAGUE TREND,Jaylen Warren (PIT) REC_YDS 30+,▼ L5 0/5 – 0% vs season 5/12 – 42%
+2026-12-08 11:03,NFL,LEAGUE TREND,Kyren Williams (LAR) REC_YDS 20+,▼ L5 0/5 – 0% vs season 5/12 – 42%
+2026-12-08 11:03,NFL,LEAGUE TREND,Rome Odunze (CHI) REC 4+,▲ L5 5/5 – 100% vs season 7/12 – 58%
+2026-12-08 11:03,NFL,DNP / INACTIVE,33 newly out,"Jashaun Corbin (DAL), KaVontae Turpin (DAL), Jadarian Price (SEA), Cam Skattebo (NYG), Deebo Samuel Sr. (SF), Mac Jones (SF), Deshaun Watson (CLE), MarShawn Lloyd (GB), Tyler Shough (NO), Colston Loveland (CHI), Brenton Strange (JAX), DJ Uiagalelei (LAC), Kimani Vidal (LAC), Kenny Gainwell (TB), Sean Tucker (TB), Chimere Dike (TEN), Antonio Williams (WSH), Cody Schrader (DEN), Malik Washington (MIA), Bam Knight (ARI), Devin Duvernay (ARI), Zay Jones (ARI), Dallas Goedert (PHI), Keon Coleman (BUF), Behren Morton (NE), Lan Larison (NE), Trevor Etienne (CAR), Jauan Jennings (MIN), Myles Price (MIN), Nikko Remigio (HOU), Jalen Royals (KC), Jaydn Ott (KC), Davis Allen (LAR) — not counted in hit rates"
+2026-12-08 11:03,NFL,LIMITED SNAPS,36 tracked players,"Cooper Kupp 37% snaps, Velus Jones Jr. 5% snaps, Jameis Winston 5% snaps, Mike Gesicki 25% snaps, Denzel Boston 46% snaps, Dylan Sampson 32% snaps, Raheim Sanders 7% snaps, Austin Hooper 14% snaps, Beaux Collins 11% snaps, Michael Penix Jr. 5% snaps, Chris Brooks 25% snaps, Kaleb Johnson 10% snaps, Skyy Moore 12% snaps, Alvin Kamara 8% snaps, Bryce Lance 4% snaps, CJ Donaldson 7% snaps, Juwan Johnson 33% snaps, KeAndre Lambert-Smith 11% snaps, Oronde Gadsden 11% snaps, Theo Wease Jr. 11% snaps, Chris Godwin Jr. 52% snaps, Tez Johnson 25% snaps, Jayden Daniels 17% snaps, Rachaad White 9% snaps, Ollie Gordon II 34% snaps, Josh Johnson 6% snaps, Elijah Moore 11% snaps, Ray Davis 3% snaps, Romeo Doubs 27% snaps, Brycen Tremayne 7% snaps, Jordan Addison 41% snaps, Emari Demercado 2% snaps, Michael Pittman Jr. 26% snaps, Rico Dowdle 11% snaps, Roman Wilson 7% snaps, Tutu Atwell 9% snaps — counted, but flagged"
+2026-12-08 11:03,NFL,UNVERIFIED,PENDING – single source (player not matched in nflverse) — 1 rows,Chris Manhertz 2026-11-08
 2026-12-07 16:29,NBA,RUN,NBA update,"78 games checked, 7 new or changed (180 player rows), 3s"
 2026-12-07 16:29,NBA,LEAGUE TREND,Bones Hyland (MIN) PTS 15+,▲ L5 5/5 – 100% vs season 8/24 – 33%
 2026-12-07 16:29,NBA,LEAGUE TREND,Bones Hyland (MIN) REB 4+,▲ L5 4/5 – 80% vs season 4/24 – 17%

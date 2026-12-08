@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "week": 13,
-  "updatedUtc": "2026-12-08T00:29:20.125Z",
+  "updatedUtc": "2026-12-08T19:03:58.855Z",
   "games": [
     {
       "id": "401873096",
@@ -99,7 +99,7 @@
       "time": "2026-12-08T01:15Z",
       "away": "DAL",
       "home": "SEA",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FINAL"
     }
   ]
 }
