@@ -222,3 +222,31 @@ export function findPicks(sport: Sport, rows: Row[], ladders: Ladder[], teams: s
   }
   return out.sort((a, b) => b.score - a.score || a.player.localeCompare(b.player));
 }
+
+export interface PlayerPicks {
+  playerId: string;
+  player: string;
+  team: string;
+  position: string;
+  role: string;
+  /** Every recommended line for this player, by stat (in the sport's usual order), Yes before No. */
+  rows: PickRow[];
+  /** Best row score: players are listed best first. */
+  score: number;
+}
+
+/** One card per player: all his recommended lines (every stat, both sides) together. */
+export function groupByPlayer(rows: PickRow[]): PlayerPicks[] {
+  const by = new Map<string, PlayerPicks>();
+  for (const r of rows) {
+    const g = by.get(r.playerId) ?? { playerId: r.playerId, player: r.player, team: r.team, position: r.position, role: r.role, rows: [], score: -Infinity };
+    g.rows.push(r);
+    g.score = Math.max(g.score, r.score);
+    by.set(r.playerId, g);
+  }
+  for (const g of by.values()) {
+    const order = SPORT_STATS[g.rows[0].sport];
+    g.rows.sort((a, b) => order.indexOf(a.stat) - order.indexOf(b.stat) || (a.side === b.side ? 0 : a.side === "Yes" ? -1 : 1));
+  }
+  return [...by.values()].sort((a, b) => b.score - a.score || a.player.localeCompare(b.player));
+}

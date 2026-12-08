@@ -50,6 +50,7 @@ A running log in plain language. Newest entries at the bottom of each section.
 | 42 | 2026-12-07 | **The morning update saves tonight's NBA schedule** (`data/live/nba_schedule.json`, from the ESPN scoreboard it already reads). | So the picks page knows tonight's games without anything extra. |
 | 43 | 2026-12-07 | **Picks cover NFL too**, same engine and consistency rules. NFL relevance: 4+ games and played in his team's last game (skips injured players); passing lines only for starting QBs (20+ attempts a game over the last 3); catches and receiving yards only with 3+ targets a game (last 5); rushing only with 5+ carries a game (last 5). A stat that failed a cross-check is left out, not counted as zero. | Your request. NFL has far fewer games, so a player's last 10 is most of his season. |
 | 44 | 2026-12-07 | **Each picks row shows at most 3 rungs** (the boldest qualifying ones). The daily update also saves this week's NFL schedule (`data/live/nfl_schedule.json`); finished games are hidden. | NFL yardage ladders step by 10, so No rows could list 7–9 rungs. Three still covers the safer choices you make (e.g. Brooks No 4+ / 5+ / 6+ threes). |
+| 45 | 2026-12-08 | **Picks are grouped by player:** one card per player with all his recommended lines (every stat, Yes and No) under his name, in stat order with Yes before No. Players are listed by their strongest line; the page shows the best 15 players (Show all for the rest). | Your request: Yes and No for the same player were in separate places, and his other stats were scattered. |
 
 ## Open questions
 

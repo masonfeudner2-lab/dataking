@@ -59,3 +59,29 @@ describe("tonight's picks, checked against a real slip", () => {
     expect(findPicks("NBA", rows, ladders, ["PHX", "HOU"], "2026-10-01")).toEqual([]);
   });
 });
+
+describe("grouped by player", async () => {
+  const { groupByPlayer } = await import("./picks");
+  const groups = groupByPlayer(picks);
+
+  it("one card per player holding every one of his lines", () => {
+    expect(groups.length).toBe(new Set(picks.map((p) => p.playerId)).size);
+    expect(groups.reduce((n, g) => n + g.rows.length, 0)).toBe(picks.length);
+    for (const g of groups) expect(new Set(g.rows.map((r) => r.playerId))).toEqual(new Set([g.playerId]));
+  });
+
+  it("lines are in stat order with Yes before No; best players first", () => {
+    const order = ["PTS", "REB", "AST", "3PM"];
+    for (const g of groups)
+      for (let i = 1; i < g.rows.length; i++) {
+        const [a, b] = [g.rows[i - 1], g.rows[i]];
+        expect(order.indexOf(a.stat) < order.indexOf(b.stat) || (a.stat === b.stat && a.side === "Yes" && b.side === "No")).toBe(true);
+      }
+    for (let i = 1; i < groups.length; i++) expect(groups[i - 1].score).toBeGreaterThanOrEqual(groups[i].score);
+  });
+
+  it("Durant's card has both his Yes and No lines", () => {
+    const kd = groups.find((g) => g.player === "Kevin Durant")!;
+    expect(new Set(kd.rows.map((r) => r.side))).toEqual(new Set(["Yes", "No"]));
+  });
+});

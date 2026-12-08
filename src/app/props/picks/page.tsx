@@ -3,14 +3,14 @@ import Link from "next/link";
 import { AutoForm } from "@/components/props/AutoForm";
 import { SPORT_STATS, type StatCode } from "@/lib/props/config";
 import { LiveStore } from "@/lib/props/ingest/files";
-import { findPicks, PICK_RULES, ROLE_RULES, type Frac, type PickRow } from "@/lib/props/picks";
+import { findPicks, groupByPlayer, PICK_RULES, ROLE_RULES, type Frac, type PickRow } from "@/lib/props/picks";
 import type { Sport } from "@/lib/props/schema";
 import { loadProps } from "@/lib/props/server";
 import { teamFullName } from "@/lib/props/teams";
 import { ymdInTz } from "@/lib/props/util";
 import { playerHref, STAT_LABEL } from "@/lib/props/view";
 
-const SHOW = 40;
+const SHOW = 15; // players
 const pct = (f: Frac) => (f[1] ? Math.round((100 * f[0]) / f[1]) : 0);
 const STAT_WORD: Record<string, string> = {
   PTS: "points", REB: "rebounds", AST: "assists", "3PM": "threes",
@@ -60,7 +60,8 @@ export default async function PicksPage({ searchParams }: { searchParams: Promis
       .map((r) => ({ ...r, options: r.options.filter((o) => pct(o.l10) >= min) }))
       .filter((r) => r.options.length);
   }
-  const shown = showAll ? rows : rows.slice(0, SHOW);
+  const players = groupByPlayer(rows);
+  const shown = showAll ? players : players.slice(0, SHOW);
   const base = { sport, away, home, ...(before ? { before } : {}) };
   const gameHref = (a: string, h: string) => "/props/picks?" + new URLSearchParams({ sport, away: a, home: h }).toString();
   const href = (extra: Record<string, string>) => "/props/picks?" + new URLSearchParams({ ...base, ...extra }).toString();
@@ -166,44 +167,53 @@ export default async function PicksPage({ searchParams }: { searchParams: Promis
           </AutoForm>
 
           <p className="small muted">
-            {rows.length} picks{rows.length > shown.length && `, showing the best ${shown.length}`}.
+            {players.length} players, {rows.reduce((n, r) => n + r.options.length, 0)} lines
+            {players.length > shown.length && `, showing the best ${shown.length} players`}.
           </p>
 
           <ul className="picks">
-            {shown.map((r) => (
-              <li key={r.key} className="pick">
+            {shown.map((g) => (
+              <li key={g.playerId} className="pick">
                 <div className="pick-head">
-                  <span className={`side-badge ${r.side === "Yes" ? "yes" : "no"}`}>{r.side}</span>
-                  <Link className="pname" href={playerHref(sport, r.playerId, { stat: r.stat, line: r.headline.line })}>{r.player}</Link>
+                  <Link className="pname" href={playerHref(sport, g.playerId)}>{g.player}</Link>
                   <span className="muted small">
-                    {r.team}{r.position ? ` ${r.position}` : ""} · {STAT_WORD[r.stat]} · avg {r.avg}{r.role ? ` · ${r.role}` : ""}
+                    {g.team}{g.position ? ` ${g.position}` : ""}{g.role ? ` · ${g.role}` : ""}
                   </span>
                 </div>
-                <div className="opts">
-                  {r.options.map((o) => {
-                    const perfect = o.l10[0] === o.l10[1] && o.season[0] === o.season[1];
-                    return (
-                      <Link
-                        key={o.line}
-                        href={playerHref(sport, r.playerId, { stat: r.stat, line: o.line })}
-                        className={`opt ${perfect ? "perfect" : ""}`}
-                        title={`${r.side === "Yes" ? "Hit" : "Missed"} ${o.l10[0]} of last ${o.l10[1]}, ${o.season[0]} of ${o.season[1]} this season`}
-                      >
-                        <b>{o.line}+</b>
-                        <span>{o.l10[0]}/{o.l10[1]}</span>
-                        <small>szn {pct(o.season)}%{o.streak >= 5 ? ` · ${o.streak} straight` : ""}</small>
-                      </Link>
-                    );
-                  })}
-                </div>
+                {g.rows.map((r) => (
+                  <div key={r.key} className="pick-line">
+                    <div className="pick-stat">
+                      <span className={`side-badge ${r.side === "Yes" ? "yes" : "no"}`}>{r.side}</span>
+                      <span className="stat-name">{STAT_WORD[r.stat]}</span>
+                      <span className="muted small">avg {r.avg}</span>
+                    </div>
+                    <div className="opts">
+                      {r.options.map((o) => {
+                        const perfect = o.l10[0] === o.l10[1] && o.season[0] === o.season[1];
+                        return (
+                          <Link
+                            key={o.line}
+                            href={playerHref(sport, r.playerId, { stat: r.stat, line: o.line })}
+                            className={`opt ${perfect ? "perfect" : ""}`}
+                            title={`${r.side === "Yes" ? "Hit" : "Missed"} ${o.l10[0]} of last ${o.l10[1]}, ${o.season[0]} of ${o.season[1]} this season`}
+                          >
+                            <b>{o.line}+</b>
+                            <span>{o.l10[0]}/{o.l10[1]}</span>
+                            <small>szn {pct(o.season)}%{o.streak >= 5 ? ` · ${o.streak} straight` : ""}</small>
+                          </Link>
+                        );
+                      })}
+                    </div>
+                  </div>
+                ))}
               </li>
             ))}
             {!rows.length && (
               <li className="muted pad">No lines qualify with these filters. Try “Last 10 at least 80%” or both sides.</li>
             )}
           </ul>
-          {rows.length > shown.length && (
-            <p><Link className="btn ghost" href={href({ ...(side ? { side } : {}), ...(stat ? { stat } : {}), min: String(min), all: "1" })}>Show all {rows.length}</Link></p>
+          {players.length > shown.length && (
+            <p><Link className="btn ghost" href={href({ ...(side ? { side } : {}), ...(stat ? { stat } : {}), min: String(min), all: "1" })}>Show all {players.length} players</Link></p>
           )}
 
           <details className="rules small muted">
@@ -222,7 +232,7 @@ export default async function PicksPage({ searchParams }: { searchParams: Promis
               <li>Yes lines skip anything trivially low (under {PICK_RULES.yesMinShareOfAvg * 100}% of his average).</li>
               <li>No lines only on stats he actually does (e.g. 2+ three-point attempts a game), and only up to the first line he hasn&apos;t reached this season.</li>
               <li>Each row shows up to {PICK_RULES.maxOptions} lines: the boldest ones that qualify.</li>
-              <li>Ranked by the boldest qualifying line: its weaker of last-10 and season rate, then its streak.</li>
+              <li>Players are listed by their strongest line (its weaker of last-10 and season rate, then its streak); each card shows all of his lines.</li>
               <li>A great record isn&apos;t a great bet if the price is higher: if Kalshi prices a line above its hit rate here, there&apos;s no edge. Results are unofficial.</li>
             </ul>
           </details>
