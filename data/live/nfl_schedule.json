@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-07",
+  "week": 13,
+  "updatedUtc": "2026-12-08T00:29:20.125Z",
+  "games": [
+    {
+      "id": "401873096",
+      "time": "2026-12-04T01:15Z",
+      "away": "KC",
+      "home": "LAR",
+      "status": "STATUS_FINAL"
+    },
+    {
+      "id": "401873097",
+      "time": "2026-12-06T18:00Z",
+      "away": "CIN",
+      "home": "CLE",
+      "status": "STATUS_FINAL"
+    },
+    {
+      "id": "401873098",
+      "time": "2026-12-06T18:00Z",
+      "away": "DET",
+      "home": "ATL",
+      "status": "STATUS_FINAL"
+    },
+    {
+      "id": "401873099",
+      "time": "2026-12-06T18:00Z",
+      "away": "GB",
+      "home": "NO",
+      "status": "STATUS_FINAL"
+    },
+    {
+      "id": "401873100",
+      "time": "2026-12-06T18:00Z",
+      "away": "JAX",
+      "home": "CHI",
+      "status": "STATUS_FINAL"
+    },
+    {
+      "id": "401873101",
+      "time": "2026-12-06T18:00Z",
+      "away": "LAC",
+      "home": "TB",
+      "status": "STATUS_FINAL"
+    },
+    {
+      "id": "401873095",
+      "time": "2026-12-06T18:00Z",
+      "away": "SF",
+      "home": "NYG",
+      "status": "STATUS_FINAL"
+    },
+    {
+      "id": "401873102",
+      "time": "2026-12-06T18:00Z",
+      "away": "WSH",
+      "home": "TEN",
+      "status": "STATUS_FINAL"
+    },
+    {
+      "id": "401873103",
+      "time": "2026-12-06T21:05Z",
+      "away": "MIA",
+      "home": "DEN",
+      "status": "STATUS_FINAL"
+    },
+    {
+      "id": "401873104",
+      "time": "2026-12-06T21:05Z",
+      "away": "PHI",
+      "home": "ARI",
+      "status": "STATUS_FINAL"
+    },
+    {
+      "id": "401873105",
+      "time": "2026-12-06T21:25Z",
+      "away": "BUF",
+      "home": "NE",
+      "status": "STATUS_FINAL"
+    },
+    {
+      "id": "401873106",
+      "time": "2026-12-06T21:25Z",
+      "away": "CAR",
+      "home": "MIN",
+      "status": "STATUS_FINAL"
+    },
+    {
+      "id": "401873107",
+      "time": "2026-12-07T01:20Z",
+      "away": "HOU",
+      "home": "PIT",
+      "status": "STATUS_FINAL"
+    },
+    {
+      "id": "401873108",
+      "time": "2026-12-08T01:15Z",
+      "away": "DAL",
+      "home": "SEA",
+      "status": "STATUS_SCHEDULED"
+    }
+  ]
+}
