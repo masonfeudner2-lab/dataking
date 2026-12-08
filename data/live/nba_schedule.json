@@ -1,33 +1,19 @@
 {
-  "date": "2026-12-07",
-  "updatedUtc": "2026-12-08T00:29:17.097Z",
+  "date": "2026-12-08",
+  "updatedUtc": "2026-12-08T22:21:30.523Z",
   "games": [
     {
-      "id": "401937103",
-      "time": "2026-12-08T00:00Z",
-      "away": "MIA",
-      "home": "IND",
-      "status": "STATUS_IN_PROGRESS"
-    },
-    {
-      "id": "401937104",
-      "time": "2026-12-08T00:30Z",
-      "away": "CHA",
-      "home": "TOR",
+      "id": "401937079",
+      "time": "2026-12-09T00:00Z",
+      "away": "BOS",
+      "home": "ATL",
       "status": "STATUS_SCHEDULED"
     },
     {
-      "id": "401937105",
-      "time": "2026-12-08T01:00Z",
-      "away": "BKN",
-      "home": "CHI",
-      "status": "STATUS_SCHEDULED"
-    },
-    {
-      "id": "401937106",
-      "time": "2026-12-08T01:00Z",
-      "away": "GS",
-      "home": "NO",
+      "id": "401937080",
+      "time": "2026-12-09T02:30Z",
+      "away": "SA",
+      "home": "MEM",
       "status": "STATUS_SCHEDULED"
     }
   ]
