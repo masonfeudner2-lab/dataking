@@ -1,105 +1,112 @@
 {
-  "date": "2026-12-08",
-  "week": 13,
-  "updatedUtc": "2026-12-08T22:21:33.856Z",
+  "date": "2026-12-09",
+  "week": 14,
+  "updatedUtc": "2026-12-10T01:28:31.091Z",
   "games": [
     {
-      "id": "401873096",
-      "time": "2026-12-04T01:15Z",
-      "away": "KC",
-      "home": "LAR",
-      "status": "STATUS_FINAL"
-    },
-    {
-      "id": "401873097",
-      "time": "2026-12-06T18:00Z",
-      "away": "CIN",
-      "home": "CLE",
-      "status": "STATUS_FINAL"
-    },
-    {
-      "id": "401873098",
-      "time": "2026-12-06T18:00Z",
-      "away": "DET",
-      "home": "ATL",
-      "status": "STATUS_FINAL"
-    },
-    {
-      "id": "401873099",
-      "time": "2026-12-06T18:00Z",
-      "away": "GB",
-      "home": "NO",
-      "status": "STATUS_FINAL"
-    },
-    {
-      "id": "401873100",
-      "time": "2026-12-06T18:00Z",
-      "away": "JAX",
-      "home": "CHI",
-      "status": "STATUS_FINAL"
-    },
-    {
-      "id": "401873101",
-      "time": "2026-12-06T18:00Z",
-      "away": "LAC",
-      "home": "TB",
-      "status": "STATUS_FINAL"
-    },
-    {
-      "id": "401873095",
-      "time": "2026-12-06T18:00Z",
-      "away": "SF",
-      "home": "NYG",
-      "status": "STATUS_FINAL"
-    },
-    {
-      "id": "401873102",
-      "time": "2026-12-06T18:00Z",
-      "away": "WSH",
-      "home": "TEN",
-      "status": "STATUS_FINAL"
-    },
-    {
-      "id": "401873103",
-      "time": "2026-12-06T21:05Z",
-      "away": "MIA",
-      "home": "DEN",
-      "status": "STATUS_FINAL"
-    },
-    {
-      "id": "401873104",
-      "time": "2026-12-06T21:05Z",
-      "away": "PHI",
-      "home": "ARI",
-      "status": "STATUS_FINAL"
-    },
-    {
-      "id": "401873105",
-      "time": "2026-12-06T21:25Z",
-      "away": "BUF",
+      "id": "401873109",
+      "time": "2026-12-11T01:15Z",
+      "away": "MIN",
       "home": "NE",
-      "status": "STATUS_FINAL"
+      "status": "STATUS_SCHEDULED"
     },
     {
-      "id": "401873106",
-      "time": "2026-12-06T21:25Z",
-      "away": "CAR",
-      "home": "MIN",
-      "status": "STATUS_FINAL"
+      "id": "401873110",
+      "time": "2026-12-13T18:00Z",
+      "away": "ATL",
+      "home": "CLE",
+      "status": "STATUS_SCHEDULED"
     },
     {
-      "id": "401873107",
-      "time": "2026-12-07T01:20Z",
+      "id": "401873111",
+      "time": "2026-12-13T18:00Z",
+      "away": "CHI",
+      "home": "MIA",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "401873112",
+      "time": "2026-12-13T18:00Z",
+      "away": "DEN",
+      "home": "NYJ",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "401873113",
+      "time": "2026-12-13T18:00Z",
       "away": "HOU",
-      "home": "PIT",
-      "status": "STATUS_FINAL"
+      "home": "WSH",
+      "status": "STATUS_SCHEDULED"
     },
     {
-      "id": "401873108",
-      "time": "2026-12-08T01:15Z",
-      "away": "DAL",
+      "id": "401873114",
+      "time": "2026-12-13T18:00Z",
+      "away": "IND",
+      "home": "PHI",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "401873119",
+      "time": "2026-12-13T18:00Z",
+      "away": "KC",
+      "home": "CIN",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "401873115",
+      "time": "2026-12-13T18:00Z",
+      "away": "NO",
+      "home": "CAR",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "401873116",
+      "time": "2026-12-13T18:00Z",
+      "away": "TB",
+      "home": "BAL",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "401873117",
+      "time": "2026-12-13T18:00Z",
+      "away": "TEN",
+      "home": "DET",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "401873118",
+      "time": "2026-12-13T21:05Z",
+      "away": "LAC",
+      "home": "LV",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "401873120",
+      "time": "2026-12-13T21:25Z",
+      "away": "LAR",
+      "home": "SF",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "401873121",
+      "time": "2026-12-13T21:25Z",
+      "away": "NYG",
       "home": "SEA",
-      "status": "STATUS_FINAL"
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "401873122",
+      "time": "2026-12-14T01:20Z",
+      "away": "BUF",
+      "home": "GB",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "401873123",
+      "time": "2026-12-15T01:15Z",
+      "away": "PIT",
+      "home": "JAX",
+      "status": "STATUS_SCHEDULED"
     }
   ]
 }

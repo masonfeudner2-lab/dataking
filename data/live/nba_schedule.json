@@ -1,20 +1,5 @@
 {
-  "date": "2026-12-08",
-  "updatedUtc": "2026-12-08T22:21:30.523Z",
-  "games": [
-    {
-      "id": "401937079",
-      "time": "2026-12-09T00:00Z",
-      "away": "BOS",
-      "home": "ATL",
-      "status": "STATUS_SCHEDULED"
-    },
-    {
-      "id": "401937080",
-      "time": "2026-12-09T02:30Z",
-      "away": "SA",
-      "home": "MEM",
-      "status": "STATUS_SCHEDULED"
-    }
-  ]
+  "date": "2026-12-09",
+  "updatedUtc": "2026-12-10T01:28:28.043Z",
+  "games": []
 }

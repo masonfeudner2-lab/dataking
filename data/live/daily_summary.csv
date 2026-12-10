@@ -1,4 +1,19 @@
 run_time_pt,sport,section,item,detail
+2026-12-09 17:28,NBA,RUN,NBA update,"72 games checked, 2 new or changed (50 player rows), 3s"
+2026-12-09 17:28,NBA,LEAGUE TREND,Bones Hyland (MIN) PTS 15+,▲ L5 5/5 – 100% vs season 8/24 – 33%
+2026-12-09 17:28,NBA,LEAGUE TREND,Bones Hyland (MIN) REB 4+,▲ L5 4/5 – 80% vs season 4/24 – 17%
+2026-12-09 17:28,NBA,LEAGUE TREND,Collin Gillespie (PHX) REB 6+,▲ L5 4/5 – 80% vs season 4/22 – 18%
+2026-12-09 17:28,NBA,LEAGUE TREND,Svi Mykhailiuk (UTAH) 3PM 3+,▲ L5 4/5 – 80% vs season 4/20 – 20%
+2026-12-09 17:28,NBA,LEAGUE TREND,Nate Ament (MIL) PTS 5+,▼ L5 0/5 – 0% vs season 13/22 – 59%
+2026-12-09 17:28,NBA,LEAGUE TREND,Goga Bitadze (ORL) REB 8+,▲ L5 4/5 – 80% vs season 4/19 – 21%
+2026-12-09 17:28,NBA,LEAGUE TREND,Isaiah Stewart (MEM) REB 6+,▲ L5 4/5 – 80% vs season 4/19 – 21%
+2026-12-09 17:28,NBA,LEAGUE TREND,LeBron James (PHI) 3PM 3+,▲ L5 4/5 – 80% vs season 4/18 – 22%
+2026-12-09 17:28,NBA,LEAGUE TREND,Zach Collins (CHI) PTS 5+,▲ L5 5/5 – 100% vs season 6/14 – 43%
+2026-12-09 17:28,NBA,LEAGUE TREND,Scottie Barnes (TOR) PTS 30+,▲ L5 5/5 – 100% vs season 7/16 – 44%
+2026-12-09 17:28,NBA,DNP / INACTIVE,7 newly out,"Jock Landale (ATL), Luguentz Dort (ATL), Luka Garza (BOS), Ron Harper Jr. (BOS), Lawson Lovering (MEM), Ty Jerome (MEM), Luke Kornet (SA) — not counted in hit rates"
+2026-12-09 17:28,NBA,LIMITED MINUTES,4 tracked players,"Sam Hauser 13 min, Javon Small 11 min, Quinten Post 1 min, Dylan Harper 8 min — counted, but flagged"
+2026-12-09 17:28,NBA,VERIFY,401937079 2026-12-08 https://www.basketball-reference.com/boxscores/202612080ATL.html,MIN/PTS/REB/AST/3PM — Aaron Wiggins 34/16/0/2/4; Corey Kispert 24/11/8/0/1; Dyson Daniels 36/11/10/4/0; Jalen Johnson 37/14/7/4/1; Kingston Flemings 25/5/0/3/1; Nickeil Alexander-Walker 36/20/6/4/1; Onyeka Okongwu 37/19/14/8/5; Zuby Ejiofor 11/1/1/0/0; Baylor Scheierman 19/2/2/2/0; Derrick White 32/16/1/5/2; Hugo Gonzalez 12/11/1/0/2; Jayson Tatum 37/33/10/3/7; Jordan Walsh 13/2/0/0/0; Mitchell Robinson 21/7/15/0/0; Neemias Queta 27/8/6/3/1; Paul George 34/9/5/3/1; Payton Pritchard 33/20/2/5/2; Sam Hauser 13/3/2/1/1
+2026-12-09 17:28,NBA,VERIFY,401937080 2026-12-08 https://www.basketball-reference.com/boxscores/202612080MEM.html,MIN/PTS/REB/AST/3PM — Cam Spencer 37/15/6/6/1; Cedric Coward 34/17/8/4/3; Isaiah Stewart 20/8/6/0/0; Jahmai Mashack 11/0/2/2/0; Javon Small 11/5/3/3/1; Jaylen Wells 26/7/4/1/1; Kris Murray 23/5/1/1/1; Olivier-Maxence Prosper 12/8/1/0/1; Scotty Pippen Jr. 19/11/1/1/2; Taylor Hendricks 28/10/7/2/0; Zach Edey 19/5/11/1/0; Carter Bryant 17/0/2/1/0; De'Aaron Fox 32/13/4/7/2; Devin Vassell 35/16/3/5/3; Harrison Barnes 11/0/2/3/0; Jordan McLaughlin 11/8/1/0/2; Julian Champagnie 32/6/7/2/2; Keldon Johnson 16/6/2/1/0; Stephon Castle 32/20/4/4/2; Tarris Reed Jr. 11/0/6/0/0; Victor Wembanyama 35/35/14/1/4
 2026-12-08 14:21,NBA,RUN,NBA update,"79 games checked, 4 new or changed (104 player rows), 3s"
 2026-12-08 14:21,NBA,LEAGUE TREND,Bones Hyland (MIN) PTS 15+,▲ L5 5/5 – 100% vs season 8/24 – 33%
 2026-12-08 14:21,NBA,LEAGUE TREND,Bones Hyland (MIN) REB 4+,▲ L5 4/5 – 80% vs season 4/24 – 17%
