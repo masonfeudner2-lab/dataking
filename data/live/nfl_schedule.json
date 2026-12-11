@@ -1,14 +1,14 @@
 {
   "date": "2026-12-10",
   "week": 14,
-  "updatedUtc": "2026-12-10T07:33:38.307Z",
+  "updatedUtc": "2026-12-11T04:22:41.634Z",
   "games": [
     {
       "id": "401873109",
       "time": "2026-12-11T01:15Z",
       "away": "MIN",
       "home": "NE",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FINAL"
     },
     {
       "id": "401873110",
