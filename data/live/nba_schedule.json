@@ -1,97 +1,13 @@
 {
-  "date": "2026-12-10",
-  "updatedUtc": "2026-12-11T04:22:29.231Z",
+  "date": "2026-12-11",
+  "updatedUtc": "2026-12-12T04:09:09.314Z",
   "games": [
     {
-      "id": "401937108",
-      "time": "2026-12-11T00:00Z",
-      "away": "CHI",
-      "home": "ORL",
+      "id": "401909456",
+      "time": "2026-12-12T01:00Z",
+      "away": "SA",
+      "home": "BOS",
       "status": "STATUS_FINAL"
-    },
-    {
-      "id": "401938680",
-      "time": "2026-12-11T00:00Z",
-      "away": "DET",
-      "home": "PHI",
-      "status": "STATUS_FINAL"
-    },
-    {
-      "id": "401937109",
-      "time": "2026-12-11T00:00Z",
-      "away": "IND",
-      "home": "WSH",
-      "status": "STATUS_FINAL"
-    },
-    {
-      "id": "401937107",
-      "time": "2026-12-11T00:00Z",
-      "away": "NY",
-      "home": "CHA",
-      "status": "STATUS_FINAL"
-    },
-    {
-      "id": "401937111",
-      "time": "2026-12-11T00:30Z",
-      "away": "CLE",
-      "home": "MIA",
-      "status": "STATUS_FINAL"
-    },
-    {
-      "id": "401937110",
-      "time": "2026-12-11T00:30Z",
-      "away": "NO",
-      "home": "BKN",
-      "status": "STATUS_FINAL"
-    },
-    {
-      "id": "401938765",
-      "time": "2026-12-11T01:00Z",
-      "away": "POR",
-      "home": "DAL",
-      "status": "STATUS_FINAL"
-    },
-    {
-      "id": "401937112",
-      "time": "2026-12-11T01:00Z",
-      "away": "TOR",
-      "home": "MIL",
-      "status": "STATUS_FINAL"
-    },
-    {
-      "id": "401937113",
-      "time": "2026-12-11T02:00Z",
-      "away": "OKC",
-      "home": "PHX",
-      "status": "STATUS_IN_PROGRESS"
-    },
-    {
-      "id": "401937114",
-      "time": "2026-12-11T03:00Z",
-      "away": "DEN",
-      "home": "GS",
-      "status": "STATUS_HALFTIME"
-    },
-    {
-      "id": "401937116",
-      "time": "2026-12-11T03:00Z",
-      "away": "MIN",
-      "home": "SAC",
-      "status": "STATUS_HALFTIME"
-    },
-    {
-      "id": "401937115",
-      "time": "2026-12-11T03:00Z",
-      "away": "UTAH",
-      "home": "LAL",
-      "status": "STATUS_HALFTIME"
-    },
-    {
-      "id": "401937117",
-      "time": "2026-12-11T03:30Z",
-      "away": "HOU",
-      "home": "LAC",
-      "status": "STATUS_IN_PROGRESS"
     }
   ]
 }
