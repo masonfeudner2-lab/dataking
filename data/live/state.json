@@ -4,22 +4,17 @@
     "missing": [],
     "backfillDone": true,
     "lastRun": {
-      "at": "2026-12-12T04:09:09.314Z",
+      "at": "2026-12-13T02:49:56.302Z",
       "ok": true,
-      "gamesProcessed": 8,
+      "gamesProcessed": 3,
       "freshIds": [
-        "401910048",
         "401937109",
-        "401937113",
-        "401937114",
-        "401937115",
-        "401937116",
-        "401937117",
-        "401909456"
+        "401910090",
+        "401910091"
       ],
-      "message": "75 games checked, 8 new or changed (210 player rows), 3s"
+      "message": "72 games checked, 3 new or changed (79 player rows), 3s"
     },
-    "lastSuccess": "2026-12-12T04:09:09.314Z",
+    "lastSuccess": "2026-12-13T02:49:56.302Z",
     "lastFullRefresh": "2026-12-11T04:22:29.231Z"
   },
   "NFL": {
