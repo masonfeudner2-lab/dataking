@@ -1,62 +1,48 @@
 {
-  "date": "2026-12-12",
-  "updatedUtc": "2026-12-13T02:49:56.302Z",
+  "date": "2026-12-13",
+  "updatedUtc": "2026-12-14T02:27:21.235Z",
   "games": [
     {
-      "id": "401910090",
-      "time": "2026-12-12T22:00Z",
-      "away": "MIL",
-      "home": "MEM",
+      "id": "401910098",
+      "time": "2026-12-13T20:00Z",
+      "away": "BOS",
+      "home": "BKN",
       "status": "STATUS_FINAL"
     },
     {
-      "id": "401910091",
-      "time": "2026-12-13T00:00Z",
-      "away": "CHA",
-      "home": "WSH",
+      "id": "401910099",
+      "time": "2026-12-13T20:30Z",
+      "away": "TOR",
+      "home": "OKC",
       "status": "STATUS_FINAL"
     },
     {
-      "id": "401910092",
-      "time": "2026-12-13T00:30Z",
-      "away": "ORL",
-      "home": "PHI",
+      "id": "401910100",
+      "time": "2026-12-13T22:00Z",
+      "away": "DET",
+      "home": "IND",
+      "status": "STATUS_FINAL"
+    },
+    {
+      "id": "401910101",
+      "time": "2026-12-13T23:00Z",
+      "away": "HOU",
+      "home": "CHI",
+      "status": "STATUS_FINAL"
+    },
+    {
+      "id": "401910102",
+      "time": "2026-12-14T00:00Z",
+      "away": "LAC",
+      "home": "SA",
       "status": "STATUS_IN_PROGRESS"
     },
     {
-      "id": "401910093",
-      "time": "2026-12-13T01:00Z",
-      "away": "GS",
-      "home": "CLE",
+      "id": "401910103",
+      "time": "2026-12-14T02:00Z",
+      "away": "NO",
+      "home": "SAC",
       "status": "STATUS_IN_PROGRESS"
-    },
-    {
-      "id": "401910094",
-      "time": "2026-12-13T01:30Z",
-      "away": "NY",
-      "home": "MIA",
-      "status": "STATUS_HALFTIME"
-    },
-    {
-      "id": "401910095",
-      "time": "2026-12-13T02:00Z",
-      "away": "MIN",
-      "home": "PHX",
-      "status": "STATUS_IN_PROGRESS"
-    },
-    {
-      "id": "401910096",
-      "time": "2026-12-13T02:30Z",
-      "away": "DEN",
-      "home": "UTAH",
-      "status": "STATUS_IN_PROGRESS"
-    },
-    {
-      "id": "401910097",
-      "time": "2026-12-13T03:00Z",
-      "away": "ATL",
-      "home": "POR",
-      "status": "STATUS_SCHEDULED"
     }
   ]
 }
