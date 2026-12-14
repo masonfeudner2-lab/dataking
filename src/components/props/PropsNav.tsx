@@ -7,6 +7,7 @@ const TABS = [
   { href: "/props", label: "Players" },
   { href: "/props/picks", label: "Tonight's picks" },
   { href: "/props/browse", label: "Browse" },
+  { href: "/props/defense", label: "Defense" },
   { href: "/props/summary", label: "Daily summary" },
 ];
 

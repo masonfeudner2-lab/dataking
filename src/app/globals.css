@@ -998,3 +998,10 @@ th { font-weight: 600; font-size: 0.75rem; color: var(--muted); text-transform: 
 @media (min-width: 620px) {
   .pick-line { grid-template-columns: 190px 1fr; align-items: center; }
 }
+/* Matchup tags on picks */
+.mtag { grid-column: 1 / -1; margin: 0; font-size: 0.8rem; font-weight: 600; padding: 2px 8px; border-radius: 999px; justify-self: start; border: 1px solid var(--line); color: var(--muted); }
+.mtag.good { color: var(--won); border-color: var(--won); }
+.mtag.bad { color: var(--lost); border-color: var(--lost); }
+.mtag { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.mtag .side-badge { font-size: 0.7rem; padding: 1px 6px; }
+.mtag { border-radius: 12px; }

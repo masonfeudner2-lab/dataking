@@ -3,6 +3,7 @@ import Link from "next/link";
 import { AutoForm } from "@/components/props/AutoForm";
 import { SPORT_STATS, type StatCode } from "@/lib/props/config";
 import { LiveStore } from "@/lib/props/ingest/files";
+import { computeDefense, MATCHUP_THRESHOLD, matchupFor, vsLeagueText, type Matchup } from "@/lib/props/defense";
 import { findPicks, groupByPlayer, PICK_RULES, ROLE_RULES, type Frac, type PickRow } from "@/lib/props/picks";
 import type { Sport } from "@/lib/props/schema";
 import { loadProps } from "@/lib/props/server";
@@ -52,13 +53,19 @@ export default async function PicksPage({ searchParams }: { searchParams: Promis
   const stat = SPORT_STATS[sport].includes(one("stat") as StatCode) ? one("stat") : "";
   const min = [80, 90, 100].includes(Number(one("min"))) ? Number(one("min")) : 80;
   const showAll = one("all") === "1";
+  const mfilter = one("matchup") === "good" || one("matchup") === "notbad" ? one("matchup") : "";
 
+  // Each line's matchup: what tonight's opponent gives up in that stat (same "before" date as the picks).
+  const defense = computeDefense(sport, logRows, before);
+  const matchups = new Map<string, Matchup | null>();
   let rows: PickRow[] = [];
   if (away && home && away !== home) {
     rows = findPicks(sport, logRows, ds.settings.ladders[sport], [away, home], before)
       .filter((r) => (!side || r.side === side) && (!stat || r.stat === stat))
       .map((r) => ({ ...r, options: r.options.filter((o) => pct(o.l10) >= min) }))
       .filter((r) => r.options.length);
+    for (const r of rows) matchups.set(r.key, matchupFor(defense, r.team === away ? home : away, r.stat, r.side, r.position));
+    if (mfilter) rows = rows.filter((r) => (mfilter === "good" ? matchups.get(r.key)?.tone === "good" : matchups.get(r.key)?.tone !== "bad"));
   }
   const players = groupByPlayer(rows);
   const shown = showAll ? players : players.slice(0, SHOW);
@@ -163,6 +170,14 @@ export default async function PicksPage({ searchParams }: { searchParams: Promis
                 <option value="100">100%</option>
               </select>
             </label>
+            <label>
+              Matchup
+              <select name="matchup" defaultValue={mfilter}>
+                <option value="">Any</option>
+                <option value="notbad">Hide tough ones</option>
+                <option value="good">Helps only</option>
+              </select>
+            </label>
             <noscript><button className="btn" type="submit">Show</button></noscript>
           </AutoForm>
 
@@ -180,7 +195,7 @@ export default async function PicksPage({ searchParams }: { searchParams: Promis
                     {g.team}{g.position ? ` ${g.position}` : ""}{g.role ? ` · ${g.role}` : ""}
                   </span>
                 </div>
-                {g.rows.map((r) => (
+                {g.rows.map((r, i) => (
                   <div key={r.key} className="pick-line">
                     <div className="pick-stat">
                       <span className={`side-badge ${r.side === "Yes" ? "yes" : "no"}`}>{r.side}</span>
@@ -204,6 +219,8 @@ export default async function PicksPage({ searchParams }: { searchParams: Promis
                         );
                       })}
                     </div>
+                    {/* one matchup tag per stat, after its last line (Yes and No share it) */}
+                    {g.rows[i + 1]?.stat !== r.stat && <MatchupTag m={matchups.get(r.key) ?? null} />}
                   </div>
                 ))}
               </li>
@@ -213,7 +230,7 @@ export default async function PicksPage({ searchParams }: { searchParams: Promis
             )}
           </ul>
           {players.length > shown.length && (
-            <p><Link className="btn ghost" href={href({ ...(side ? { side } : {}), ...(stat ? { stat } : {}), min: String(min), all: "1" })}>Show all {players.length} players</Link></p>
+            <p><Link className="btn ghost" href={href({ ...(side ? { side } : {}), ...(stat ? { stat } : {}), ...(mfilter ? { matchup: mfilter } : {}), min: String(min), all: "1" })}>Show all {players.length} players</Link></p>
           )}
 
           <details className="rules small muted">
@@ -232,6 +249,12 @@ export default async function PicksPage({ searchParams }: { searchParams: Promis
               <li>Yes lines skip anything trivially low (under {PICK_RULES.yesMinShareOfAvg * 100}% of his average).</li>
               <li>No lines only on stats he actually does (e.g. 2+ three-point attempts a game), and only up to the first line he hasn&apos;t reached this season.</li>
               <li>Each row shows up to {PICK_RULES.maxOptions} lines: the boldest ones that qualify.</li>
+              <li>
+                Matchup tags compare what tonight&apos;s opponent gives up in that stat per game with the league average (from this season&apos;s box
+                scores{sport === "NFL" ? "; catches and receiving yards are by position" : ""}). A generous defense <b>favors Yes</b>, a stingy one <b>favors No</b>; no
+                label means within {MATCHUP_THRESHOLD}% of average. The Matchup filter keeps lines where the matchup helps your side. Shown as information; it doesn&apos;t change the ranking yet.{" "}
+                <Link href={`/props/defense?sport=${sport}`}>All teams&apos; defense →</Link>
+              </li>
               <li>Players are listed by their strongest line (its weaker of last-10 and season rate, then its streak); each card shows all of his lines.</li>
               <li>A great record isn&apos;t a great bet if the price is higher: if Kalshi prices a line above its hit rate here, there&apos;s no edge. Results are unofficial.</li>
             </ul>
@@ -247,4 +270,20 @@ function fmtTip(iso: string, withDay = false) {
   return Number.isNaN(d.getTime())
     ? ""
     : new Intl.DateTimeFormat("en-US", { timeZone: "America/Los_Angeles", ...(withDay ? { weekday: "short" as const } : {}), hour: "numeric", minute: "2-digit" }).format(d) + " PT";
+}
+
+function MatchupTag({ m }: { m: Matchup | null }) {
+  if (!m) return null;
+  const per = m.stat.perGame >= 100 ? Math.round(m.stat.perGame) : m.stat.perGame.toFixed(1);
+  // Which side the defense helps: a generous one helps Yes (overs), a stingy one helps No (unders).
+  const favors = m.stat.vsLeague >= MATCHUP_THRESHOLD ? "Yes" : m.stat.vsLeague <= -MATCHUP_THRESHOLD ? "No" : null;
+  return (
+    <p
+      className="mtag"
+      title={`${m.opponent} allows ${per} a game (league avg ${m.stat.leagueAvg.toFixed(1)}); last ${Math.min(10, m.stat.games)}: ${m.stat.perGameL10.toFixed(1)}`}
+    >
+      vs {m.opponent} · {m.text} · {per}/g ({vsLeagueText(m.stat.vsLeague)})
+      {favors && <span className={`side-badge ${favors === "Yes" ? "yes" : "no"}`}>favors {favors}</span>}
+    </p>
+  );
 }

@@ -89,6 +89,7 @@ Open `/props` (or tap **Hit rates** on the board). It runs on your Sheet's Nov 1
 5. **Daily summary**: the same sections as the Sheet's Daily Summary.
 6. **My props** (on the Players tab): your pinned players and lines, saved on each device and synced across devices once sync is on (see "Turn on watchlist sync").
 7. **Tonight's picks** (NBA / NFL switch at the top): tonight's NBA games, or this week's NFL games, appear as buttons (loaded by the morning update). Tap one to see each player's card: every line that keeps hitting (**Yes**) or keeps missing (**No**), across all his stats, with the qualifying rungs so you choose how safe to go. Best players first. Filter by side, stat and last-10 rate. To check a past game as it looked that morning, add `&before=YYYY-MM-DD` to the address, e.g. `/props/picks?away=PHX&home=HOU&before=2026-12-06`.
+8. **Matchups**: each stat on a picks card shows what tonight's opponent gives up ("vs HOU · fewest rebounds allowed · 39.0/g (−11%) · favors No"). Use the **Matchup** filter to keep lines the matchup helps. The **Defense** tab ranks every team for any stat (NFL: also by position).
 
 The data rules live in `src/lib/props/` and are checked by `npm test`, which proves the port matches your Sheet row for row (`reproduce.test.ts`) and tests each data rule (`rules.test.ts`).
 
