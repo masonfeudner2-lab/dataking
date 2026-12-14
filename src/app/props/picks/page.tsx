@@ -3,6 +3,7 @@ import Link from "next/link";
 import { AutoForm } from "@/components/props/AutoForm";
 import { SPORT_STATS, type StatCode } from "@/lib/props/config";
 import { LiveStore } from "@/lib/props/ingest/files";
+import { MIN_SAMPLE, realRate } from "@/lib/props/calibration";
 import { computeDefense, MATCHUP_THRESHOLD, matchupFor, vsLeagueText, type Matchup } from "@/lib/props/defense";
 import { findPicks, groupByPlayer, PICK_RULES, ROLE_RULES, type Frac, type PickRow } from "@/lib/props/picks";
 import type { Sport } from "@/lib/props/schema";
@@ -28,6 +29,8 @@ export default async function PicksPage({ searchParams }: { searchParams: Promis
   // Upcoming games, saved by the morning update. NBA: tonight's (only trusted when it's for today, ET).
   // NFL: this week's games that haven't finished.
   const live = new LiveStore(join(process.cwd(), "data", "live"));
+  // Real next-game hit rates, rebuilt nightly from this season's replay.
+  const cal = live.readCalibration(sport);
   const todayEt = ymdInTz(new Date(), "America/New_York");
   let tonight: { id: string; time: string; away: string; home: string; status: string }[] = [];
   let weekLabel = "";
@@ -205,16 +208,22 @@ export default async function PicksPage({ searchParams }: { searchParams: Promis
                     <div className="opts">
                       {r.options.map((o) => {
                         const perfect = o.l10[0] === o.l10[1] && o.season[0] === o.season[1];
+                        const real = realRate(cal, r.side, o);
                         return (
                           <Link
                             key={o.line}
                             href={playerHref(sport, r.playerId, { stat: r.stat, line: o.line })}
                             className={`opt ${perfect ? "perfect" : ""}`}
-                            title={`${r.side === "Yes" ? "Hit" : "Missed"} ${o.l10[0]} of last ${o.l10[1]}, ${o.season[0]} of ${o.season[1]} this season`}
+                            title={
+                              `${r.side === "Yes" ? "Hit" : "Missed"} ${o.l10[0]} of last ${o.l10[1]}, ${o.season[0]} of ${o.season[1]} this season.` +
+                              (real ? ` Lines like this (${real.group}) came through ${Math.round(real.rate * 100)}% of the time in their next game this season (${real.n} lines).` : "")
+                            }
                           >
                             <b>{o.line}+</b>
-                            <span>{o.l10[0]}/{o.l10[1]}</span>
-                            <small>szn {pct(o.season)}%{o.streak >= 5 ? ` · ${o.streak} straight` : ""}</small>
+                            {real ? <span className="real">≈{Math.round(real.rate * 100)}%</span> : <span>{o.l10[0]}/{o.l10[1]}</span>}
+                            <small>
+                              {real ? `${o.l10[0]}/${o.l10[1]} · ` : ""}szn {pct(o.season)}%{o.streak >= 5 ? ` · ${o.streak} straight` : ""}
+                            </small>
                           </Link>
                         );
                       })}
@@ -249,6 +258,12 @@ export default async function PicksPage({ searchParams }: { searchParams: Promis
               <li>Yes lines skip anything trivially low (under {PICK_RULES.yesMinShareOfAvg * 100}% of his average).</li>
               <li>No lines only on stats he actually does (e.g. 2+ three-point attempts a game), and only up to the first line he hasn&apos;t reached this season.</li>
               <li>Each row shows up to {PICK_RULES.maxOptions} lines: the boldest ones that qualify.</li>
+              <li>
+                <b>≈%</b> is the real next-game rate: how often lines with the same side and record (last 10 and season) actually came through in their
+                next game this season, from replaying every game day with only that morning&apos;s stats
+                {cal ? ` (${cal.lines.toLocaleString()} lines over ${cal.days} game days since ${cal.firstDay})` : ""}. Groups with fewer than {MIN_SAMPLE} past
+                lines fall back to a broader group. For a combo, multiply the legs: 17 legs at ≈94% each all hit about 35% of the time.
+              </li>
               <li>
                 Matchup tags compare what tonight&apos;s opponent gives up in that stat per game with the league average (from this season&apos;s box
                 scores{sport === "NFL" ? "; catches and receiving yards are by position" : ""}). A generous defense <b>favors Yes</b>, a stingy one <b>favors No</b>; no

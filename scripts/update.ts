@@ -4,6 +4,7 @@ import { readFileSync } from "node:fs";
 import { loadSettingsCsv } from "../src/lib/props/csv";
 import { LiveStore } from "../src/lib/props/ingest/files";
 import { updateNba, updateNfl, updateNflSchedule } from "../src/lib/props/ingest/update";
+import { buildCalibration } from "../src/lib/props/calibration";
 
 const which = (process.argv[2] || "both").toLowerCase();
 const cfg = loadSettingsCsv(readFileSync("data/settings.csv", "utf8"));
@@ -21,6 +22,17 @@ async function main() {
   // This week's NFL games for Tonight's picks: refreshed on every run (the daily NBA run too).
   const sched = await updateNflSchedule(store).catch(() => false);
   console.log(`\n== NFL schedule: ${sched ? "saved" : "not available (kept the previous one)"}`);
+  // Real next-game hit rates for the picks page, rebuilt from the (now updated) logs. Never fails a run.
+  for (const sport of ["NBA", "NFL"] as const) {
+    try {
+      const rows = sport === "NBA" ? store.readNbaLogs() : store.readNflLogs();
+      const c = buildCalibration(sport, rows, cfg.ladders[sport]);
+      store.writeCalibration(c);
+      console.log(`== ${sport} real hit rates: ${c.lines} lines over ${c.days} game days`);
+    } catch (e) {
+      console.log(`== ${sport} real hit rates: not rebuilt (${(e as Error).message})`);
+    }
+  }
   // a partial run still saves what it got; the exit code just makes the problem visible in GitHub
   if (failed) process.exitCode = 1;
 }

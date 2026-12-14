@@ -1005,3 +1005,6 @@ th { font-weight: 600; font-size: 0.75rem; color: var(--muted); text-transform: 
 .mtag { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
 .mtag .side-badge { font-size: 0.7rem; padding: 1px 6px; }
 .mtag { border-radius: 12px; }
+/* Real next-game hit rate on each picks line */
+.opt .real { font-weight: 800; color: var(--text); }
+.opt.perfect .real { color: var(--amber); }

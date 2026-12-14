@@ -5,6 +5,7 @@ import { dirname, join } from "node:path";
 import { loadNbaLogs, loadNflLogs, toCsv } from "../csv";
 import { NBA_LOG_COLS, NFL_LOG_COLS, type NbaLogRow, type NflLogRow, type Sport } from "../schema";
 import type { NbaSchedule, Schedule } from "./schedule";
+import type { Calibration } from "../calibration";
 
 export const LIVE_DIR = "data/live";
 
@@ -16,6 +17,8 @@ export const FILES = {
   state: "state.json",
   nbaSchedule: "nba_schedule.json",   // today's NBA games (for Tonight's picks)
   nflSchedule: "nfl_schedule.json",   // this week's NFL games (for Tonight's picks)
+  calibrationNba: "calibration_nba.json", // real next-game hit rates of shown picks (rebuilt nightly)
+  calibrationNfl: "calibration_nfl.json",
 } as const;
 
 export const NFL_RAW_COLS = [...NFL_LOG_COLS, "espn_team_check"] as const;
@@ -69,4 +72,12 @@ export class LiveStore {
     try { return t ? (JSON.parse(t) as Schedule) : null; } catch { return null; }
   }
   writeNflSchedule(s: Schedule) { this.write(FILES.nflSchedule, JSON.stringify(s, null, 2) + "\n"); }
+
+  readCalibration(sport: Sport): Calibration | null {
+    const t = this.readText(sport === "NBA" ? FILES.calibrationNba : FILES.calibrationNfl);
+    try { return t ? (JSON.parse(t) as Calibration) : null; } catch { return null; }
+  }
+  writeCalibration(c: Calibration) {
+    this.write(c.sport === "NBA" ? FILES.calibrationNba : FILES.calibrationNfl, JSON.stringify(c, null, 2) + "\n");
+  }
 }
