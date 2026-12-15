@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-15",
   "week": 14,
-  "updatedUtc": "2026-12-14T02:27:24.312Z",
+  "updatedUtc": "2026-12-15T08:36:53.592Z",
   "games": [
     {
       "id": "401873109",
@@ -99,14 +99,14 @@
       "time": "2026-12-14T01:20Z",
       "away": "BUF",
       "home": "GB",
-      "status": "STATUS_IN_PROGRESS"
+      "status": "STATUS_FINAL"
     },
     {
       "id": "401873123",
       "time": "2026-12-15T01:15Z",
       "away": "PIT",
       "home": "JAX",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FINAL"
     }
   ]
 }

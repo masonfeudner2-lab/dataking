@@ -1,48 +1,20 @@
 {
-  "date": "2026-12-13",
-  "updatedUtc": "2026-12-14T02:27:21.235Z",
+  "date": "2026-12-15",
+  "updatedUtc": "2026-12-15T08:36:50.655Z",
   "games": [
     {
-      "id": "401910098",
-      "time": "2026-12-13T20:00Z",
-      "away": "BOS",
-      "home": "BKN",
-      "status": "STATUS_FINAL"
+      "id": "401910115",
+      "time": "2026-12-16T01:00Z",
+      "away": "SA",
+      "home": "CLE",
+      "status": "STATUS_SCHEDULED"
     },
     {
-      "id": "401910099",
-      "time": "2026-12-13T20:30Z",
-      "away": "TOR",
-      "home": "OKC",
-      "status": "STATUS_FINAL"
-    },
-    {
-      "id": "401910100",
-      "time": "2026-12-13T22:00Z",
-      "away": "DET",
-      "home": "IND",
-      "status": "STATUS_FINAL"
-    },
-    {
-      "id": "401910101",
-      "time": "2026-12-13T23:00Z",
-      "away": "HOU",
-      "home": "CHI",
-      "status": "STATUS_FINAL"
-    },
-    {
-      "id": "401910102",
-      "time": "2026-12-14T00:00Z",
-      "away": "LAC",
-      "home": "SA",
-      "status": "STATUS_IN_PROGRESS"
-    },
-    {
-      "id": "401910103",
-      "time": "2026-12-14T02:00Z",
-      "away": "NO",
-      "home": "SAC",
-      "status": "STATUS_IN_PROGRESS"
+      "id": "401910116",
+      "time": "2026-12-16T04:00Z",
+      "away": "DEN",
+      "home": "POR",
+      "status": "STATUS_SCHEDULED"
     }
   ]
 }
