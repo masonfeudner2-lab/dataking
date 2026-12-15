@@ -1,0 +1,179 @@
+import { join } from "node:path";
+import Link from "next/link";
+import { AutoForm } from "@/components/props/AutoForm";
+import { AddLegButton } from "@/components/props/ComboBits";
+import { SPORT_STATS, type StatCode } from "@/lib/props/config";
+import { computeDefense, matchupFor, vsLeagueText } from "@/lib/props/defense";
+import { buildHotList, compareHot, type HotEntry, type HotOption } from "@/lib/props/hot";
+import { LiveStore } from "@/lib/props/ingest/files";
+import type { Sport } from "@/lib/props/schema";
+import { loadProps } from "@/lib/props/server";
+import { gameDateEt, upcomingGames } from "@/lib/props/upcoming";
+import { playerHref, STAT_LABEL } from "@/lib/props/view";
+
+const SHOW = 50;
+const STAT_WORD: Record<string, string> = {
+  PTS: "points", REB: "rebounds", AST: "assists", "3PM": "threes",
+  PASS_YDS: "passing yds", PASS_TD: "passing TDs", REC: "catches", REC_YDS: "receiving yds", RUSH_YDS: "rushing yds",
+};
+const realOf = (o: HotOption) => o.real?.rate ?? -1;
+
+export default async function HotPage({ searchParams }: { searchParams: Promise<{ [k: string]: string | string[] | undefined }> }) {
+  const q = await searchParams;
+  const one = (k: string) => (Array.isArray(q[k]) ? q[k]![0] : q[k]) || "";
+  const { ds } = await loadProps();
+  const sport: Sport = one("sport") === "NFL" ? "NFL" : "NBA";
+  const logRows = sport === "NFL" ? ds.nfl.logRows : ds.nba.logRows;
+  const cal = new LiveStore(join(process.cwd(), "data", "live")).readCalibration(sport);
+  const { games, weekLabel } = upcomingGames(sport);
+
+  const side = one("side") === "Yes" || one("side") === "No" ? one("side") : "";
+  const stat = SPORT_STATS[sport].includes(one("stat") as StatCode) ? one("stat") : "";
+  const minReal = [0, 85, 90, 95].includes(Number(one("real"))) ? Number(one("real")) : 0;
+  const streak10 = one("streak") === "10";
+  const showAll = one("all") === "1";
+
+  const defense = computeDefense(sport, logRows);
+  let list: HotEntry[] = buildHotList(sport, logRows, ds.settings.ladders[sport], games, cal)
+    .filter((e) => (!side || e.side === side) && (!stat || e.stat === stat))
+    .map((e) => {
+      const options = e.options.filter((o) => (!minReal || realOf(o) * 100 >= minReal) && (!streak10 || o.streak >= 10));
+      const best = [...options].sort((a, b) => realOf(b) - realOf(a) || b.streak - a.streak)[0];
+      return { ...e, options, best };
+    })
+    .filter((e) => e.options.length);
+  list = list.sort(compareHot);
+  const shown = showAll ? list : list.slice(0, SHOW);
+  const qs = (extra: Record<string, string>) =>
+    "/props/hot?" + new URLSearchParams({ sport, ...(side ? { side } : {}), ...(stat ? { stat } : {}), ...(minReal ? { real: String(minReal) } : {}), ...(streak10 ? { streak: "10" } : {}), ...extra }).toString();
+
+  return (
+    <section className="block">
+      <div className="chips sport-switch" role="group" aria-label="Sport">
+        {(["NBA", "NFL"] as const).map((s) => (
+          <Link key={s} className="fchip" aria-current={s === sport ? "true" : undefined} href={`/props/hot?sport=${s}`}>{s}</Link>
+        ))}
+      </div>
+      <h2>Hot picks{weekLabel && <span className="muted"> · {weekLabel}</span>}</h2>
+      <p className="muted small">
+        Every qualifying line from {sport === "NFL" ? "this week's" : "tonight's"} {games.length} game{games.length === 1 ? "" : "s"}, best first: highest real
+        next-game rate, then the longest streak (10+ straight all count the same), then the line closest to what he averages. Tap <b>+</b> to add a line to your combo.
+      </p>
+
+      {!games.length ? (
+        <p className="muted">
+          {sport === "NFL" ? "This week's NFL schedule isn't loaded yet." : "Tonight's NBA schedule isn't loaded yet."} It arrives with the morning update.
+          Meanwhile, use <Link href={`/props/picks?sport=${sport}`}>Tonight&apos;s picks</Link> to look at any matchup.
+        </p>
+      ) : (
+        <>
+          <AutoForm className="filters">
+            <input type="hidden" name="sport" value={sport} />
+            <label>
+              Side
+              <select name="side" defaultValue={side}>
+                <option value="">Yes + No</option>
+                <option value="Yes">Yes (hits)</option>
+                <option value="No">No (misses)</option>
+              </select>
+            </label>
+            <label>
+              Stat
+              <select name="stat" defaultValue={stat}>
+                <option value="">All</option>
+                {SPORT_STATS[sport].map((s) => <option key={s} value={s}>{STAT_LABEL[s]}</option>)}
+              </select>
+            </label>
+            <label>
+              Real rate
+              <select name="real" defaultValue={String(minReal)}>
+                <option value="0">Any</option>
+                <option value="85">85%+</option>
+                <option value="90">90%+</option>
+                <option value="95">95%+</option>
+              </select>
+            </label>
+            <label>
+              Streak
+              <select name="streak" defaultValue={streak10 ? "10" : ""}>
+                <option value="">Any</option>
+                <option value="10">10+ straight</option>
+              </select>
+            </label>
+            <noscript><button className="btn" type="submit">Show</button></noscript>
+          </AutoForm>
+
+          <p className="small muted">
+            {list.length} picks{list.length > shown.length && `, showing the best ${shown.length}`}.
+          </p>
+          <ul className="hotlist">
+            {shown.map((e) => {
+              const m = matchupFor(defense, e.opponent, e.stat, e.side, e.position);
+              const after = gameDateEt(e.game.time);
+              return (
+                <li key={e.key} className="hot">
+                  <div className="pick-head">
+                    <span className={`side-badge ${e.side === "Yes" ? "yes" : "no"}`}>{e.side}</span>
+                    <Link className="pname" href={playerHref(sport, e.playerId, { stat: e.stat, line: e.best.line })}>{e.player}</Link>
+                    <span className="muted small">
+                      {e.team}{e.position ? ` ${e.position}` : ""} vs {e.opponent} · {STAT_WORD[e.stat]} · avg {e.avg}
+                      {e.game.time ? ` · ${fmtTip(e.game.time, sport === "NFL")}` : ""}
+                    </span>
+                  </div>
+                  <div className="opts">
+                    {e.options.map((o) => {
+                      const perfect = o.l10[0] === o.l10[1] && o.season[0] === o.season[1];
+                      return (
+                        <div key={o.line} className={`opt-wrap ${o === e.best ? "best" : ""}`}>
+                          <Link
+                            href={playerHref(sport, e.playerId, { stat: e.stat, line: o.line })}
+                            className={`opt ${perfect ? "perfect" : ""}`}
+                            title={
+                              `${e.side === "Yes" ? "Hit" : "Missed"} ${o.l10[0]} of last ${o.l10[1]}, ${o.season[0]} of ${o.season[1]} this season.` +
+                              (o.real ? ` Lines like this (${o.real.group}) came through ${Math.round(o.real.rate * 100)}% of the time in their next game (${o.real.n} lines).` : "")
+                            }
+                          >
+                            <b>{o.line}+</b>
+                            {o.real ? <span className="real">≈{Math.round(o.real.rate * 100)}%</span> : <span>{o.l10[0]}/{o.l10[1]}</span>}
+                            <small>
+                              {o.streak >= 3 ? <span className={o.streak >= 10 ? "streak-hot" : ""}>{o.streak} straight · </span> : null}
+                              {o.l10[0]}/{o.l10[1]}
+                            </small>
+                          </Link>
+                          <AddLegButton
+                            leg={{ sport, playerId: e.playerId, player: e.player, team: e.team, opponent: e.opponent, stat: e.stat, side: e.side, line: o.line, real: o.real?.rate ?? null, after }}
+                          />
+                        </div>
+                      );
+                    })}
+                  </div>
+                  {m && (
+                    <p className="mtag">
+                      vs {m.opponent} · {m.text} ({vsLeagueText(m.stat.vsLeague)})
+                      {m.tone !== "neutral" && <span className={`side-badge ${(m.stat.vsLeague > 0) ? "yes" : "no"}`}>favors {m.stat.vsLeague > 0 ? "Yes" : "No"}</span>}
+                    </p>
+                  )}
+                </li>
+              );
+            })}
+            {!list.length && <li className="muted pad">No lines match these filters.</li>}
+          </ul>
+          {list.length > shown.length && (
+            <p><Link className="btn ghost" href={qs({ all: "1" })}>Show all {list.length}</Link></p>
+          )}
+          <p className="muted small">
+            ≈% = real next-game rate for lines with the same record this season. Streaks count games in a row this line came through.
+            Matchups are shown for information and don&apos;t change the order.
+          </p>
+        </>
+      )}
+    </section>
+  );
+}
+
+function fmtTip(iso: string, withDay = false) {
+  const d = new Date(iso);
+  return Number.isNaN(d.getTime())
+    ? ""
+    : new Intl.DateTimeFormat("en-US", { timeZone: "America/Los_Angeles", ...(withDay ? { weekday: "short" as const } : {}), hour: "numeric", minute: "2-digit" }).format(d) + " PT";
+}

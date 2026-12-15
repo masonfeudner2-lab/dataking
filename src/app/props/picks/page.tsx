@@ -3,7 +3,9 @@ import Link from "next/link";
 import { AutoForm } from "@/components/props/AutoForm";
 import { SPORT_STATS, type StatCode } from "@/lib/props/config";
 import { LiveStore } from "@/lib/props/ingest/files";
+import { AddLegButton } from "@/components/props/ComboBits";
 import { MIN_SAMPLE, realRate } from "@/lib/props/calibration";
+import { gameDateEt } from "@/lib/props/upcoming";
 import { computeDefense, MATCHUP_THRESHOLD, matchupFor, vsLeagueText, type Matchup } from "@/lib/props/defense";
 import { findPicks, groupByPlayer, PICK_RULES, ROLE_RULES, type Frac, type PickRow } from "@/lib/props/picks";
 import type { Sport } from "@/lib/props/schema";
@@ -71,6 +73,8 @@ export default async function PicksPage({ searchParams }: { searchParams: Promis
     if (mfilter) rows = rows.filter((r) => (mfilter === "good" ? matchups.get(r.key)?.tone === "good" : matchups.get(r.key)?.tone !== "bad"));
   }
   const players = groupByPlayer(rows);
+  // Combo legs count from this game's date (the scheduled game, else today).
+  const legAfter = gameDateEt(tonight.find((g) => g.away === away && g.home === home)?.time ?? "");
   const shown = showAll ? players : players.slice(0, SHOW);
   const base = { sport, away, home, ...(before ? { before } : {}) };
   const gameHref = (a: string, h: string) => "/props/picks?" + new URLSearchParams({ sport, away: a, home: h }).toString();
@@ -210,8 +214,8 @@ export default async function PicksPage({ searchParams }: { searchParams: Promis
                         const perfect = o.l10[0] === o.l10[1] && o.season[0] === o.season[1];
                         const real = realRate(cal, r.side, o);
                         return (
+                          <div key={o.line} className="opt-wrap">
                           <Link
-                            key={o.line}
                             href={playerHref(sport, r.playerId, { stat: r.stat, line: o.line })}
                             className={`opt ${perfect ? "perfect" : ""}`}
                             title={
@@ -225,6 +229,10 @@ export default async function PicksPage({ searchParams }: { searchParams: Promis
                               {real ? `${o.l10[0]}/${o.l10[1]} · ` : ""}szn {pct(o.season)}%{o.streak >= 5 ? ` · ${o.streak} straight` : ""}
                             </small>
                           </Link>
+                          <AddLegButton
+                            leg={{ sport, playerId: r.playerId, player: r.player, team: r.team, opponent: r.team === away ? home : away, stat: r.stat, side: r.side, line: o.line, real: real?.rate ?? null, after: legAfter }}
+                          />
+                          </div>
                         );
                       })}
                     </div>

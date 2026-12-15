@@ -74,3 +74,20 @@ export async function loadSynced(store: Store, code: string): Promise<SyncedList
 export async function saveSynced(store: Store, code: string, list: WatchInput[], onlyIfNew = false): Promise<boolean> {
   return store.set(keyFor(code), JSON.stringify({ list, updatedAt: new Date().toISOString() } satisfies SyncedList), onlyIfNew);
 }
+
+// ---------- Other synced documents under the same private code (e.g. the combo builder) ----------
+const docKey = (ns: string, code: string) => `${ns}:v1:` + createHash("sha256").update(code).digest("hex");
+
+export async function loadDoc<T>(store: Store, ns: string, code: string): Promise<T | null> {
+  const raw = await store.get(docKey(ns, code));
+  if (!raw) return null;
+  try {
+    return JSON.parse(raw) as T;
+  } catch {
+    return null;
+  }
+}
+
+export async function saveDoc(store: Store, ns: string, code: string, value: unknown): Promise<void> {
+  await store.set(docKey(ns, code), JSON.stringify(value));
+}

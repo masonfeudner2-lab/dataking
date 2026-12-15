@@ -1008,3 +1008,33 @@ th { font-weight: 600; font-size: 0.75rem; color: var(--muted); text-transform: 
 /* Real next-game hit rate on each picks line */
 .opt .real { font-weight: 800; color: var(--text); }
 .opt.perfect .real { color: var(--amber); }
+
+/* Combo builder: "+" on lines, bottom bar, My combos */
+main.props { padding-bottom: 96px; }
+.opt-wrap { display: inline-flex; align-items: stretch; gap: 0; }
+.opt-wrap .opt { border-top-right-radius: 0; border-bottom-right-radius: 0; }
+.opt-wrap.best .opt { border-color: var(--amber); }
+.addleg { border: 1px solid var(--line); border-left: 0; border-radius: 0 10px 10px 0; background: var(--panel); color: var(--text); font-weight: 800; font-size: 1.1rem; width: 40px; min-height: 40px; cursor: pointer; }
+.addleg.on { background: var(--amber); color: var(--on-amber); border-color: var(--amber); }
+.streak-hot { color: var(--amber); font-weight: 700; }
+.hotlist { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 8px; }
+.hot { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 8px 10px; display: grid; gap: 6px; }
+.combobar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 45; background: color-mix(in srgb, var(--bg) 94%, var(--amber)); border-top: 2px solid var(--amber); padding: 8px 16px calc(8px + env(safe-area-inset-bottom, 0px)); }
+.combobar .combo-summary, .combobar .combo-panel { max-width: 960px; margin: 0 auto; }
+.combo-toggle { all: unset; cursor: pointer; display: flex; align-items: baseline; gap: 12px; width: 100%; flex-wrap: wrap; min-height: 40px; }
+.combo-odds { font-family: var(--font-display); font-size: 1.5rem; color: var(--amber); }
+.combo-panel { max-height: 55vh; overflow-y: auto; padding-bottom: 8px; border-bottom: 1px solid var(--line); margin-bottom: 8px; }
+.combo-panel ul, .combos, .combo-card ul { list-style: none; margin: 0; padding: 0; }
+.combo-panel li, .combo-leg-row { display: flex; align-items: center; gap: 8px; padding: 6px 0; border-bottom: 1px solid var(--line); }
+.combo-leg { flex: 1; min-width: 0; }
+.combo-rate { font-weight: 700; }
+.combo-actions { display: flex; gap: 8px; justify-content: flex-end; margin-top: 8px; }
+.combo-done { display: flex; align-items: center; gap: 10px; margin: 0; }
+.combo-card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 10px 12px; margin-top: 10px; }
+.combo-card.won { box-shadow: inset 0 3px 0 var(--won); }
+.combo-card.lost { box-shadow: inset 0 3px 0 var(--lost); }
+.combo-card-head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 4px; }
+.combo-card-head .x { margin-left: auto; }
+.grade-icon { width: 1.4em; text-align: center; font-weight: 800; }
+.combo-leg-row.hit .grade-icon { color: var(--won); }
+.combo-leg-row.miss .grade-icon { color: var(--lost); }

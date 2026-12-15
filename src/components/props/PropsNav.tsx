@@ -5,9 +5,11 @@ import { usePathname } from "next/navigation";
 
 const TABS = [
   { href: "/props", label: "Players" },
+  { href: "/props/hot", label: "Hot picks" },
   { href: "/props/picks", label: "Tonight's picks" },
   { href: "/props/browse", label: "Browse" },
   { href: "/props/defense", label: "Defense" },
+  { href: "/props/combos", label: "My combos" },
   { href: "/props/summary", label: "Daily summary" },
 ];
 

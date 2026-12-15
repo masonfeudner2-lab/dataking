@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { ComboBar } from "@/components/props/ComboBits";
+import { ComboProvider } from "@/components/props/ComboProvider";
 import { PropsNav } from "@/components/props/PropsNav";
 import { loadProps } from "@/lib/props/server";
 import { fmtDay, fmtPt } from "@/lib/props/view";
@@ -9,6 +11,7 @@ export const metadata: Metadata = { title: "Hit rates · Dataking", description:
 export default async function PropsLayout({ children }: { children: React.ReactNode }) {
   const { ds } = await loadProps();
   return (
+    <ComboProvider>
     <main className="props">
       <header className="top">
         <h1>Hit rates</h1>
@@ -28,6 +31,8 @@ export default async function PropsLayout({ children }: { children: React.ReactN
         {ds.isSnapshot && <span className="fresh-item snap">Preview data: your Sheet’s Nov 18 snapshot. Not updating yet.</span>}
       </div>
       {children}
+      <ComboBar />
     </main>
+    </ComboProvider>
   );
 }
