@@ -1,4 +1,18 @@
 run_time_pt,sport,section,item,detail
+2026-12-16 12:16,NBA,RUN,NBA update,"61 games checked, 1 new or changed (26 player rows), 3s"
+2026-12-16 12:16,NBA,LEAGUE TREND,Daniss Jenkins (DET) PTS 20+,▲ L5 5/5 – 100% vs season 9/25 – 36%
+2026-12-16 12:16,NBA,LEAGUE TREND,Bones Hyland (MIN) PTS 20+,▲ L5 4/5 – 80% vs season 5/27 – 19%
+2026-12-16 12:16,NBA,LEAGUE TREND,Tyrese Maxey (PHI) 3PM 2+,▼ L5 0/5 – 0% vs season 16/26 – 62%
+2026-12-16 12:16,NBA,LEAGUE TREND,Will Riley (WSH) 3PM 1+,▲ L5 5/5 – 100% vs season 9/23 – 39%
+2026-12-16 12:16,NBA,LEAGUE TREND,Daniss Jenkins (DET) 3PM 4+,▲ L5 4/5 – 80% vs season 5/25 – 20%
+2026-12-16 12:16,NBA,LEAGUE TREND,Sion James (CHA) AST 2+,▼ L5 0/5 – 0% vs season 14/24 – 58%
+2026-12-16 12:16,NBA,LEAGUE TREND,Scottie Barnes (TOR) AST 6+,▲ L5 5/5 – 100% vs season 8/19 – 42%
+2026-12-16 12:16,NBA,LEAGUE TREND,Miles McBride (NY) REB 2+,▲ L5 5/5 – 100% vs season 9/21 – 43%
+2026-12-16 12:16,NBA,LEAGUE TREND,Zach Collins (CHI) PTS 5+,▲ L5 5/5 – 100% vs season 6/14 – 43%
+2026-12-16 12:16,NBA,LEAGUE TREND,Will Riley (WSH) PTS 5+,▲ L5 5/5 – 100% vs season 10/23 – 43%
+2026-12-16 12:16,NBA,DNP / INACTIVE,2 newly out,"Alpha Diallo (DEN), Tyus Jones (DEN) — not counted in hit rates"
+2026-12-16 12:16,NBA,LIMITED MINUTES,2 tracked players,"Chris Youngblood 1 min, Micah Potter 1 min — counted, but flagged"
+2026-12-16 12:16,NBA,VERIFY,401910116 2026-12-15 https://www.basketball-reference.com/boxscores/202612150POR.html,MIN/PTS/REB/AST/3PM — Aaron Gordon 27/8/8/2/0; Cameron Johnson 26/9/3/2/1; Christian Braun 32/9/7/1/1; DeMar DeRozan 22/17/4/1/1; Jamal Murray 33/20/2/2/2; Julian Strawther 16/10/1/4/0; Marvin Bagley III 14/10/1/2/2; Nikola Jokic 34/30/5/6/1; Ryan Nembhard 15/5/2/3/1; Trevon Brazile 21/2/5/0/0; Deni Avdija 37/25/3/6/1; Donovan Clingan 27/13/8/3/0; Ja Morant 34/21/7/4/1; Jayson Kent 26/10/5/1/2; Robert Williams III 15/0/7/0/0; Scoot Henderson 29/11/4/2/2; Sidy Cissoko 24/9/5/0/1; Toumani Camara 35/13/4/2/3
 2026-12-16 00:29,NFL,RUN,NFL update,"208 games checked, 15 new or changed; nflverse stats loaded, snaps loaded; 13s"
 2026-12-16 00:29,NFL,LEAGUE TREND,Cam Ward (TEN) PASS_YDS 225+,▲ L5 5/5 – 100% vs season 6/13 – 46%
 2026-12-16 00:29,NFL,LEAGUE TREND,Konata Mumpfield (LAR) REC_YDS 20+,▲ L5 5/5 – 100% vs season 6/13 – 46%
