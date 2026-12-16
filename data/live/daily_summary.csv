@@ -1,4 +1,18 @@
 run_time_pt,sport,section,item,detail
+2026-12-16 00:29,NFL,RUN,NFL update,"208 games checked, 15 new or changed; nflverse stats loaded, snaps loaded; 13s"
+2026-12-16 00:29,NFL,LEAGUE TREND,Cam Ward (TEN) PASS_YDS 225+,▲ L5 5/5 – 100% vs season 6/13 – 46%
+2026-12-16 00:29,NFL,LEAGUE TREND,Konata Mumpfield (LAR) REC_YDS 20+,▲ L5 5/5 – 100% vs season 6/13 – 46%
+2026-12-16 00:29,NFL,LEAGUE TREND,Alvin Kamara (NO) RUSH_YDS 10+,▼ L5 0/5 – 0% vs season 6/12 – 50%
+2026-12-16 00:29,NFL,LEAGUE TREND,Justin Jefferson (MIN) REC 7+,▲ L5 5/5 – 100% vs season 6/12 – 50%
+2026-12-16 00:29,NFL,LEAGUE TREND,Konata Mumpfield (LAR) REC 2+,▲ L5 5/5 – 100% vs season 7/13 – 54%
+2026-12-16 00:29,NFL,LEAGUE TREND,Kyren Williams (LAR) RUSH_YDS 50+,▼ L5 0/5 – 0% vs season 6/13 – 46%
+2026-12-16 00:29,NFL,LEAGUE TREND,Charlie Kolar (LAC) REC_YDS 20+,▼ L5 0/5 – 0% vs season 5/11 – 45%
+2026-12-16 00:29,NFL,LEAGUE TREND,J.K. Dobbins (JAX) RUSH_YDS 30+,▼ L5 1/5 – 20% vs season 7/11 – 64%
+2026-12-16 00:29,NFL,LEAGUE TREND,Justin Jefferson (MIN) REC_YDS 60+,▲ L5 5/5 – 100% vs season 7/12 – 58%
+2026-12-16 00:29,NFL,LEAGUE TREND,Rachaad White (WSH) REC 2+,▼ L5 0/5 – 0% vs season 5/12 – 42%
+2026-12-16 00:29,NFL,DNP / INACTIVE,33 newly out,"Chris Rodriguez Jr. (JAX), Lew Nichols (PIT), Beaux Collins (ATL), Jam Miller (ATL), Michael Penix Jr. (ATL), Quinshon Judkins (CLE), D'Andre Swift (CHI), Ollie Gordon II (MIA), Jarrett Stidham (DEN), Isaiah Davis (NYJ), Tim Patrick (NYJ), David Montgomery (HOU), Emari Demercado (HOU), Josh Kelly (HOU), Marcus Mariota (WSH), Davon Booth (IND), AJ Dillon (PHI), Darren Waller (CAR), Bryce Lance (NO), CJ Donaldson (NO), Rashod Bateman (BAL), Chris Godwin Jr. (TB), Jahmyr Gibbs (DET), Theo Wease Jr. (LAC), Tre' Harris (LAC), Malik Benson (LV), Mitchell Tinsley (CIN), Tahj Brooks (CIN), Greg Desrosiers Jr. (NYG), Phil Mafah (NYG), Skyler Bell (BUF), Skyy Moore (GB), Kyle Williams (NE) — not counted in hit rates"
+2026-12-16 00:29,NFL,LIMITED SNAPS,32 tracked players,"Ameer Abdullah 2% snaps, J.K. Dobbins 20% snaps, Roman Wilson 4% snaps, Olamide Zaccheaus 15% snaps, Denzel Boston 23% snaps, Roschon Johnson 3% snaps, Stephen Carlson 7% snaps, Marvin Mims Jr. 11% snaps, Troy Franklin 19% snaps, Tyler Badie 10% snaps, Isaiah Williams 4% snaps, Dyami Brown 2% snaps, Rachaad White 21% snaps, Tanner McKee 24% snaps, Will Shipley 22% snaps, John Metchie III 16% snaps, Alvin Kamara 5% snaps, Rasheen Ali 2% snaps, Calvin Ridley 21% snaps, Keaton Mitchell 5% snaps, Jack Bech 27% snaps, Andrei Iosivas 21% snaps, Emmett Johnson 19% snaps, Jordan Watkins 21% snaps, Devin Singletary 6% snaps, Jameis Winston 3% snaps, Kaleb Johnson 3% snaps, Tucker Kraft 24% snaps, Gavin Bartholomew 16% snaps, Tai Felton 19% snaps, Corey Kiner 10% snaps, Efton Chism III 29% snaps — counted, but flagged"
+2026-12-16 00:29,NFL,UNVERIFIED,PENDING – single source (player not matched in nflverse) — 1 rows,Chris Manhertz 2026-11-08
 2026-12-15 21:00,NBA,RUN,NBA update,"71 games checked, 2 new or changed (49 player rows), 3s"
 2026-12-15 21:00,NBA,LEAGUE TREND,Daniss Jenkins (DET) PTS 20+,▲ L5 5/5 – 100% vs season 9/25 – 36%
 2026-12-15 21:00,NBA,LEAGUE TREND,Bones Hyland (MIN) PTS 20+,▲ L5 4/5 – 80% vs season 5/27 – 19%
