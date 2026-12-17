@@ -8,6 +8,7 @@ import { buildHotList, compareHot, type HotEntry, type HotOption } from "@/lib/p
 import { LiveStore } from "@/lib/props/ingest/files";
 import type { Sport } from "@/lib/props/schema";
 import { loadProps } from "@/lib/props/server";
+import { teamFullName } from "@/lib/props/teams";
 import { gameDateEt, upcomingGames } from "@/lib/props/upcoming";
 import { playerHref, STAT_LABEL } from "@/lib/props/view";
 
@@ -32,10 +33,14 @@ export default async function HotPage({ searchParams }: { searchParams: Promise<
   const minReal = [0, 85, 90, 95].includes(Number(one("real"))) ? Number(one("real")) : 0;
   const streak10 = one("streak") === "10";
   const showAll = one("all") === "1";
+  const wide = one("range") === "all";
+  // Team filter: only teams playing in the games shown.
+  const teamCodes = [...new Set(games.flatMap((g) => [g.away, g.home]))].sort((a, b) => teamFullName(sport, a).localeCompare(teamFullName(sport, b)));
+  const team = teamCodes.includes(one("team")) ? one("team") : "";
 
   const defense = computeDefense(sport, logRows);
-  let list: HotEntry[] = buildHotList(sport, logRows, ds.settings.ladders[sport], games, cal)
-    .filter((e) => (!side || e.side === side) && (!stat || e.stat === stat))
+  let list: HotEntry[] = buildHotList(sport, logRows, ds.settings.ladders[sport], games, cal, undefined, { wide })
+    .filter((e) => (!side || e.side === side) && (!stat || e.stat === stat) && (!team || e.team === team))
     .map((e) => {
       const options = e.options.filter((o) => (!minReal || realOf(o) * 100 >= minReal) && (!streak10 || o.streak >= 10));
       const best = [...options].sort((a, b) => realOf(b) - realOf(a) || b.streak - a.streak)[0];
@@ -45,7 +50,7 @@ export default async function HotPage({ searchParams }: { searchParams: Promise<
   list = list.sort(compareHot);
   const shown = showAll ? list : list.slice(0, SHOW);
   const qs = (extra: Record<string, string>) =>
-    "/props/hot?" + new URLSearchParams({ sport, ...(side ? { side } : {}), ...(stat ? { stat } : {}), ...(minReal ? { real: String(minReal) } : {}), ...(streak10 ? { streak: "10" } : {}), ...extra }).toString();
+    "/props/hot?" + new URLSearchParams({ sport, ...(side ? { side } : {}), ...(stat ? { stat } : {}), ...(minReal ? { real: String(minReal) } : {}), ...(streak10 ? { streak: "10" } : {}), ...(team ? { team } : {}), ...(wide ? { range: "all" } : {}), ...extra }).toString();
 
   return (
     <section className="block">
@@ -69,6 +74,13 @@ export default async function HotPage({ searchParams }: { searchParams: Promise<
         <>
           <AutoForm className="filters">
             <input type="hidden" name="sport" value={sport} />
+            <label className="wide">
+              Team
+              <select name="team" defaultValue={team}>
+                <option value="">All teams tonight</option>
+                {teamCodes.map((c) => <option key={c} value={c}>{teamFullName(sport, c)}</option>)}
+              </select>
+            </label>
             <label>
               Side
               <select name="side" defaultValue={side}>
@@ -98,6 +110,13 @@ export default async function HotPage({ searchParams }: { searchParams: Promise<
               <select name="streak" defaultValue={streak10 ? "10" : ""}>
                 <option value="">Any</option>
                 <option value="10">10+ straight</option>
+              </select>
+            </label>
+            <label>
+              Lines
+              <select name="range" defaultValue={wide ? "all" : ""}>
+                <option value="">Kalshi range</option>
+                <option value="all">All lines</option>
               </select>
             </label>
             <noscript><button className="btn" type="submit">Show</button></noscript>
@@ -162,7 +181,8 @@ export default async function HotPage({ searchParams }: { searchParams: Promise<
             <p><Link className="btn ghost" href={qs({ all: "1" })}>Show all {list.length}</Link></p>
           )}
           <p className="muted small">
-            ≈% = real next-game rate for lines with the same record this season. Streaks count games in a row this line came through.
+            Lines are kept to the usual range around each player&apos;s average (like Kalshi&apos;s ladders, e.g. 15+ to 30+ points for a 22-point scorer);
+            choose <b>All lines</b> to see far-off ones too. ≈% = real next-game rate for lines with the same record this season. Streaks count games in a row this line came through.
             Matchups are shown for information and don&apos;t change the order.
           </p>
         </>

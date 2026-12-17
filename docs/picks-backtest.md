@@ -47,3 +47,28 @@ no better than 9-of-10 ones: fewer games, so a perfect run is easier to get by l
 
 Every leg has to hit, so per-leg rates multiply. 17 legs at 94% each all hit about 35% of the time;
 at 90%, 17%; at 87%, 9%.
+
+---
+
+# Update 2026-12-17: lines kept to a Kalshi-style range
+
+Picks now only show lines in the usual range around a player's season average, like Kalshi's
+ladders (points within 10, rebounds 3.5 below / 4 above, assists within 4, threes 2.5 below / 3.2
+above; NFL: 60 passing yds, 1.6 passing TDs, 3 catches, 35 receiving or rushing yds). E.g. a 22-point
+scorer gets 15+ to 30+, not "Yes 10+" or "No 40+". Every leg of the real Dec 6 combo is inside it.
+
+Season replay with the range (34 NBA / 35 NFL game days):
+
+| | NBA | NFL |
+|---|---|---|
+| Lines shown | 21,831 (was 33,013) | 5,882 (was 8,501) |
+| All lines hit | 84.9% (was 89.0%) | 77.3% (was 81.9%) |
+| 8 of 10 → next game | 80.1% | 75.3% |
+| 9 of 10 → next game | 85.4% | 82.7% |
+| 10 of 10 → next game | 89.5% | 79.6% |
+| Yes / No | 84.2% / 85.3% | 73.5% / 79.9% |
+| Matchup helps / neutral / works against | 86.4% / 85.0% / 82.8% | 79.8% / 76.6% / 75.1% |
+
+The lower averages are the point: the removed lines were near-certain and practically unbettable,
+and they inflated the numbers (and most of No's edge over Yes). Matchups now separate a little more
+(~3.5 points NBA, ~5 NFL); worth re-testing as a ranking tie-breaker later.

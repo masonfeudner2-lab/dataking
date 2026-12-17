@@ -2,7 +2,7 @@
 // ranked by the real next-game hit rate, ties broken by streak. Not matchup-based; matchups are shown only.
 import { realRate, type Calibration, type RealRate } from "./calibration";
 import type { Ladder } from "./config";
-import { findPicks, type LineOption, type PickRow } from "./picks";
+import { findPicks, type LineOption, type PickOptions, type PickRow } from "./picks";
 import type { NbaLogRow, NflLogRow, Sport } from "./schema";
 
 export interface HotGame {
@@ -28,10 +28,18 @@ type Row = NbaLogRow | NflLogRow;
 
 const realOf = (o: HotOption) => o.real?.rate ?? -1;
 
-export function buildHotList(sport: Sport, rows: Row[], ladders: Ladder[], games: HotGame[], cal: Calibration | null, before?: string): HotEntry[] {
+export function buildHotList(
+  sport: Sport,
+  rows: Row[],
+  ladders: Ladder[],
+  games: HotGame[],
+  cal: Calibration | null,
+  before?: string,
+  opts: PickOptions = {},
+): HotEntry[] {
   const out: HotEntry[] = [];
   for (const game of games) {
-    for (const r of findPicks(sport, rows, ladders, [game.away, game.home], before)) {
+    for (const r of findPicks(sport, rows, ladders, [game.away, game.home], before, opts)) {
       const options: HotOption[] = r.options.map((o) => ({ ...o, real: realRate(cal, r.side, o) }));
       const bold = (a: HotOption, b: HotOption) => (r.side === "Yes" ? b.line - a.line : a.line - b.line);
       const best = [...options].sort((a, b) => realOf(b) - realOf(a) || b.streak - a.streak || bold(a, b))[0];

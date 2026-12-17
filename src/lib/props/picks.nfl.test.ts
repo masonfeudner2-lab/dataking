@@ -16,7 +16,8 @@ describe("NFL picks", () => {
     expect(picks.length).toBeGreaterThan(40);
     const has = (side: string, player: string, stat: string) => picks.some((p) => p.side === side && p.player === player && p.stat === stat);
     expect(has("Yes", "James Cook III", "RUSH_YDS")).toBe(true);
-    expect(has("Yes", "Patrick Mahomes", "PASS_YDS")).toBe(true);
+    // Mahomes averages ~262 passing yds: his only steady Yes lines (125–175+) are far below anything offered, so none show.
+    expect(has("Yes", "Patrick Mahomes", "PASS_YDS")).toBe(false);
     expect(has("Yes", "Amon-Ra St. Brown", "REC")).toBe(true);
   });
 
@@ -47,5 +48,12 @@ describe("NFL picks", () => {
     const blanked = rows.map((r) => (r.player_id === qb.playerId && r.game_date === games(qb.playerId)[0].game_date ? { ...r, pass_yds: null } : r));
     const again = findPicks("NFL", blanked, ladders, [qb.team]).find((p) => p.key === qb.key)!;
     expect(again.headline.season[1]).toBe(qb.headline.season[1] - 1);
+  });
+
+  it("only lines in the usual range around the player's average (unless 'all lines')", async () => {
+    const { inRange } = await import("./picks");
+    for (const p of picks) for (const o of p.options) expect(inRange(p.stat, o.line, p.avg), `${p.player} ${p.stat} ${o.line}`).toBe(true);
+    const wide = [...findPicks("NFL", rows, ladders, ["KC", "BUF"], undefined, { wide: true })];
+    expect(wide.some((p) => p.player === "Patrick Mahomes" && p.side === "Yes" && p.stat === "PASS_YDS")).toBe(true);
   });
 });

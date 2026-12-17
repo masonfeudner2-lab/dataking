@@ -59,13 +59,14 @@ export default async function PicksPage({ searchParams }: { searchParams: Promis
   const min = [80, 90, 100].includes(Number(one("min"))) ? Number(one("min")) : 80;
   const showAll = one("all") === "1";
   const mfilter = one("matchup") === "good" || one("matchup") === "notbad" ? one("matchup") : "";
+  const wide = one("range") === "all";
 
   // Each line's matchup: what tonight's opponent gives up in that stat (same "before" date as the picks).
   const defense = computeDefense(sport, logRows, before);
   const matchups = new Map<string, Matchup | null>();
   let rows: PickRow[] = [];
   if (away && home && away !== home) {
-    rows = findPicks(sport, logRows, ds.settings.ladders[sport], [away, home], before)
+    rows = findPicks(sport, logRows, ds.settings.ladders[sport], [away, home], before, { wide })
       .filter((r) => (!side || r.side === side) && (!stat || r.stat === stat))
       .map((r) => ({ ...r, options: r.options.filter((o) => pct(o.l10) >= min) }))
       .filter((r) => r.options.length);
@@ -185,6 +186,13 @@ export default async function PicksPage({ searchParams }: { searchParams: Promis
                 <option value="good">Helps only</option>
               </select>
             </label>
+            <label>
+              Lines
+              <select name="range" defaultValue={wide ? "all" : ""}>
+                <option value="">Kalshi range</option>
+                <option value="all">All lines</option>
+              </select>
+            </label>
             <noscript><button className="btn" type="submit">Show</button></noscript>
           </AutoForm>
 
@@ -247,7 +255,7 @@ export default async function PicksPage({ searchParams }: { searchParams: Promis
             )}
           </ul>
           {players.length > shown.length && (
-            <p><Link className="btn ghost" href={href({ ...(side ? { side } : {}), ...(stat ? { stat } : {}), ...(mfilter ? { matchup: mfilter } : {}), min: String(min), all: "1" })}>Show all {players.length} players</Link></p>
+            <p><Link className="btn ghost" href={href({ ...(side ? { side } : {}), ...(stat ? { stat } : {}), ...(mfilter ? { matchup: mfilter } : {}), ...(wide ? { range: "all" } : {}), min: String(min), all: "1" })}>Show all {players.length} players</Link></p>
           )}
 
           <details className="rules small muted">
@@ -266,6 +274,10 @@ export default async function PicksPage({ searchParams }: { searchParams: Promis
               <li>Yes lines skip anything trivially low (under {PICK_RULES.yesMinShareOfAvg * 100}% of his average).</li>
               <li>No lines only on stats he actually does (e.g. 2+ three-point attempts a game), and only up to the first line he hasn&apos;t reached this season.</li>
               <li>Each row shows up to {PICK_RULES.maxOptions} lines: the boldest ones that qualify.</li>
+              <li>
+                Lines stay in the usual range around his average, like Kalshi&apos;s ladders (points within {PICK_RULES.lineRange.PTS[0]}, rebounds and assists
+                within about {PICK_RULES.lineRange.AST[0]}, e.g. 15+ to 30+ for a 22-point scorer). Choose <b>All lines</b> to include far-off, near-certain ones.
+              </li>
               <li>
                 <b>≈%</b> is the real next-game rate: how often lines with the same side and record (last 10 and season) actually came through in their
                 next game this season, from replaying every game day with only that morning&apos;s stats

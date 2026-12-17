@@ -24,7 +24,27 @@ export const PICK_RULES = {
   yesMinShareOfAvg: 0.35,
   /** Rungs shown per row: the boldest few (highest Yes / lowest No), so 10-yard NFL ladders stay readable. */
   maxOptions: 3,
+  /**
+   * Kalshi-style range: only lines within this distance of the player's season average (below, above).
+   * E.g. Siakam averaging 22.4 gets 15+ … 30+, the same range Kalshi offers him; "Yes 10+" or "No 40+"
+   * would be near-certain and pay almost nothing. Covers every leg of the real Dec 6 combo.
+   */
+  lineRange: {
+    PTS: [10, 10], REB: [3.5, 4], AST: [4, 4], "3PM": [2.5, 3.2],
+    PASS_YDS: [60, 60], PASS_TD: [1.6, 1.6], REC: [3, 3], REC_YDS: [35, 35], RUSH_YDS: [35, 35],
+  } as Record<string, [below: number, above: number]>,
 } as const;
+
+export interface PickOptions {
+  /** Show every qualifying line, ignoring the Kalshi-style range around the player's average. */
+  wide?: boolean;
+}
+
+/** Is this line within the usual range around his average? */
+export function inRange(stat: StatCode, line: number, avg: number): boolean {
+  const r = PICK_RULES.lineRange[stat];
+  return !r || (line >= avg - r[0] && line <= avg + r[1]);
+}
 
 /** Who counts as playing a real role, per sport. */
 export const ROLE_RULES = {
@@ -143,7 +163,7 @@ const NFL_LOGIC: SportLogic = {
  * Picks for the given teams (e.g. both sides of tonight's game).
  * `before`: only use games before this date (YYYY-MM-DD), to check a past matchup the way it looked that day.
  */
-export function findPicks(sport: Sport, rows: Row[], ladders: Ladder[], teams: string[], before?: string): PickRow[] {
+export function findPicks(sport: Sport, rows: Row[], ladders: Ladder[], teams: string[], before?: string, opts: PickOptions = {}): PickRow[] {
   const R = PICK_RULES;
   const logic = sport === "NFL" ? NFL_LOGIC : NBA_LOGIC;
   const played = rows.filter((r) => r.status === "PLAYED" && (!before || r.game_date < before));
@@ -184,6 +204,7 @@ export function findPicks(sport: Sport, rows: Row[], ladders: Ladder[], teams: s
           const firstNever = lines.find((l) => l > top) ?? lines[lines.length - 1];
           candidates = lines.filter((l) => l <= firstNever);
         }
+        if (!opts.wide) candidates = candidates.filter((l) => inRange(stat, l, avg));
         const options: LineOption[] = [];
         for (const line of candidates) {
           const miss = vals.findIndex((v) => !comes(v, line));

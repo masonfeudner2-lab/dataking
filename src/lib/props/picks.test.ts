@@ -49,6 +49,14 @@ describe("tonight's picks, checked against a real slip", () => {
     }
   });
 
+  it("keeps lines in a Kalshi-style range around the average (Siakam, ~22 ppg: 15+ to 30+)", async () => {
+    const { inRange } = await import("./picks");
+    expect([10, 15, 20, 25, 30, 35, 40].filter((l) => inRange("PTS", l, 22.4))).toEqual([15, 20, 25, 30]);
+    for (const p of picks) for (const o of p.options) expect(inRange(p.stat, o.line, p.avg), `${p.player} ${p.stat} ${o.line}`).toBe(true);
+    // Booker averages 20+: "Yes 5+ points" and "No 40+ points" never show
+    expect(picks.some((p) => p.player === "Devin Booker" && p.stat === "PTS" && p.options.some((o) => o.line <= 10 || o.line >= 35))).toBe(false);
+  });
+
   it("only lists players on the two teams, with real minutes, best first", () => {
     expect(new Set(picks.map((p) => p.team))).toEqual(new Set(["PHX", "HOU"]));
     expect(picks.every((p) => parseInt(p.role) >= 15)).toBe(true);
