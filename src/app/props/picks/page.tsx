@@ -276,7 +276,7 @@ export default async function PicksPage({ searchParams }: { searchParams: Promis
               <li>Each row shows up to {PICK_RULES.maxOptions} lines: the boldest ones that qualify.</li>
               <li>
                 Lines stay in the usual range around his average, like Kalshi&apos;s ladders (points within {PICK_RULES.lineRange.PTS[0]}, rebounds and assists
-                within about {PICK_RULES.lineRange.AST[0]}, e.g. 15+ to 30+ for a 22-point scorer). Choose <b>All lines</b> to include far-off, near-certain ones.
+                about {PICK_RULES.lineRange.AST[0]} below to {PICK_RULES.lineRange.AST[1]} above, e.g. 15+ to 30+ for a 22-point scorer). Choose <b>All lines</b> to include far-off, near-certain ones.
               </li>
               <li>
                 <b>≈%</b> is the real next-game rate: how often lines with the same side and record (last 10 and season) actually came through in their

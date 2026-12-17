@@ -52,6 +52,10 @@ describe("tonight's picks, checked against a real slip", () => {
   it("keeps lines in a Kalshi-style range around the average (Siakam, ~22 ppg: 15+ to 30+)", async () => {
     const { inRange } = await import("./picks");
     expect([10, 15, 20, 25, 30, 35, 40].filter((l) => inRange("PTS", l, 22.4))).toEqual([15, 20, 25, 30]);
+    // Rebound lines you actually bet stay in: Yes 2+ for Toppin (avg 4.0) / Podziemski (4.8), No 12+ for Mobley (7.8) / Lendeborg (7.5)
+    expect([inRange("REB", 2, 4.0), inRange("REB", 2, 4.8), inRange("REB", 12, 7.8), inRange("REB", 12, 7.5)]).toEqual([true, true, true, true]);
+    // …but not far-off ones: No 14+ rebounds for a 5.6-rebound player
+    expect(inRange("REB", 14, 5.6)).toBe(false);
     for (const p of picks) for (const o of p.options) expect(inRange(p.stat, o.line, p.avg), `${p.player} ${p.stat} ${o.line}`).toBe(true);
     // Booker averages 20+: "Yes 5+ points" and "No 40+ points" never show
     expect(picks.some((p) => p.player === "Devin Booker" && p.stat === "PTS" && p.options.some((o) => o.line <= 10 || o.line >= 35))).toBe(false);

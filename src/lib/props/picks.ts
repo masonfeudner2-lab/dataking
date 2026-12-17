@@ -30,7 +30,7 @@ export const PICK_RULES = {
    * would be near-certain and pay almost nothing. Covers every leg of the real Dec 6 combo.
    */
   lineRange: {
-    PTS: [10, 10], REB: [3.5, 4], AST: [4, 4], "3PM": [2.5, 3.2],
+    PTS: [10, 10], REB: [4.5, 5], AST: [4.5, 5], "3PM": [2.5, 3.5],
     PASS_YDS: [60, 60], PASS_TD: [1.6, 1.6], REC: [3, 3], REC_YDS: [35, 35], RUSH_YDS: [35, 35],
   } as Record<string, [below: number, above: number]>,
 } as const;

@@ -72,3 +72,6 @@ Season replay with the range (34 NBA / 35 NFL game days):
 The lower averages are the point: the removed lines were near-certain and practically unbettable,
 and they inflated the numbers (and most of No's edge over Yes). Matchups now separate a little more
 (~3.5 points NBA, ~5 NFL); worth re-testing as a ranking tie-breaker later.
+
+**Same day, widened** (rebounds and assists −4.5/+5, threes −2.5/+3.5) after your examples (No 12+ rebounds for
+Mobley and Lendeborg were being cut): NBA 26,829 lines, 86.3% hit; 8/10 → 80.8%, 9/10 → 86.4%, 10/10 → 91.0%.
