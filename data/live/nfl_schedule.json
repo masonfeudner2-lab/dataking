@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "week": 15,
-  "updatedUtc": "2026-12-17T17:12:26.366Z",
+  "updatedUtc": "2026-12-18T16:45:44.739Z",
   "games": [
     {
       "id": "401873124",
       "time": "2026-12-18T01:15Z",
       "away": "SF",
       "home": "LAC",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FINAL"
     },
     {
       "id": "401873125",

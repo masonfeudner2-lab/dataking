@@ -1,33 +1,22 @@
 {
   "NBA": {
-    "scanFrom": "2026-12-14",
+    "scanFrom": "2026-12-15",
     "missing": [],
     "backfillDone": true,
     "lastRun": {
-      "at": "2026-12-17T17:12:23.801Z",
+      "at": "2026-12-18T16:45:29.873Z",
       "ok": true,
-      "gamesProcessed": 15,
+      "gamesProcessed": 4,
       "freshIds": [
-        "401910092",
-        "401910102",
-        "401910117",
-        "401910118",
-        "401910119",
-        "401910120",
-        "401910121",
-        "401910122",
-        "401910123",
-        "401910124",
-        "401910125",
-        "401910126",
-        "401910127",
-        "401910128",
-        "401910129"
+        "401909851",
+        "401910130",
+        "401910131",
+        "401910132"
       ],
-      "message": "71 games checked, 15 new or changed (388 player rows), 3s"
+      "message": "399 games checked, 4 new or changed (104 player rows), 15s"
     },
-    "lastSuccess": "2026-12-17T17:12:23.801Z",
-    "lastFullRefresh": "2026-12-11T04:22:29.231Z"
+    "lastSuccess": "2026-12-18T16:45:29.873Z",
+    "lastFullRefresh": "2026-12-18T16:45:29.873Z"
   },
   "NFL": {
     "backfillDone": true,
