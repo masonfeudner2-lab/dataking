@@ -1,89 +1,33 @@
 {
-  "date": "2026-12-18",
-  "updatedUtc": "2026-12-18T16:45:29.873Z",
+  "date": "2026-12-19",
+  "updatedUtc": "2026-12-19T15:52:26.510Z",
   "games": [
     {
-      "id": "401910139",
-      "time": "2026-12-19T00:00Z",
-      "away": "GS",
-      "home": "TOR",
-      "status": "STATUS_SCHEDULED"
-    },
-    {
-      "id": "401910135",
-      "time": "2026-12-19T00:00Z",
-      "away": "NY",
-      "home": "WSH",
-      "status": "STATUS_SCHEDULED"
-    },
-    {
-      "id": "401910133",
-      "time": "2026-12-19T00:00Z",
-      "away": "OKC",
+      "id": "401910145",
+      "time": "2026-12-19T23:00Z",
+      "away": "POR",
       "home": "CHA",
       "status": "STATUS_SCHEDULED"
     },
     {
-      "id": "401910138",
-      "time": "2026-12-19T00:30Z",
-      "away": "CLE",
-      "home": "DET",
-      "status": "STATUS_SCHEDULED"
-    },
-    {
-      "id": "401910137",
-      "time": "2026-12-19T00:30Z",
+      "id": "401910146",
+      "time": "2026-12-20T00:00Z",
       "away": "ORL",
-      "home": "BKN",
+      "home": "ATL",
       "status": "STATUS_SCHEDULED"
     },
     {
-      "id": "401910136",
-      "time": "2026-12-19T00:30Z",
-      "away": "UTAH",
-      "home": "BOS",
-      "status": "STATUS_SCHEDULED"
-    },
-    {
-      "id": "401910144",
-      "time": "2026-12-19T01:00Z",
+      "id": "401910147",
+      "time": "2026-12-20T01:00Z",
       "away": "CHI",
-      "home": "SA",
+      "home": "DAL",
       "status": "STATUS_SCHEDULED"
     },
     {
-      "id": "401910140",
-      "time": "2026-12-19T01:00Z",
-      "away": "HOU",
-      "home": "MEM",
-      "status": "STATUS_SCHEDULED"
-    },
-    {
-      "id": "401910134",
-      "time": "2026-12-19T01:00Z",
-      "away": "LAC",
-      "home": "MIA",
-      "status": "STATUS_SCHEDULED"
-    },
-    {
-      "id": "401910142",
-      "time": "2026-12-19T01:00Z",
+      "id": "401910148",
+      "time": "2026-12-20T02:00Z",
       "away": "LAL",
-      "home": "MIN",
-      "status": "STATUS_SCHEDULED"
-    },
-    {
-      "id": "401910141",
-      "time": "2026-12-19T01:00Z",
-      "away": "PHX",
-      "home": "MIL",
-      "status": "STATUS_SCHEDULED"
-    },
-    {
-      "id": "401910143",
-      "time": "2026-12-19T01:00Z",
-      "away": "SAC",
-      "home": "NO",
+      "home": "DEN",
       "status": "STATUS_SCHEDULED"
     }
   ]
