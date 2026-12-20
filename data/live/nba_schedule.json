@@ -1,33 +1,75 @@
 {
-  "date": "2026-12-19",
-  "updatedUtc": "2026-12-19T15:52:26.510Z",
+  "date": "2026-12-20",
+  "updatedUtc": "2026-12-20T16:06:13.579Z",
   "games": [
     {
-      "id": "401910145",
-      "time": "2026-12-19T23:00Z",
-      "away": "POR",
-      "home": "CHA",
+      "id": "401910149",
+      "time": "2026-12-20T20:00Z",
+      "away": "WSH",
+      "home": "BKN",
       "status": "STATUS_SCHEDULED"
     },
     {
-      "id": "401910146",
-      "time": "2026-12-20T00:00Z",
-      "away": "ORL",
+      "id": "401910150",
+      "time": "2026-12-20T20:30Z",
+      "away": "HOU",
+      "home": "TOR",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "401910151",
+      "time": "2026-12-20T21:00Z",
+      "away": "PHX",
+      "home": "MEM",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "401910153",
+      "time": "2026-12-20T23:00Z",
+      "away": "SAC",
+      "home": "MIA",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "401910152",
+      "time": "2026-12-20T23:00Z",
+      "away": "UTAH",
+      "home": "CLE",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "401910154",
+      "time": "2026-12-21T00:00Z",
+      "away": "OKC",
       "home": "ATL",
       "status": "STATUS_SCHEDULED"
     },
     {
-      "id": "401910147",
-      "time": "2026-12-20T01:00Z",
-      "away": "CHI",
-      "home": "DAL",
+      "id": "401910155",
+      "time": "2026-12-21T00:00Z",
+      "away": "SA",
+      "home": "NO",
       "status": "STATUS_SCHEDULED"
     },
     {
-      "id": "401910148",
-      "time": "2026-12-20T02:00Z",
-      "away": "LAL",
-      "home": "DEN",
+      "id": "401910156",
+      "time": "2026-12-21T01:00Z",
+      "away": "DET",
+      "home": "BOS",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "401910157",
+      "time": "2026-12-21T01:00Z",
+      "away": "GS",
+      "home": "MIL",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "401910158",
+      "time": "2026-12-21T03:00Z",
+      "away": "IND",
+      "home": "LAC",
       "status": "STATUS_SCHEDULED"
     }
   ]
