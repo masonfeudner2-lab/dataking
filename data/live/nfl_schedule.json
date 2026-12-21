@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "week": 15,
-  "updatedUtc": "2026-12-20T16:06:16.660Z",
+  "updatedUtc": "2026-12-21T20:12:46.558Z",
   "games": [
     {
       "id": "401873124",
@@ -29,84 +29,84 @@
       "time": "2026-12-20T18:00Z",
       "away": "ATL",
       "home": "WSH",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FINAL"
     },
     {
       "id": "401873128",
       "time": "2026-12-20T18:00Z",
       "away": "BAL",
       "home": "PIT",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FINAL"
     },
     {
       "id": "401873129",
       "time": "2026-12-20T18:00Z",
       "away": "CIN",
       "home": "CAR",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FINAL"
     },
     {
       "id": "401873130",
       "time": "2026-12-20T18:00Z",
       "away": "CLE",
       "home": "NYG",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FINAL"
     },
     {
       "id": "401873131",
       "time": "2026-12-20T18:00Z",
       "away": "IND",
       "home": "TEN",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FINAL"
     },
     {
       "id": "401873132",
       "time": "2026-12-20T18:00Z",
       "away": "JAX",
       "home": "HOU",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FINAL"
     },
     {
       "id": "401873133",
       "time": "2026-12-20T18:00Z",
       "away": "MIA",
       "home": "GB",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FINAL"
     },
     {
       "id": "401873134",
       "time": "2026-12-20T18:00Z",
       "away": "NO",
       "home": "TB",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FINAL"
     },
     {
       "id": "401873135",
       "time": "2026-12-20T21:05Z",
       "away": "NYJ",
       "home": "ARI",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FINAL"
     },
     {
       "id": "401873136",
       "time": "2026-12-20T21:25Z",
       "away": "DAL",
       "home": "LAR",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FINAL"
     },
     {
       "id": "401873137",
       "time": "2026-12-20T21:25Z",
       "away": "DEN",
       "home": "LV",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FINAL"
     },
     {
       "id": "401873138",
       "time": "2026-12-21T01:20Z",
       "away": "DET",
       "home": "MIN",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FINAL"
     },
     {
       "id": "401873139",
