@@ -1,4 +1,16 @@
 run_time_pt,sport,section,item,detail
+2026-12-23 14:50,NFL,RUN,NFL update,"224 games checked, 0 new or changed; nflverse stats loaded, snaps loaded; 8s"
+2026-12-23 14:50,NFL,LEAGUE TREND,Blake Corum (LAR) RUSH_YDS 80+,▲ L5 5/5 – 100% vs season 6/14 – 43%
+2026-12-23 14:50,NFL,LEAGUE TREND,Konata Mumpfield (LAR) REC 3+,▲ L5 5/5 – 100% vs season 6/14 – 43%
+2026-12-23 14:50,NFL,LEAGUE TREND,Konata Mumpfield (LAR) REC_YDS 30+,▲ L5 5/5 – 100% vs season 6/14 – 43%
+2026-12-23 14:50,NFL,LEAGUE TREND,Tyler Allgeier (ARI) REC 2+,▼ L5 0/5 – 0% vs season 8/14 – 57%
+2026-12-23 14:50,NFL,LEAGUE TREND,Alvin Kamara (NO) REC 2+,▼ L5 0/5 – 0% vs season 7/13 – 54%
+2026-12-23 14:50,NFL,LEAGUE TREND,Kyren Williams (LAR) RUSH_YDS 40+,▼ L5 1/5 – 20% vs season 10/14 – 71%
+2026-12-23 14:50,NFL,LEAGUE TREND,Trey McBride (ARI) REC 7+,▼ L5 1/5 – 20% vs season 10/14 – 71%
+2026-12-23 14:50,NFL,LEAGUE TREND,Cam Ward (TEN) PASS_YDS 225+,▲ L5 5/5 – 100% vs season 7/14 – 50%
+2026-12-23 14:50,NFL,LEAGUE TREND,Elijah Higgins (ARI) REC 2+,▼ L5 0/5 – 0% vs season 7/14 – 50%
+2026-12-23 14:50,NFL,LEAGUE TREND,Rachaad White (WSH) RUSH_YDS 15+,▼ L5 1/5 – 20% vs season 9/13 – 69%
+2026-12-23 14:50,NFL,UNVERIFIED,PENDING – single source (player not matched in nflverse) — 1 rows,Chris Manhertz 2026-11-08
 2026-12-23 09:53,NBA,RUN,NBA update,"96 games checked, 6 new or changed (155 player rows), 4s"
 2026-12-23 09:53,NBA,BACKFILL,3 older games loaded,Per-game notes below cover only the last 3 days.
 2026-12-23 09:53,NBA,LEAGUE TREND,Ryan Rollins (MIL) PTS 15+,▲ L5 5/5 – 100% vs season 10/29 – 34%
