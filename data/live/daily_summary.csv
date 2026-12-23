@@ -1,4 +1,21 @@
 run_time_pt,sport,section,item,detail
+2026-12-23 09:53,NBA,RUN,NBA update,"96 games checked, 6 new or changed (155 player rows), 4s"
+2026-12-23 09:53,NBA,BACKFILL,3 older games loaded,Per-game notes below cover only the last 3 days.
+2026-12-23 09:53,NBA,LEAGUE TREND,Ryan Rollins (MIL) PTS 15+,▲ L5 5/5 – 100% vs season 10/29 – 34%
+2026-12-23 09:53,NBA,LEAGUE TREND,Aaron Nesmith (IND) 3PM 3+,▲ L5 5/5 – 100% vs season 9/26 – 35%
+2026-12-23 09:53,NBA,LEAGUE TREND,Derrick White (BOS) 3PM 3+,▲ L5 5/5 – 100% vs season 10/28 – 36%
+2026-12-23 09:53,NBA,LEAGUE TREND,Tidjane Salaun (CHA) 3PM 2+,▲ L5 5/5 – 100% vs season 9/24 – 38%
+2026-12-23 09:53,NBA,LEAGUE TREND,Sion James (CHA) REB 2+,▼ L5 1/5 – 20% vs season 22/27 – 81%
+2026-12-23 09:53,NBA,LEAGUE TREND,Amen Thompson (HOU) 3PM 1+,▲ L5 5/5 – 100% vs season 11/28 – 39%
+2026-12-23 09:53,NBA,LEAGUE TREND,Tolu Smith (DET) REB 4+,▲ L5 5/5 – 100% vs season 7/17 – 41%
+2026-12-23 09:53,NBA,LEAGUE TREND,Jabari Smith Jr. (HOU) 3PM 2+,▼ L5 0/5 – 0% vs season 17/29 – 59%
+2026-12-23 09:53,NBA,LEAGUE TREND,Jabari Walker (PHI) PTS 5+,▼ L5 0/5 – 0% vs season 14/24 – 58%
+2026-12-23 09:53,NBA,LEAGUE TREND,Jayson Kent (POR) REB 4+,▲ L5 4/5 – 80% vs season 4/18 – 22%
+2026-12-23 09:53,NBA,DNP / INACTIVE,3 newly out,"Marcus Sasser (DAL), Al Horford (GS), Stephen Curry (GS) — not counted in hit rates"
+2026-12-23 09:53,NBA,LIMITED MINUTES,6 tracked players,"Malachi Smith 4 min, Nate Bittle 4 min, Bub Carrington 4 min, Khris Middleton 6 min, Javonte Green 9 min, Naji Marshall 12 min — counted, but flagged"
+2026-12-23 09:53,NBA,VERIFY,401910169 2026-12-22 https://www.basketball-reference.com/boxscores/202612220WAS.html,MIN/PTS/REB/AST/3PM — Alijah Martin 16/3/4/0/1; Allen Graves 24/2/4/0/0; Collin Murray-Boyles 35/22/11/4/1; Immanuel Quickley 35/40/3/6/4; Ja'Kobe Walter 31/5/5/2/1; Jamal Shead 33/8/5/4/0; Jamison Battle 24/11/3/0/3; RJ Barrett 33/9/5/3/1; AJ Dybantsa 35/23/6/5/1; Alex Sarr 27/12/5/1/2; Anthony Davis 33/15/16/1/1; Bilal Coulibaly 26/8/2/0/1; Kyshawn George 37/23/5/3/2; Trae Young 34/12/4/11/1; Tre Johnson 13/3/2/0/1; Will Riley 26/13/4/2/1
+2026-12-23 09:53,NBA,VERIFY,401910170 2026-12-22 https://www.basketball-reference.com/boxscores/202612220OKC.html,MIN/PTS/REB/AST/3PM — Ausar Thompson 31/12/5/13/0; Daniss Jenkins 36/21/5/6/5; Duncan Robinson 33/22/5/2/5; Ebuka Okorie 12/6/0/1/0; Isaiah Joe 30/14/0/8/4; John Collins 31/17/5/0/3; Kevin Huerter 25/8/3/2/0; Paul Reed 21/12/8/2/0; Ronald Holland II 12/9/2/1/1; Aday Mara 30/16/7/6/0; Bennett Stirtz 25/5/2/3/1; Isaiah Hartenstein 34/19/12/2/2; Jared McCain 31/15/4/2/2; Josh Dix 16/0/5/2/0; Kenrich Williams 26/14/2/0/2; Nikola Topic 17/5/2/3/1; Nique Clifford 20/12/1/2/2; Shai Gilgeous-Alexander 36/31/2/4/1
+2026-12-23 09:53,NBA,VERIFY,401910171 2026-12-22 https://www.basketball-reference.com/boxscores/202612220GSW.html,MIN/PTS/REB/AST/3PM — Caleb Martin 26/16/1/4/4; Cooper Flagg 37/29/8/7/3; Daniel Gafford 33/13/13/6/1; Max Christie 30/22/2/3/6; Morez Johnson Jr. 31/16/13/2/0; Naji Marshall 12/3/0/1/1; Santi Aldama 19/6/3/3/0; Walter Clayton Jr. 17/3/1/5/1; Zaccharie Risacher 29/20/2/2/2; Brandin Podziemski 33/29/4/11/7; Brandon Williams 16/4/1/3/0; Charles Bassey 30/13/13/2/0; Gary Payton II 13/4/3/1/0; Georges Niang 15/11/2/3/1; Graham Ike 18/4/2/4/0; Gui Santos 27/18/3/3/4; LJ Cryer 15/5/2/1/1; Malevy Leons 14/2/3/0/0; Will Richard 25/15/2/1/1; Yaxel Lendeborg 33/13/4/6/1
 2026-12-22 14:57,NFL,RUN,NFL update,"31 games checked, 16 new or changed; nflverse stats loaded, snaps loaded; 3s"
 2026-12-22 14:57,NFL,LEAGUE TREND,Blake Corum (LAR) RUSH_YDS 80+,▲ L5 5/5 – 100% vs season 6/14 – 43%
 2026-12-22 14:57,NFL,LEAGUE TREND,Konata Mumpfield (LAR) REC 3+,▲ L5 5/5 – 100% vs season 6/14 – 43%
