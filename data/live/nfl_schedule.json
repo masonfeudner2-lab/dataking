@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "week": 16,
-  "updatedUtc": "2026-12-24T17:41:52.876Z",
+  "updatedUtc": "2026-12-25T17:41:56.212Z",
   "games": [
     {
       "id": "401873140",
       "time": "2026-12-25T01:15Z",
       "away": "HOU",
       "home": "PHI",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FINAL"
     },
     {
       "id": "401873141",
