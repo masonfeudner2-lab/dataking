@@ -1,40 +1,61 @@
 {
-  "date": "2026-12-25",
-  "updatedUtc": "2026-12-25T17:41:41.539Z",
+  "date": "2026-12-26",
+  "updatedUtc": "2026-12-26T16:50:26.788Z",
   "games": [
     {
-      "id": "401909097",
-      "time": "2026-12-25T17:00Z",
-      "away": "SA",
-      "home": "NY",
-      "status": "STATUS_IN_PROGRESS"
-    },
-    {
-      "id": "401909098",
-      "time": "2026-12-25T19:30Z",
-      "away": "MIA",
-      "home": "BOS",
+      "id": "401910187",
+      "time": "2026-12-26T18:00Z",
+      "away": "POR",
+      "home": "WSH",
       "status": "STATUS_SCHEDULED"
     },
     {
-      "id": "401909099",
-      "time": "2026-12-25T22:00Z",
-      "away": "PHI",
-      "home": "LAL",
+      "id": "401910188",
+      "time": "2026-12-26T20:30Z",
+      "away": "CHA",
+      "home": "ATL",
       "status": "STATUS_SCHEDULED"
     },
     {
-      "id": "401909100",
-      "time": "2026-12-26T01:00Z",
-      "away": "OKC",
-      "home": "MIN",
+      "id": "401910189",
+      "time": "2026-12-26T22:00Z",
+      "away": "IND",
+      "home": "UTAH",
       "status": "STATUS_SCHEDULED"
     },
     {
-      "id": "401909101",
-      "time": "2026-12-26T03:30Z",
-      "away": "DEN",
-      "home": "GS",
+      "id": "401910190",
+      "time": "2026-12-26T23:00Z",
+      "away": "NO",
+      "home": "BKN",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "401910191",
+      "time": "2026-12-27T00:00Z",
+      "away": "TOR",
+      "home": "ORL",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "401910192",
+      "time": "2026-12-27T01:00Z",
+      "away": "DET",
+      "home": "CHI",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "401910193",
+      "time": "2026-12-27T01:00Z",
+      "away": "PHX",
+      "home": "DAL",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "401910194",
+      "time": "2026-12-27T03:30Z",
+      "away": "MEM",
+      "home": "LAC",
       "status": "STATUS_SCHEDULED"
     }
   ]

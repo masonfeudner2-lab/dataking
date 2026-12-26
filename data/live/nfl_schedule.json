@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "week": 16,
-  "updatedUtc": "2026-12-25T17:41:56.212Z",
+  "updatedUtc": "2026-12-26T16:50:29.932Z",
   "games": [
     {
       "id": "401873140",
@@ -15,21 +15,21 @@
       "time": "2026-12-25T18:00Z",
       "away": "GB",
       "home": "CHI",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FINAL"
     },
     {
       "id": "401873142",
       "time": "2026-12-25T21:30Z",
       "away": "BUF",
       "home": "DEN",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FINAL"
     },
     {
       "id": "401873143",
       "time": "2026-12-26T01:15Z",
       "away": "LAR",
       "home": "SEA",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FINAL"
     },
     {
       "id": "401873145",
