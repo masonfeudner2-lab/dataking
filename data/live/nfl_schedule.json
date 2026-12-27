@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "week": 16,
-  "updatedUtc": "2026-12-26T16:50:29.932Z",
+  "updatedUtc": "2026-12-27T17:22:04.783Z",
   "games": [
     {
       "id": "401873140",
@@ -36,14 +36,14 @@
       "time": "2026-12-26T21:30Z",
       "away": "CIN",
       "home": "IND",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FINAL"
     },
     {
       "id": "401873147",
       "time": "2026-12-27T01:00Z",
       "away": "WSH",
       "home": "MIN",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FINAL"
     },
     {
       "id": "401873148",
