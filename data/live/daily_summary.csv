@@ -1,4 +1,18 @@
 run_time_pt,sport,section,item,detail
+2026-12-29 15:28,NFL,RUN,NFL update,"32 games checked, 16 new or changed; nflverse stats loaded, snaps loaded; 3s"
+2026-12-29 15:28,NFL,LEAGUE TREND,Marvin Harrison Jr. (HOU) REC 4+,▲ L5 5/5 – 100% vs season 5/12 – 42%
+2026-12-29 15:28,NFL,LEAGUE TREND,Konata Mumpfield (LAR) REC 3+,▲ L5 5/5 – 100% vs season 7/15 – 47%
+2026-12-29 15:28,NFL,LEAGUE TREND,Konata Mumpfield (LAR) REC_YDS 30+,▲ L5 5/5 – 100% vs season 7/15 – 47%
+2026-12-29 15:28,NFL,LEAGUE TREND,Rhamondre Stevenson (NE) REC 4+,▲ L5 5/5 – 100% vs season 7/15 – 47%
+2026-12-29 15:28,NFL,LEAGUE TREND,Alvin Kamara (NO) REC 2+,▼ L5 0/5 – 0% vs season 7/14 – 50%
+2026-12-29 15:28,NFL,LEAGUE TREND,Bo Nix (DEN) PASS_YDS 250+,▲ L5 4/5 – 80% vs season 5/15 – 33%
+2026-12-29 15:28,NFL,LEAGUE TREND,Cam Ward (TEN) PASS_YDS 225+,▲ L5 5/5 – 100% vs season 8/15 – 53%
+2026-12-29 15:28,NFL,LEAGUE TREND,Elijah Higgins (ARI) REC 2+,▼ L5 0/5 – 0% vs season 7/15 – 47%
+2026-12-29 15:28,NFL,LEAGUE TREND,Jameson Williams (DET) REC 6+,▲ L5 4/5 – 80% vs season 5/15 – 33%
+2026-12-29 15:28,NFL,LEAGUE TREND,Justice Hill (BAL) RUSH_YDS 20+,▲ L5 5/5 – 100% vs season 8/15 – 53%
+2026-12-29 15:28,NFL,DNP / INACTIVE,34 newly out,"Isaac TeSlaa (DET), Kenny Pickett (CAR), Mason Rudolph (PIT), Pat Freiermuth (PIT), Andy Dalton (ATL), Austin Hooper (ATL), Bijan Robinson (ATL), Drake London (ATL), Bam Knight (ARI), Evan Hull (ARI), Kedon Slovis (ARI), Rasheen Ali (BAL), Rashod Bateman (BAL), Deven Thompkins (LV), Michael Mayer (LV), Carnell Tate (TEN), Deebo Samuel Sr. (SF), Jordan James (SF), Mac Jones (SF), Mike Evans (SF), Jashaun Corbin (DAL), Quinn Ewers (JAX), Chase Brown (CIN), Marcus Mariota (WSH), Treylon Burks (WSH), Hayden Large (CHI), Kaleb Johnson (GB), Tyrod Taylor (GB), Zach Charbonnet (SEA), Jawhar Jordan (HOU), Tank Dell (HOU), Joe Milton III (PHI), Saquon Barkley (PHI), Will Shipley (PHI) — not counted in hit rates"
+2026-12-29 15:28,NFL,LIMITED SNAPS,36 tracked players,"Cam Skattebo 35% snaps, Devin Singletary 4% snaps, Jameis Winston 7% snaps, Trevor Etienne 1% snaps, Lew Nichols 2% snaps, Michael Pittman Jr. 32% snaps, Jalen McMillan 12% snaps, Tez Johnson 17% snaps, Elijah Higgins 26% snaps, Alvin Kamara 6% snaps, Juwan Johnson 34% snaps, Joe Fagnano 1% snaps, Quinshon Judkins 19% snaps, Raheim Sanders 12% snaps, Kimani Vidal 17% snaps, Jaylen Wright 6% snaps, Efton Chism III 18% snaps, Kyle Williams 21% snaps, Braelon Allen 39% snaps, Geno Smith 12% snaps, Isaiah Williams 30% snaps, Josh Downs 34% snaps, Brandin Cooks 25% snaps, Kaelon Black 14% snaps, Jonathan Mingo 7% snaps, Ameer Abdullah 2% snaps, Josh Cameron 11% snaps, Tai Felton 2% snaps, Jaden Bradley 5% snaps, Rachaad White 9% snaps, Bo Melton 16% snaps, Skyy Moore 5% snaps, Ray Davis 6% snaps, Cooper Kupp 40% snaps, Kayshon Boutte 31% snaps, Zach Ertz 7% snaps — counted, but flagged"
+2026-12-29 15:28,NFL,UNVERIFIED,PENDING – single source (player not matched in nflverse) — 1 rows,Chris Manhertz 2026-11-08
 2026-12-29 10:47,NBA,RUN,NBA update,"99 games checked, 4 new or changed (104 player rows), 4s"
 2026-12-29 10:47,NBA,LEAGUE TREND,Isaiah Hartenstein (OKC) 3PM 1+,▲ L5 4/5 – 80% vs season 4/29 – 14%
 2026-12-29 10:47,NBA,LEAGUE TREND,Mo Bamba (UTAH) PTS 5+,▼ L5 0/5 – 0% vs season 13/20 – 65%
