@@ -56,6 +56,8 @@ describe("tonight's picks, checked against a real slip", () => {
     expect([inRange("REB", 2, 4.0), inRange("REB", 2, 4.8), inRange("REB", 12, 7.8), inRange("REB", 12, 7.5)]).toEqual([true, true, true, true]);
     // …but not far-off ones: No 14+ rebounds for a 5.6-rebound player
     expect(inRange("REB", 14, 5.6)).toBe(false);
+    // Kalshi doesn't offer No 12+ assists to Luka (avg 7.8) or Sengun (7.3); No 10+ is the top rung
+    expect([inRange("AST", 12, 7.8), inRange("AST", 12, 7.3), inRange("AST", 10, 7.8)]).toEqual([false, false, true]);
     for (const p of picks) for (const o of p.options) expect(inRange(p.stat, o.line, p.avg), `${p.player} ${p.stat} ${o.line}`).toBe(true);
     // Booker averages 20+: "Yes 5+ points" and "No 40+ points" never show
     expect(picks.some((p) => p.player === "Devin Booker" && p.stat === "PTS" && p.options.some((o) => o.line <= 10 || o.line >= 35))).toBe(false);

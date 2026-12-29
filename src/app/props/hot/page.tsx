@@ -30,7 +30,10 @@ export default async function HotPage({ searchParams }: { searchParams: Promise<
 
   const side = one("side") === "Yes" || one("side") === "No" ? one("side") : "";
   const stat = SPORT_STATS[sport].includes(one("stat") as StatCode) ? one("stat") : "";
-  const minReal = [0, 85, 90, 95].includes(Number(one("real"))) ? Number(one("real")) : 0;
+  // Real-rate band: minimums (85+, 90+) or payout-friendlier bands (80–90, under 90).
+  const BANDS: Record<string, [number, number]> = { "": [0, 101], "85": [85, 101], "90": [90, 101], "80-90": [80, 90], u90: [0, 90] };
+  const realKey = one("real") in BANDS ? one("real") : "";
+  const [minReal, maxReal] = BANDS[realKey];
   const streak10 = one("streak") === "10";
   const showAll = one("all") === "1";
   const wide = one("range") === "all";
@@ -42,7 +45,10 @@ export default async function HotPage({ searchParams }: { searchParams: Promise<
   let list: HotEntry[] = buildHotList(sport, logRows, ds.settings.ladders[sport], games, cal, undefined, { wide })
     .filter((e) => (!side || e.side === side) && (!stat || e.stat === stat) && (!team || e.team === team))
     .map((e) => {
-      const options = e.options.filter((o) => (!minReal || realOf(o) * 100 >= minReal) && (!streak10 || o.streak >= 10));
+      const options = e.options.filter((o) => {
+        const pct = Math.round(realOf(o) * 100);
+        return (realKey === "" || (pct >= minReal && pct < maxReal)) && (!streak10 || o.streak >= 10);
+      });
       const best = [...options].sort((a, b) => realOf(b) - realOf(a) || b.streak - a.streak)[0];
       return { ...e, options, best };
     })
@@ -50,7 +56,7 @@ export default async function HotPage({ searchParams }: { searchParams: Promise<
   list = list.sort(compareHot);
   const shown = showAll ? list : list.slice(0, SHOW);
   const qs = (extra: Record<string, string>) =>
-    "/props/hot?" + new URLSearchParams({ sport, ...(side ? { side } : {}), ...(stat ? { stat } : {}), ...(minReal ? { real: String(minReal) } : {}), ...(streak10 ? { streak: "10" } : {}), ...(team ? { team } : {}), ...(wide ? { range: "all" } : {}), ...extra }).toString();
+    "/props/hot?" + new URLSearchParams({ sport, ...(side ? { side } : {}), ...(stat ? { stat } : {}), ...(realKey ? { real: realKey } : {}), ...(streak10 ? { streak: "10" } : {}), ...(team ? { team } : {}), ...(wide ? { range: "all" } : {}), ...extra }).toString();
 
   return (
     <section className="block">
@@ -98,11 +104,12 @@ export default async function HotPage({ searchParams }: { searchParams: Promise<
             </label>
             <label>
               Real rate
-              <select name="real" defaultValue={String(minReal)}>
-                <option value="0">Any</option>
+              <select name="real" defaultValue={realKey}>
+                <option value="">Any</option>
                 <option value="85">85%+</option>
                 <option value="90">90%+</option>
-                <option value="95">95%+</option>
+                <option value="80-90">80–90% (pays more)</option>
+                <option value="u90">Under 90%</option>
               </select>
             </label>
             <label>
