@@ -122,7 +122,7 @@ export default async function HotPage({ searchParams }: { searchParams: Promise<
             <label>
               Lines
               <select name="range" defaultValue={wide ? "all" : ""}>
-                <option value="">Kalshi range</option>
+                <option value="">Typical range</option>
                 <option value="all">All lines</option>
               </select>
             </label>
@@ -188,7 +188,7 @@ export default async function HotPage({ searchParams }: { searchParams: Promise<
             <p><Link className="btn ghost" href={qs({ all: "1" })}>Show all {list.length}</Link></p>
           )}
           <p className="muted small">
-            Lines are kept to the usual range around each player&apos;s average (like Kalshi&apos;s ladders, e.g. 15+ to 30+ points for a 22-point scorer);
+            Lines are kept to the typical range around each player&apos;s average (e.g. 15+ to 30+ points for a 22-point scorer);
             choose <b>All lines</b> to see far-off ones too. ≈% = real next-game rate for lines with the same record this season. Streaks count games in a row this line came through.
             Matchups are shown for information and don&apos;t change the order.
           </p>

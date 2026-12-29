@@ -25,8 +25,8 @@ export const PICK_RULES = {
   /** Rungs shown per row: the boldest few (highest Yes / lowest No), so 10-yard NFL ladders stay readable. */
   maxOptions: 3,
   /**
-   * Kalshi-style range: only lines within this distance of the player's season average (below, above).
-   * E.g. Siakam averaging 22.4 gets 15+ … 30+, the same range Kalshi offers him; "Yes 10+" or "No 40+"
+   * Typical range: only lines within this distance of the player's season average (below, above).
+   * E.g. Siakam averaging 22.4 gets 15+ … 30+ (the range betting apps typically offer); "Yes 10+" or "No 40+"
    * would be near-certain and pay almost nothing. Covers every leg of the real Dec 6 combo.
    */
   lineRange: {
@@ -36,7 +36,7 @@ export const PICK_RULES = {
 } as const;
 
 export interface PickOptions {
-  /** Show every qualifying line, ignoring the Kalshi-style range around the player's average. */
+  /** Show every qualifying line, ignoring the typical range around the player's average. */
   wide?: boolean;
 }
 

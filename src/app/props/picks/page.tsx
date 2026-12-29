@@ -189,7 +189,7 @@ export default async function PicksPage({ searchParams }: { searchParams: Promis
             <label>
               Lines
               <select name="range" defaultValue={wide ? "all" : ""}>
-                <option value="">Kalshi range</option>
+                <option value="">Typical range</option>
                 <option value="all">All lines</option>
               </select>
             </label>
@@ -275,7 +275,7 @@ export default async function PicksPage({ searchParams }: { searchParams: Promis
               <li>No lines only on stats he actually does (e.g. 2+ three-point attempts a game), and only up to the first line he hasn&apos;t reached this season.</li>
               <li>Each row shows up to {PICK_RULES.maxOptions} lines: the boldest ones that qualify.</li>
               <li>
-                Lines stay in the usual range around his average, like Kalshi&apos;s ladders (points within {PICK_RULES.lineRange.PTS[0]}, rebounds and assists
+                Lines stay in the typical range around his average (points within {PICK_RULES.lineRange.PTS[0]}, rebounds and assists
                 about {PICK_RULES.lineRange.AST[0]} below to {PICK_RULES.lineRange.AST[1]} above, e.g. 15+ to 30+ for a 22-point scorer). Choose <b>All lines</b> to include far-off, near-certain ones.
               </li>
               <li>
@@ -291,7 +291,7 @@ export default async function PicksPage({ searchParams }: { searchParams: Promis
                 <Link href={`/props/defense?sport=${sport}`}>All teams&apos; defense →</Link>
               </li>
               <li>Players are listed by their strongest line (its weaker of last-10 and season rate, then its streak); each card shows all of his lines.</li>
-              <li>A great record isn&apos;t a great bet if the price is higher: if Kalshi prices a line above its hit rate here, there&apos;s no edge. Results are unofficial.</li>
+              <li>Percentages describe how often lines like this came through; they&apos;re a stats reference, not a promise. Results are unofficial.</li>
             </ul>
           </details>
         </section>
