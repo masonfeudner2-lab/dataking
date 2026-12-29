@@ -4,7 +4,7 @@ import { AutoForm } from "@/components/props/AutoForm";
 import { AddLegButton } from "@/components/props/ComboBits";
 import { SPORT_STATS, type StatCode } from "@/lib/props/config";
 import { computeDefense, matchupFor, vsLeagueText } from "@/lib/props/defense";
-import { buildHotList, compareHot, type HotEntry, type HotOption } from "@/lib/props/hot";
+import { bestOption, bestPerPlayer, buildHotList, compareHot, type HotEntry, type HotOption } from "@/lib/props/hot";
 import { LiveStore } from "@/lib/props/ingest/files";
 import type { Sport } from "@/lib/props/schema";
 import { loadProps } from "@/lib/props/server";
@@ -18,6 +18,8 @@ const STAT_WORD: Record<string, string> = {
   PASS_YDS: "passing yds", PASS_TD: "passing TDs", REC: "catches", REC_YDS: "receiving yds", RUSH_YDS: "rushing yds",
 };
 const realOf = (o: HotOption) => o.real?.rate ?? -1;
+const projText = (o: HotOption) =>
+  o.real?.expected === null || o.real?.expected === undefined ? "" : `proj ${o.real.expected >= 20 ? Math.round(o.real.expected) : o.real.expected.toFixed(1)} · `;
 
 export default async function HotPage({ searchParams }: { searchParams: Promise<{ [k: string]: string | string[] | undefined }> }) {
   const q = await searchParams;
@@ -42,21 +44,23 @@ export default async function HotPage({ searchParams }: { searchParams: Promise<
   const team = teamCodes.includes(one("team")) ? one("team") : "";
 
   const defense = computeDefense(sport, logRows);
-  let list: HotEntry[] = buildHotList(sport, logRows, ds.settings.ladders[sport], games, cal, undefined, { wide })
+  const view = one("view") === "all" ? "all" : "best";
+  let list: HotEntry[] = buildHotList(sport, logRows, ds.settings.ladders[sport], games, cal, undefined, { wide }, defense)
     .filter((e) => (!side || e.side === side) && (!stat || e.stat === stat) && (!team || e.team === team))
     .map((e) => {
       const options = e.options.filter((o) => {
         const pct = Math.round(realOf(o) * 100);
         return (realKey === "" || (pct >= minReal && pct < maxReal)) && (!streak10 || o.streak >= 10);
       });
-      const best = [...options].sort((a, b) => realOf(b) - realOf(a) || b.streak - a.streak)[0];
-      return { ...e, options, best };
+      return { ...e, options, best: options.length ? bestOption(e.side, e.avg, options) : e.best };
     })
     .filter((e) => e.options.length);
   list = list.sort(compareHot);
+  // Default: one line per player, his best. "All lines" keeps every line, safest first.
+  if (view === "best") list = bestPerPlayer(list);
   const shown = showAll ? list : list.slice(0, SHOW);
   const qs = (extra: Record<string, string>) =>
-    "/props/hot?" + new URLSearchParams({ sport, ...(side ? { side } : {}), ...(stat ? { stat } : {}), ...(realKey ? { real: realKey } : {}), ...(streak10 ? { streak: "10" } : {}), ...(team ? { team } : {}), ...(wide ? { range: "all" } : {}), ...extra }).toString();
+    "/props/hot?" + new URLSearchParams({ sport, ...(side ? { side } : {}), ...(stat ? { stat } : {}), ...(realKey ? { real: realKey } : {}), ...(streak10 ? { streak: "10" } : {}), ...(team ? { team } : {}), ...(wide ? { range: "all" } : {}), ...(view === "all" ? { view: "all" } : {}), ...extra }).toString();
 
   return (
     <section className="block">
@@ -67,8 +71,8 @@ export default async function HotPage({ searchParams }: { searchParams: Promise<
       </div>
       <h2>Hot picks{weekLabel && <span className="muted"> · {weekLabel}</span>}</h2>
       <p className="muted small">
-        Every qualifying line from {sport === "NFL" ? "this week's" : "tonight's"} {games.length} game{games.length === 1 ? "" : "s"}, best first: highest real
-        next-game rate, then the longest streak (10+ straight all count the same), then the line closest to what he averages. Tap <b>+</b> to add a line to your combo.
+        Every qualifying line from {sport === "NFL" ? "this week's" : "tonight's"} {games.length} game{games.length === 1 ? "" : "s"}, best first by his
+        own hit rate tonight: from his games (recent ones count more) and tonight&apos;s opponent, checked against how lines like it did this season. Tap <b>+</b> to add a line to your combo.
       </p>
 
       {!games.length ? (
@@ -80,6 +84,13 @@ export default async function HotPage({ searchParams }: { searchParams: Promise<
         <>
           <AutoForm className="filters">
             <input type="hidden" name="sport" value={sport} />
+            <label>
+              Show
+              <select name="view" defaultValue={view === "all" ? "all" : ""}>
+                <option value="">Best line per player</option>
+                <option value="all">All lines (safest first)</option>
+              </select>
+            </label>
             <label className="wide">
               Team
               <select name="team" defaultValue={team}>
@@ -130,7 +141,7 @@ export default async function HotPage({ searchParams }: { searchParams: Promise<
           </AutoForm>
 
           <p className="small muted">
-            {list.length} picks{list.length > shown.length && `, showing the best ${shown.length}`}.
+            {list.length} {view === "best" ? "players, each with his best line" : "lines"}{list.length > shown.length && `, showing the best ${shown.length}`}.
           </p>
           <ul className="hotlist">
             {shown.map((e) => {
@@ -156,12 +167,13 @@ export default async function HotPage({ searchParams }: { searchParams: Promise<
                             className={`opt ${perfect ? "perfect" : ""}`}
                             title={
                               `${e.side === "Yes" ? "Hit" : "Missed"} ${o.l10[0]} of last ${o.l10[1]}, ${o.season[0]} of ${o.season[1]} this season.` +
-                              (o.real ? ` Lines like this (${o.real.group}) came through ${Math.round(o.real.rate * 100)}% of the time in their next game (${o.real.n} lines).` : "")
+                              (o.real ? ` ≈${Math.round(o.real.rate * 100)}% from ${o.real.source}.` : "")
                             }
                           >
                             <b>{o.line}+</b>
                             {o.real ? <span className="real">≈{Math.round(o.real.rate * 100)}%</span> : <span>{o.l10[0]}/{o.l10[1]}</span>}
                             <small>
+                              {projText(o)}
                               {o.streak >= 3 ? <span className={o.streak >= 10 ? "streak-hot" : ""}>{o.streak} straight · </span> : null}
                               {o.l10[0]}/{o.l10[1]}
                             </small>
@@ -189,7 +201,7 @@ export default async function HotPage({ searchParams }: { searchParams: Promise<
           )}
           <p className="muted small">
             Lines are kept to the typical range around each player&apos;s average (e.g. 15+ to 30+ points for a 22-point scorer);
-            choose <b>All lines</b> to see far-off ones too. ≈% = real next-game rate for lines with the same record this season. Streaks count games in a row this line came through.
+            choose <b>All lines</b> to see far-off ones too. ≈% = his estimated chance tonight; "proj" = his projected stat. Streaks count games in a row this line came through.
             Matchups are shown for information and don&apos;t change the order.
           </p>
         </>

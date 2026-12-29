@@ -4,7 +4,7 @@ import { AutoForm } from "@/components/props/AutoForm";
 import { SPORT_STATS, type StatCode } from "@/lib/props/config";
 import { LiveStore } from "@/lib/props/ingest/files";
 import { AddLegButton } from "@/components/props/ComboBits";
-import { MIN_SAMPLE, realRate } from "@/lib/props/calibration";
+import { makeRater } from "@/lib/props/rates";
 import { gameDateEt } from "@/lib/props/upcoming";
 import { computeDefense, MATCHUP_THRESHOLD, matchupFor, vsLeagueText, type Matchup } from "@/lib/props/defense";
 import { findPicks, groupByPlayer, PICK_RULES, ROLE_RULES, type Frac, type PickRow } from "@/lib/props/picks";
@@ -63,6 +63,8 @@ export default async function PicksPage({ searchParams }: { searchParams: Promis
 
   // Each line's matchup: what tonight's opponent gives up in that stat (same "before" date as the picks).
   const defense = computeDefense(sport, logRows, before);
+  // The % on each line: his own estimate (his games + tonight's opponent), checked against past results.
+  const rater = makeRater(sport, logRows, defense, cal, before);
   const matchups = new Map<string, Matchup | null>();
   let rows: PickRow[] = [];
   if (away && home && away !== home) {
@@ -220,7 +222,7 @@ export default async function PicksPage({ searchParams }: { searchParams: Promis
                     <div className="opts">
                       {r.options.map((o) => {
                         const perfect = o.l10[0] === o.l10[1] && o.season[0] === o.season[1];
-                        const real = realRate(cal, r.side, o);
+                        const real = rater(r, r.team === away ? home : away, o);
                         return (
                           <div key={o.line} className="opt-wrap">
                           <Link
@@ -228,7 +230,7 @@ export default async function PicksPage({ searchParams }: { searchParams: Promis
                             className={`opt ${perfect ? "perfect" : ""}`}
                             title={
                               `${r.side === "Yes" ? "Hit" : "Missed"} ${o.l10[0]} of last ${o.l10[1]}, ${o.season[0]} of ${o.season[1]} this season.` +
-                              (real ? ` Lines like this (${real.group}) came through ${Math.round(real.rate * 100)}% of the time in their next game this season (${real.n} lines).` : "")
+                              (real ? ` ≈${Math.round(real.rate * 100)}% from ${real.source}.` : "")
                             }
                           >
                             <b>{o.line}+</b>
@@ -279,15 +281,15 @@ export default async function PicksPage({ searchParams }: { searchParams: Promis
                 about {PICK_RULES.lineRange.AST[0]} below to {PICK_RULES.lineRange.AST[1]} above, e.g. 15+ to 30+ for a 22-point scorer). Choose <b>All lines</b> to include far-off, near-certain ones.
               </li>
               <li>
-                <b>≈%</b> is the real next-game rate: how often lines with the same side and record (last 10 and season) actually came through in their
-                next game this season, from replaying every game day with only that morning&apos;s stats
-                {cal ? ` (${cal.lines.toLocaleString()} lines over ${cal.days} game days since ${cal.firstDay})` : ""}. Groups with fewer than {MIN_SAMPLE} past
-                lines fall back to a broader group. For a combo, multiply the legs: 17 legs at ≈94% each all hit about 35% of the time.
+                <b>≈%</b> is his own chance tonight: from his games this season (recent games count more) and how much tonight&apos;s opponent gives up
+                in that stat, then corrected by how lines at that estimate actually did this season (replaying every game day with only that morning&apos;s
+                stats{cal ? `, ${cal.lines.toLocaleString()} lines since ${cal.firstDay}` : ""}). Players with fewer than 5 games use lines with the same record instead.
+                For a combo, multiply the legs: 17 legs at ≈94% each all hit about 35% of the time.
               </li>
               <li>
                 Matchup tags compare what tonight&apos;s opponent gives up in that stat per game with the league average (from this season&apos;s box
                 scores{sport === "NFL" ? "; catches and receiving yards are by position" : ""}). A generous defense <b>favors Yes</b>, a stingy one <b>favors No</b>; no
-                label means within {MATCHUP_THRESHOLD}% of average. The Matchup filter keeps lines where the matchup helps your side. Shown as information; it doesn&apos;t change the ranking yet.{" "}
+                label means within {MATCHUP_THRESHOLD}% of average. The Matchup filter keeps lines where the matchup helps your side. The ≈% already includes the opponent.{" "}
                 <Link href={`/props/defense?sport=${sport}`}>All teams&apos; defense →</Link>
               </li>
               <li>Players are listed by their strongest line (its weaker of last-10 and season rate, then its streak); each card shows all of his lines.</li>

@@ -75,3 +75,26 @@ and they inflated the numbers (and most of No's edge over Yes). Matchups now sep
 
 **Same day, widened** (rebounds and assists −4.5/+5, threes −2.5/+3.5) after your examples (No 12+ rebounds for
 Mobley and Lendeborg were being cut): NBA 26,829 lines, 86.3% hit; 8/10 → 80.8%, 9/10 → 86.4%, 10/10 → 91.0%.
+
+---
+
+# Update 2026-12-29: player-specific hit rates
+
+The ≈% is now each player's own estimate for the line (`src/lib/props/model.ts`): his recent-weighted
+average (recent games count more), nudged by how much tonight's opponent gives up in that stat, with his
+own game-to-game spread (widened ×1.2 NBA / ×2 NFL), turned into a % with a count distribution. That
+estimate is then shown as what lines at that estimate actually hit this season (rebuilt nightly), so
+the number stays honest. Players with fewer than 5 games fall back to the old group rate.
+
+Checked on every past game day with only that morning's stats (`npx tsx scripts/backtest-model.ts`).
+Brier = average squared error of the % (lower is better). The old group rate had a head start (built
+from the full season), so the comparison favors it.
+
+| | NBA Brier | NBA top 50/day | NBA best/player top 50 | NFL Brier | NFL best/player top 50 |
+|---|---|---|---|---|---|
+| Old group rate | 0.1175 | 92.0% | 92.0% | 0.1734 | 80.8% |
+| His own games + opponent | **0.1151** | **95.3%** | **95.1%** | **0.1738** (×2 spread) | **84.5%** |
+
+What didn't help (and is off): adjusting for recent minutes, and blending with his raw record.
+Shown % vs actual for NBA: 80–85% → 82%, 85–90% → 86%, 90–95% → 91%; NFL estimates above ~85% are
+pulled down to what they actually hit (~83%).

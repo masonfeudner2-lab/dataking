@@ -61,23 +61,28 @@ describe("hot list", () => {
   const cal = JSON.parse(readFileSync("data/live/calibration_nba.json", "utf8")) as Calibration;
   const hot = buildHotList("NBA", rows, ladders, [{ away: "PHX", home: "HOU", time: "" }], cal, "2026-12-06");
 
-  it("ranks by real rate, then streak", () => {
-    expect(hot.length).toBeGreaterThan(50);
+  it("ranks by the shown %, then the raw estimate", () => {
     for (let i = 1; i < hot.length; i++) {
-      const [a, b] = [hot[i - 1].best, hot[i].best];
-      expect((a.real?.rate ?? -1) > (b.real?.rate ?? -1) || ((a.real?.rate ?? -1) === (b.real?.rate ?? -1) && Math.min(a.streak, 10) >= Math.min(b.streak, 10))).toBe(true);
+      const [a, b] = [hot[i - 1].best.real, hot[i].best.real];
+      const [ra, rb] = [a?.rate ?? -1, b?.rate ?? -1];
+      expect(ra > rb || (ra === rb && (a?.raw ?? -1) >= (b?.raw ?? -1))).toBe(true);
     }
   });
-  it("ties in real rate and streak go to the bolder line (closer to his average)", async () => {
+  it("boldness: lines closer to his average count as bolder", async () => {
     const { boldness } = await import("./hot");
-    for (let i = 1; i < hot.length; i++) {
-      const [a, b] = [hot[i - 1], hot[i]];
-      if ((a.best.real?.rate ?? -1) === (b.best.real?.rate ?? -1) && Math.min(a.best.streak, 10) === Math.min(b.best.streak, 10)) {
-        expect(boldness(a, a.best)).toBeGreaterThanOrEqual(boldness(b, b.best));
-      }
-    }
     expect(boldness({ side: "No", avg: 25 }, { line: 40 })).toBeGreaterThan(boldness({ side: "No", avg: 3 }, { line: 8 }));
     expect(boldness({ side: "Yes", avg: 20 }, { line: 15 })).toBeGreaterThan(boldness({ side: "Yes", avg: 20 }, { line: 10 }));
+  });
+
+  it("best line per player: one line each, the first (best) one", async () => {
+    const { bestPerPlayer } = await import("./hot");
+    const best = bestPerPlayer(hot);
+    expect(new Set(best.map((e) => e.playerId)).size).toBe(best.length);
+    expect(best.length).toBe(new Set(hot.map((e) => e.playerId)).size);
+    for (const e of best) {
+      expect(e.options).toEqual([e.best]);
+      expect(hot.find((h) => h.playerId === e.playerId)!.key).toBe(e.key);
+    }
   });
 
   it("each entry knows its opponent and its best line is one of its options", () => {

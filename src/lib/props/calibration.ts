@@ -6,6 +6,7 @@
 import { STAT_FIELD, type Ladder } from "./config";
 import { computeDefense, matchupFor, type MatchupTone } from "./defense";
 import { findPicks, type LineOption, type PickRow, type Side } from "./picks";
+import { bandOf, estimateLine, MODEL_BANDS, playerGames, smoothBands, type ModelCalibration } from "./model";
 import type { NbaLogRow, NflLogRow, Sport } from "./schema";
 
 type Row = NbaLogRow | NflLogRow;
@@ -109,6 +110,8 @@ export interface Calibration {
   lines: number;
   /** Keys: "Yes", "Yes|10/10", "Yes|10/10|95%+" … (coarse to fine). */
   cells: Record<string, Tally>;
+  /** How the player-specific estimate did, by band (what the page shows as ≈%). */
+  model?: ModelCalibration;
 }
 
 /** A group needs at least this many replayed lines before its rate is shown; smaller ones fall back to a broader group. */
@@ -117,22 +120,39 @@ export const MIN_SAMPLE = 150;
 export function buildCalibration(sport: Sport, rows: Row[], ladders: Ladder[], now = new Date()): Calibration {
   const firstDay = replayStart(rows);
   const cells: Record<string, Tally> = {};
+  const n = MODEL_BANDS.slice(1).map(() => 0), hit = MODEL_BANDS.slice(1).map(() => 0);
   let lines = 0;
-  const bump = (k: string, hit: boolean) => {
+  const bump = (k: string, h: boolean) => {
     const t = (cells[k] ??= { n: 0, hit: 0 });
     t.n++;
-    if (hit) t.hit++;
+    if (h) t.hit++;
   };
+  const byPlayer = new Map<string, Row[]>();
+  for (const r of rows) (byPlayer.get(r.player_id) ?? byPlayer.set(r.player_id, []).get(r.player_id)!).push(r);
   const { days } = firstDay
-    ? replayPicks(sport, rows, ladders, firstDay, ({ pick, option, hit }) => {
-        lines++;
-        const a = pick.side, b = l10Group(option), c = seasonGroup(option);
-        bump(a, hit);
-        bump(`${a}|${b}`, hit);
-        bump(`${a}|${b}|${c}`, hit);
-      })
+    ? replayPicks(
+        sport,
+        rows,
+        ladders,
+        firstDay,
+        ({ day, pick, option, hit: h, vsLeague }) => {
+          lines++;
+          const a = pick.side, b = l10Group(option), c = seasonGroup(option);
+          bump(a, h);
+          bump(`${a}|${b}`, h);
+          bump(`${a}|${b}|${c}`, h);
+          const games = playerGames(byPlayer.get(pick.playerId) ?? [], pick.playerId, pick.stat, day);
+          const e = estimateLine({ sport, games, line: option.line, side: pick.side, oppVsLeague: vsLeague ?? null });
+          if (e) {
+            const k = bandOf(e.rate);
+            n[k]++;
+            if (h) hit[k]++;
+          }
+        },
+        { withMatchups: true },
+      )
     : { days: 0 };
-  return { sport, updatedUtc: now.toISOString(), firstDay, days, lines, cells };
+  return { sport, updatedUtc: now.toISOString(), firstDay, days, lines, cells, model: { n, hit, rate: smoothBands(n, hit) } };
 }
 
 export interface RealRate {
