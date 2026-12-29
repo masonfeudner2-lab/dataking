@@ -4,7 +4,7 @@ import { AutoForm } from "@/components/props/AutoForm";
 import { AddLegButton } from "@/components/props/ComboBits";
 import { SPORT_STATS, type StatCode } from "@/lib/props/config";
 import { computeDefense, matchupFor, vsLeagueText } from "@/lib/props/defense";
-import { bestOption, bestPerPlayer, buildHotList, compareHot, type HotEntry, type HotOption } from "@/lib/props/hot";
+import { bestOption, boldestPerPlayer, buildHotList, compareHot, type HotEntry, type HotOption } from "@/lib/props/hot";
 import { LiveStore } from "@/lib/props/ingest/files";
 import type { Sport } from "@/lib/props/schema";
 import { loadProps } from "@/lib/props/server";
@@ -45,6 +45,11 @@ export default async function HotPage({ searchParams }: { searchParams: Promise<
 
   const defense = computeDefense(sport, logRows);
   const view = one("view") === "all" ? "all" : "best";
+  // "Best line per player" = his boldest line still at this % or higher.
+  // NFL's honest rates top out around 83%, so its bar starts lower.
+  const BARS = sport === "NFL" ? [70, 75, 80] : [80, 85, 90];
+  const defaultBar = sport === "NFL" ? 80 : 85;
+  const bar = BARS.includes(Number(one("bar"))) ? Number(one("bar")) : defaultBar;
   let list: HotEntry[] = buildHotList(sport, logRows, ds.settings.ladders[sport], games, cal, undefined, { wide }, defense)
     .filter((e) => (!side || e.side === side) && (!stat || e.stat === stat) && (!team || e.team === team))
     .map((e) => {
@@ -56,11 +61,11 @@ export default async function HotPage({ searchParams }: { searchParams: Promise<
     })
     .filter((e) => e.options.length);
   list = list.sort(compareHot);
-  // Default: one line per player, his best. "All lines" keeps every line, safest first.
-  if (view === "best") list = bestPerPlayer(list);
+  // Default: one line per player, his boldest at the bar. "All lines" keeps every line, safest first.
+  if (view === "best") list = boldestPerPlayer(list, bar / 100);
   const shown = showAll ? list : list.slice(0, SHOW);
   const qs = (extra: Record<string, string>) =>
-    "/props/hot?" + new URLSearchParams({ sport, ...(side ? { side } : {}), ...(stat ? { stat } : {}), ...(realKey ? { real: realKey } : {}), ...(streak10 ? { streak: "10" } : {}), ...(team ? { team } : {}), ...(wide ? { range: "all" } : {}), ...(view === "all" ? { view: "all" } : {}), ...extra }).toString();
+    "/props/hot?" + new URLSearchParams({ sport, ...(side ? { side } : {}), ...(stat ? { stat } : {}), ...(realKey ? { real: realKey } : {}), ...(streak10 ? { streak: "10" } : {}), ...(team ? { team } : {}), ...(wide ? { range: "all" } : {}), ...(view === "all" ? { view: "all" } : {}), ...(bar !== defaultBar ? { bar: String(bar) } : {}), ...extra }).toString();
 
   return (
     <section className="block">
@@ -91,6 +96,14 @@ export default async function HotPage({ searchParams }: { searchParams: Promise<
                 <option value="all">All lines (safest first)</option>
               </select>
             </label>
+            {view === "best" && (
+              <label>
+                Best = boldest at
+                <select name="bar" defaultValue={String(bar)}>
+                  {BARS.map((b) => <option key={b} value={b}>{b}%+</option>)}
+                </select>
+              </label>
+            )}
             <label className="wide">
               Team
               <select name="team" defaultValue={team}>
@@ -141,7 +154,10 @@ export default async function HotPage({ searchParams }: { searchParams: Promise<
           </AutoForm>
 
           <p className="small muted">
-            {list.length} {view === "best" ? "players, each with his best line" : "lines"}{list.length > shown.length && `, showing the best ${shown.length}`}.
+            {view === "best"
+              ? `${list.length} players, each with his boldest line that's still ${bar}%+ (closest to what he averages), boldest first. Players without a ${bar}%+ line are left out; "All lines" shows everything.`
+              : `${list.length} lines, safest first.`}
+            {list.length > shown.length && ` Showing the first ${shown.length}.`}
           </p>
           <ul className="hotlist">
             {shown.map((e) => {

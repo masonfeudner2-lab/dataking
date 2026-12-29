@@ -98,3 +98,27 @@ export function bestPerPlayer(list: HotEntry[]): HotEntry[] {
   }
   return out;
 }
+
+/** Default bar for "best line per player": his boldest line that still has at least this %. */
+export const BOLD_BAR = 0.85;
+
+/**
+ * One line per player: his boldest line (closest to what he averages) whose % is at least `bar`.
+ * Players are listed boldest first (ties: higher %). Players without a line at the bar are left out.
+ */
+export function boldestPerPlayer(list: HotEntry[], bar = BOLD_BAR): HotEntry[] {
+  const best = new Map<string, { e: HotEntry; o: HotOption; bold: number }>();
+  for (const e of list) {
+    for (const o of e.options) {
+      if (rateOf(o) < bar) continue;
+      const bold = boldness(e, o);
+      const cur = best.get(e.playerId);
+      if (!cur || bold > cur.bold || (bold === cur.bold && (rateOf(o) > rateOf(cur.o) || (rateOf(o) === rateOf(cur.o) && rawOf(o) > rawOf(cur.o))))) {
+        best.set(e.playerId, { e, o, bold });
+      }
+    }
+  }
+  return [...best.values()]
+    .sort((a, b) => b.bold - a.bold || rateOf(b.o) - rateOf(a.o) || rawOf(b.o) - rawOf(a.o) || a.e.player.localeCompare(b.e.player))
+    .map(({ e, o }) => ({ ...e, options: [o], best: o }));
+}

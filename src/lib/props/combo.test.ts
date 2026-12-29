@@ -95,3 +95,26 @@ describe("hot list", () => {
     expect(buildHotList("NBA", rows, ladders, [{ away: "PHX", home: "HOU", time: "" }], null, "2026-12-06")).toHaveLength(hot.length);
   });
 });
+
+describe("boldest line per player at a bar", async () => {
+  const { boldestPerPlayer, boldness } = await import("./hot");
+  const rows = loadNbaLogs(readFileSync("src/lib/props/__fixtures__/phx-hou-before-2026-12-06.csv", "utf8"));
+  const ladders = loadSettingsCsv(readFileSync("data/settings.csv", "utf8")).ladders.NBA;
+  const cal = JSON.parse(readFileSync("data/live/calibration_nba.json", "utf8")) as Calibration;
+  const all = buildHotList("NBA", rows, ladders, [{ away: "PHX", home: "HOU", time: "" }], cal, "2026-12-06");
+  const best = boldestPerPlayer(all, 0.85);
+
+  it("one line per player, each at the bar, and the boldest he has there", () => {
+    expect(best.length).toBeGreaterThan(5);
+    expect(new Set(best.map((e) => e.playerId)).size).toBe(best.length);
+    for (const e of best) {
+      expect(e.best.real!.rate).toBeGreaterThanOrEqual(0.85);
+      const his = all.filter((x) => x.playerId === e.playerId).flatMap((x) => x.options.filter((o) => (o.real?.rate ?? 0) >= 0.85).map((o) => boldness(x, o)));
+      expect(boldness(e, e.best)).toBeCloseTo(Math.max(...his), 9);
+    }
+  });
+  it("listed boldest first; a higher bar never adds players", () => {
+    for (let i = 1; i < best.length; i++) expect(boldness(best[i - 1], best[i - 1].best)).toBeGreaterThanOrEqual(boldness(best[i], best[i].best));
+    expect(boldestPerPlayer(all, 0.9).length).toBeLessThanOrEqual(best.length);
+  });
+});

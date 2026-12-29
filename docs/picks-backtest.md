@@ -98,3 +98,14 @@ from the full season), so the comparison favors it.
 What didn't help (and is off): adjusting for recent minutes, and blending with his raw record.
 Shown % vs actual for NBA: 80–85% → 82%, 85–90% → 86%, 90–95% → 91%; NFL estimates above ~85% are
 pulled down to what they actually hit (~83%).
+
+**Best line per player** (season replay, each day's top 50, one line per player):
+
+| | NBA hit | NBA shown | Line vs his avg | NFL hit | NFL shown |
+|---|---|---|---|---|---|
+| Surest line | 94.0% | ≈94.6% | 37% | 85.2% | ≈82.7% |
+| Boldest at 80%+ | 83.2% | ≈84.9% | 68% | 80.9% | ≈81.2% |
+| **Boldest at 85%+** (NBA default) | **87.6%** | ≈88.5% | 64% | — | — |
+| Boldest at 90%+ | 90.8% | ≈91.9% | 57% | — | — |
+
+NFL rates top out near 83% once corrected, so its default bar is 80%.
