@@ -1,68 +1,47 @@
 {
-  "date": "2026-12-29",
-  "updatedUtc": "2026-12-29T18:47:23.704Z",
+  "date": "2026-12-30",
+  "updatedUtc": "2026-12-30T18:25:20.501Z",
   "games": [
     {
-      "id": "401910211",
-      "time": "2026-12-30T00:00Z",
-      "away": "CHI",
-      "home": "ATL",
+      "id": "401910220",
+      "time": "2026-12-31T00:00Z",
+      "away": "NO",
+      "home": "DET",
       "status": "STATUS_SCHEDULED"
     },
     {
-      "id": "401910213",
-      "time": "2026-12-30T00:00Z",
-      "away": "LAC",
-      "home": "IND",
+      "id": "401910221",
+      "time": "2026-12-31T00:30Z",
+      "away": "WSH",
+      "home": "TOR",
       "status": "STATUS_SCHEDULED"
     },
     {
-      "id": "401910212",
-      "time": "2026-12-30T00:00Z",
-      "away": "ORL",
-      "home": "CHA",
+      "id": "401910222",
+      "time": "2026-12-31T01:00Z",
+      "away": "BOS",
+      "home": "CHI",
       "status": "STATUS_SCHEDULED"
     },
     {
-      "id": "401910214",
-      "time": "2026-12-30T01:00Z",
-      "away": "MIA",
-      "home": "DAL",
+      "id": "401910224",
+      "time": "2026-12-31T02:00Z",
+      "away": "NY",
+      "home": "UTAH",
       "status": "STATUS_SCHEDULED"
     },
     {
-      "id": "401910216",
-      "time": "2026-12-30T01:00Z",
-      "away": "MIL",
-      "home": "OKC",
-      "status": "STATUS_SCHEDULED"
-    },
-    {
-      "id": "401910215",
-      "time": "2026-12-30T01:00Z",
-      "away": "SA",
-      "home": "MEM",
-      "status": "STATUS_SCHEDULED"
-    },
-    {
-      "id": "401910217",
-      "time": "2026-12-30T03:00Z",
-      "away": "BKN",
-      "home": "POR",
-      "status": "STATUS_SCHEDULED"
-    },
-    {
-      "id": "401910218",
-      "time": "2026-12-30T03:00Z",
+      "id": "401910223",
+      "time": "2026-12-31T02:00Z",
       "away": "PHI",
-      "home": "SAC",
+      "home": "PHX",
       "status": "STATUS_SCHEDULED"
     },
     {
-      "id": "401910219",
-      "time": "2026-12-30T03:30Z",
+      "id": "401910225",
+      "time": "2026-12-31T03:00Z",
       "away": "HOU",
-      "home": "LAL",
+      "home": "GS",
       "status": "STATUS_SCHEDULED"
     }
   ]

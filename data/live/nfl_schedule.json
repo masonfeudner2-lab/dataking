@@ -1,119 +1,119 @@
 {
-  "date": "2026-12-29",
-  "week": 16,
-  "updatedUtc": "2026-12-29T23:28:27.016Z",
+  "date": "2026-12-30",
+  "week": 17,
+  "updatedUtc": "2026-12-30T18:25:24.428Z",
   "games": [
     {
-      "id": "401873140",
-      "time": "2026-12-25T01:15Z",
-      "away": "HOU",
-      "home": "PHI",
-      "status": "STATUS_FINAL"
+      "id": "401873156",
+      "time": "2027-01-01T01:15Z",
+      "away": "BAL",
+      "home": "CIN",
+      "status": "STATUS_SCHEDULED"
     },
     {
-      "id": "401873141",
-      "time": "2026-12-25T18:00Z",
-      "away": "GB",
-      "home": "CHI",
-      "status": "STATUS_FINAL"
-    },
-    {
-      "id": "401873142",
-      "time": "2026-12-25T21:30Z",
-      "away": "BUF",
-      "home": "DEN",
-      "status": "STATUS_FINAL"
-    },
-    {
-      "id": "401873143",
-      "time": "2026-12-26T01:15Z",
-      "away": "LAR",
-      "home": "SEA",
-      "status": "STATUS_FINAL"
-    },
-    {
-      "id": "401873145",
-      "time": "2026-12-26T21:30Z",
-      "away": "CIN",
-      "home": "IND",
-      "status": "STATUS_FINAL"
-    },
-    {
-      "id": "401873147",
-      "time": "2026-12-27T01:00Z",
+      "id": "401873160",
+      "time": "2027-01-02T21:30Z",
       "away": "WSH",
-      "home": "MIN",
-      "status": "STATUS_FINAL"
+      "home": "JAX",
+      "status": "STATUS_SCHEDULED"
     },
     {
-      "id": "401873148",
-      "time": "2026-12-27T18:00Z",
-      "away": "ARI",
-      "home": "NO",
-      "status": "STATUS_FINAL"
+      "id": "401873158",
+      "time": "2027-01-03T01:00Z",
+      "away": "KC",
+      "home": "LAC",
+      "status": "STATUS_SCHEDULED"
     },
     {
-      "id": "401873144",
-      "time": "2026-12-27T18:00Z",
-      "away": "CAR",
-      "home": "PIT",
-      "status": "STATUS_FINAL"
-    },
-    {
-      "id": "401873149",
-      "time": "2026-12-27T18:00Z",
-      "away": "CLE",
-      "home": "BAL",
-      "status": "STATUS_FINAL"
-    },
-    {
-      "id": "401873150",
-      "time": "2026-12-27T18:00Z",
-      "away": "LAC",
+      "id": "401873161",
+      "time": "2027-01-03T18:00Z",
+      "away": "BUF",
       "home": "MIA",
-      "status": "STATUS_FINAL"
+      "status": "STATUS_SCHEDULED"
     },
     {
-      "id": "401873151",
-      "time": "2026-12-27T18:00Z",
-      "away": "NE",
+      "id": "401873162",
+      "time": "2027-01-03T18:00Z",
+      "away": "IND",
+      "home": "CLE",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "401873159",
+      "time": "2027-01-03T18:00Z",
+      "away": "LAR",
+      "home": "TB",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "401873163",
+      "time": "2027-01-03T18:00Z",
+      "away": "MIN",
       "home": "NYJ",
-      "status": "STATUS_FINAL"
+      "status": "STATUS_SCHEDULED"
     },
     {
-      "id": "401873146",
-      "time": "2026-12-27T18:00Z",
-      "away": "TB",
+      "id": "401873164",
+      "time": "2027-01-03T18:00Z",
+      "away": "NO",
       "home": "ATL",
-      "status": "STATUS_FINAL"
+      "status": "STATUS_SCHEDULED"
     },
     {
-      "id": "401873152",
-      "time": "2026-12-27T21:05Z",
-      "away": "TEN",
-      "home": "LV",
-      "status": "STATUS_FINAL"
-    },
-    {
-      "id": "401873153",
-      "time": "2026-12-27T21:25Z",
-      "away": "SF",
-      "home": "KC",
-      "status": "STATUS_FINAL"
-    },
-    {
-      "id": "401873154",
-      "time": "2026-12-28T01:20Z",
-      "away": "JAX",
-      "home": "DAL",
-      "status": "STATUS_FINAL"
-    },
-    {
-      "id": "401873155",
-      "time": "2026-12-29T01:15Z",
+      "id": "401873165",
+      "time": "2027-01-03T18:00Z",
       "away": "NYG",
-      "home": "DET",
-      "status": "STATUS_FINAL"
+      "home": "DAL",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "401873166",
+      "time": "2027-01-03T18:00Z",
+      "away": "PIT",
+      "home": "TEN",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "401873167",
+      "time": "2027-01-03T18:00Z",
+      "away": "SEA",
+      "home": "CAR",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "401873168",
+      "time": "2027-01-03T21:05Z",
+      "away": "LV",
+      "home": "ARI",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "401873169",
+      "time": "2027-01-03T21:25Z",
+      "away": "DET",
+      "home": "CHI",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "401873170",
+      "time": "2027-01-03T21:25Z",
+      "away": "PHI",
+      "home": "SF",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "401873157",
+      "time": "2027-01-04T01:20Z",
+      "away": "DEN",
+      "home": "NE",
+      "status": "STATUS_SCHEDULED"
+    },
+    {
+      "id": "401873171",
+      "time": "2027-01-05T01:15Z",
+      "away": "HOU",
+      "home": "GB",
+      "status": "STATUS_SCHEDULED"
     }
   ]
 }
