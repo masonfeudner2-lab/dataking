@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "week": 17,
-  "updatedUtc": "2026-12-31T18:40:10.109Z",
+  "updatedUtc": "2027-01-01T18:50:50.505Z",
   "games": [
     {
       "id": "401873156",
       "time": "2027-01-01T01:15Z",
       "away": "BAL",
       "home": "CIN",
-      "status": "STATUS_SCHEDULED"
+      "status": "STATUS_FINAL"
     },
     {
       "id": "401873160",

@@ -1,68 +1,47 @@
 {
-  "date": "2026-12-31",
-  "updatedUtc": "2026-12-31T18:40:06.562Z",
+  "date": "2027-01-01",
+  "updatedUtc": "2027-01-01T18:50:33.878Z",
   "games": [
     {
-      "id": "401910226",
-      "time": "2026-12-31T18:00Z",
+      "id": "401910235",
+      "time": "2027-01-01T22:00Z",
       "away": "SA",
-      "home": "CHA",
-      "status": "STATUS_IN_PROGRESS"
+      "home": "WSH",
+      "status": "STATUS_SCHEDULED"
     },
     {
-      "id": "401910228",
-      "time": "2026-12-31T20:00Z",
+      "id": "401910237",
+      "time": "2027-01-02T00:30Z",
       "away": "LAC",
-      "home": "CLE",
+      "home": "TOR",
       "status": "STATUS_SCHEDULED"
     },
     {
-      "id": "401910227",
-      "time": "2026-12-31T20:00Z",
-      "away": "MIL",
-      "home": "ATL",
-      "status": "STATUS_SCHEDULED"
-    },
-    {
-      "id": "401910229",
-      "time": "2026-12-31T20:00Z",
+      "id": "401910236",
+      "time": "2027-01-02T00:30Z",
       "away": "ORL",
-      "home": "IND",
+      "home": "DET",
       "status": "STATUS_SCHEDULED"
     },
     {
-      "id": "401910230",
-      "time": "2026-12-31T21:00Z",
-      "away": "DEN",
-      "home": "MIN",
+      "id": "401910238",
+      "time": "2027-01-02T01:00Z",
+      "away": "PHI",
+      "home": "MIL",
       "status": "STATUS_SCHEDULED"
     },
     {
-      "id": "401910231",
-      "time": "2026-12-31T23:00Z",
-      "away": "BKN",
-      "home": "SAC",
+      "id": "401910239",
+      "time": "2027-01-02T01:30Z",
+      "away": "DAL",
+      "home": "HOU",
       "status": "STATUS_SCHEDULED"
     },
     {
-      "id": "401910232",
-      "time": "2027-01-01T01:00Z",
-      "away": "LAL",
-      "home": "NO",
-      "status": "STATUS_SCHEDULED"
-    },
-    {
-      "id": "401910233",
-      "time": "2027-01-01T01:00Z",
-      "away": "MIA",
-      "home": "OKC",
-      "status": "STATUS_SCHEDULED"
-    },
-    {
-      "id": "401910234",
-      "time": "2027-01-01T02:00Z",
-      "away": "NY",
-      "home": "PHX",
+      "id": "401910240",
+      "time": "2027-01-02T02:30Z",
+      "away": "BOS",
+      "home": "UTAH",
       "status": "STATUS_SCHEDULED"
     }
   ]
